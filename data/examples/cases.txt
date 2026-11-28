@@ -1,0 +1,7 @@
+Complaint: fever and cough with sputum for 3 days.
+Examination: bilateral crepitations.
+Impression: Community acquired pneumonia.
+---
+Complaint: chest pain on exertion. Impression: ? Angina.
+---
+Complaint: increased thirst, frequent urination, weight loss. Impression: Type 2 diabetes mellitus.

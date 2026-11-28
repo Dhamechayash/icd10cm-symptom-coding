@@ -2,10 +2,13 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
+import re
 import sys
 from pathlib import Path
 
+from .batch import SUMMARY_FIELDS, Case, check, load_cases, summary_rows
 from .pipeline import Pipeline
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -14,7 +17,8 @@ ROOT = Path(__file__).resolve().parents[2]
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Link symptoms to diagnoses and decide ICD-10-CM symptom coding.")
     ap.add_argument("notes", nargs="*", type=Path,
-                    help="note files (.txt) or folders; default: data/notes/")
+                    help="note files or folders; a .jsonl/.json/.csv file (or a .txt with '---' between "
+                         "notes) holds many notes, optionally with expected answers; default: data/notes/")
     ap.add_argument("--out", type=Path, default=ROOT / "output", help="output folder (default: output/)")
     ap.add_argument("--offline", action="store_true",
                     help="never fetch MedlinePlus pages; use only the committed cache")
@@ -25,8 +29,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--stdout", action="store_true", help="print JSON instead of writing files")
     ap.add_argument("-i", "--interactive", action="store_true",
                     help="type or paste notes in the terminal and see the decisions immediately")
+    ap.add_argument("--ui", action="store_true", help="open a local web page to upload files and see results")
+    ap.add_argument("--port", type=int, default=8765, help="port for --ui (default 8765)")
     args = ap.parse_args(argv)
 
+    if args.ui:
+        from .web import serve
+        return serve(args.port)
     if args.interactive:
         return interactive(args)
 
@@ -36,6 +45,18 @@ def main(argv: list[str] | None = None) -> int:
     if not paths:
         print("no notes found", file=sys.stderr)
         return 1
+    cases: list[Case] = []
+    for p in paths:
+        try:
+            cases += load_cases(p)
+        except (ValueError, json.JSONDecodeError, OSError) as exc:
+            print(f"{p}: cannot read cases: {exc}", file=sys.stderr)
+            return 1
+    seen: dict[str, int] = {}
+    for c in cases:                                   # unique file names for repeated ids
+        seen[c.id] = seen.get(c.id, 0) + 1
+        if seen[c.id] > 1:
+            c.id = f"{c.id}_{seen[c.id]}"
 
     llm = None
     if args.llm or args.llm_recheck:
@@ -43,22 +64,48 @@ def main(argv: list[str] | None = None) -> int:
         llm = LLMJudge(recheck=args.llm_recheck)
 
     pipe = Pipeline(online=not args.offline, llm=llm)
-    results = []
-    for p in paths:
-        res = pipe.run(p.read_text(encoding="utf-8").strip(), p.stem)
+    results, rows, failures, checked = [], [], [], 0
+    for c in cases:
+        res = pipe.run(c.note, c.id)
         results.append(res)
+        rows += summary_rows(res)
         if not args.stdout:
             args.out.mkdir(parents=True, exist_ok=True)
-            (args.out / f"{p.stem}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False) + "\n")
+            (args.out / f"{_safe(c.id)}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False) + "\n")
         summary = ", ".join(f"{d['symptom']} -> {d['outcome']}" + (f" {d['code']}" if d.get("code") else "")
                             for d in res["decisions"])
-        print(f"{p.stem}: report {res['codes_to_report']} | {summary}", file=sys.stderr)
+        mark = ""
+        if c.expected or c.codes is not None:
+            checked += 1
+            problems = check(c, res)
+            mark = "PASS  " if not problems else "FAIL  "
+            if problems:
+                failures.append((c, problems))
+        print(f"{mark}{c.id}: report {res['codes_to_report']} | {summary}", file=sys.stderr)
+
     if args.stdout:
         print(json.dumps(results if len(results) > 1 else results[0], indent=2, ensure_ascii=False))
     else:
         (args.out / "all_notes.json").write_text(json.dumps(results, indent=2, ensure_ascii=False) + "\n")
-        print(f"wrote {len(results)} notes to {args.out}/", file=sys.stderr)
+        with open(args.out / "summary.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=SUMMARY_FIELDS)
+            w.writeheader()
+            w.writerows(rows)
+        print(f"wrote {len(results)} notes to {args.out}/ (one JSON per note, all_notes.json, summary.csv)",
+              file=sys.stderr)
+    if checked:
+        print(f"\nCHECKED {checked} cases with expected answers: {checked - len(failures)} passed, "
+              f"{len(failures)} failed", file=sys.stderr)
+        for c, problems in failures:
+            print(f"  {c.id}: {c.note[:90]}{'...' if len(c.note) > 90 else ''}", file=sys.stderr)
+            for pr in problems:
+                print(f"     - {pr}", file=sys.stderr)
+        return 1 if failures else 0
     return 0
+
+
+def _safe(name: str) -> str:
+    return re.sub(r"[^A-Za-z0-9_.-]+", "_", name)[:80] or "case"
 
 
 def show(res: dict) -> None:

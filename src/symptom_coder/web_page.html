@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Symptom coder · ICD-10-CM FY2026</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --ink: #1d2430; --muted: #5d6675; --line: #e3e6eb; --accent: #2457c5;
+    --coded: #1f7a3f; --coded-bg: #e4f4ea; --notcoded: #4a5568; --notcoded-bg: #eceff3;
+    --query: #8a5a00; --query-bg: #fdf1d8; --today: #6b4fa8; --today-bg: #efe9fa;
+    --fail: #b42318; --fail-bg: #fdeceb; --pass: #1f7a3f; --pass-bg: #e4f4ea;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12151b; --card: #1b1f27; --ink: #e6e9ef; --muted: #9aa3b2; --line: #2b313c; --accent: #7aa2ff;
+      --coded: #6fd394; --coded-bg: #183424; --notcoded: #b8c0cc; --notcoded-bg: #262b35;
+      --query: #f3c46b; --query-bg: #3a2e14; --today: #c4b0f5; --today-bg: #2d2540;
+      --fail: #ff8a80; --fail-bg: #3a1d1b; --pass: #6fd394; --pass-bg: #183424;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+  main { max-width: 1080px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { font-size: 22px; margin: 0; }
+  h2 { font-size: 16px; margin: 0 0 12px; }
+  .sub { color: var(--muted); margin: 4px 0 22px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; margin-bottom: 16px; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 14px; }
+  .tab { border: 1px solid var(--line); background: transparent; color: var(--ink); padding: 7px 14px; border-radius: 7px; cursor: pointer; font: inherit; }
+  .tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .drop { border: 2px dashed var(--line); border-radius: 10px; padding: 26px; text-align: center; color: var(--muted); cursor: pointer; }
+  .drop.over { border-color: var(--accent); color: var(--ink); }
+  .drop strong { color: var(--ink); }
+  textarea { width: 100%; min-height: 110px; font: 14px/1.5 var(--mono); padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); resize: vertical; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; }
+  button.primary { background: var(--accent); color: #fff; border: 0; padding: 8px 16px; border-radius: 7px; font: inherit; cursor: pointer; }
+  button.ghost, a.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); padding: 6px 12px; border-radius: 7px; font: inherit; font-size: 14px; cursor: pointer; text-decoration: none; }
+  button:disabled { opacity: .5; cursor: default; }
+  label.check { color: var(--muted); font-size: 14px; display: flex; gap: 6px; align-items: center; }
+  .muted { color: var(--muted); font-size: 14px; }
+  .error { color: var(--fail); background: var(--fail-bg); padding: 10px 12px; border-radius: 8px; margin-top: 12px; white-space: pre-wrap; }
+  details summary { cursor: pointer; font-weight: 600; }
+  pre { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; overflow-x: auto; font: 13px/1.5 var(--mono); margin: 8px 0 14px; }
+  code { font-family: var(--mono); font-size: 13px; }
+  table.fmt { border-collapse: collapse; width: 100%; font-size: 14px; margin: 6px 0 14px; }
+  table.fmt td, table.fmt th { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  .totals { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .stat { padding: 6px 12px; border-radius: 8px; background: var(--bg); border: 1px solid var(--line); font-size: 14px; }
+  .stat b { font-size: 16px; }
+  .spacer { flex: 1; }
+  .case { padding: 0; overflow: hidden; }
+  .case-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  .case-head .id { font-weight: 600; }
+  .case-body { padding: 12px 16px 16px; }
+  .note { font: 13.5px/1.5 var(--mono); background: var(--bg); border-radius: 8px; padding: 8px 10px; white-space: pre-wrap; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; letter-spacing: .02em; white-space: nowrap; }
+  .b-coded { color: var(--coded); background: var(--coded-bg); }
+  .b-not_coded { color: var(--notcoded); background: var(--notcoded-bg); }
+  .b-query { color: var(--query); background: var(--query-bg); }
+  .b-not_a_symptom_today { color: var(--today); background: var(--today-bg); }
+  .b-pass { color: var(--pass); background: var(--pass-bg); }
+  .b-fail { color: var(--fail); background: var(--fail-bg); }
+  .b-unchecked { color: var(--muted); background: var(--bg); border: 1px solid var(--line); }
+  .problems { background: var(--fail-bg); color: var(--fail); border-radius: 8px; padding: 8px 12px 8px 28px; margin: 10px 0 0; font-size: 14px; }
+  .dx { margin: 12px 0 4px; font-size: 14px; }
+  .dx span.code, td .code { font-family: var(--mono); font-weight: 600; }
+  table.dec { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
+  table.dec th { text-align: left; color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  table.dec td.code { white-space: nowrap; font-family: var(--mono); }
+  table.dec td { padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.dec tr:last-child td { border-bottom: 0; }
+  .why { color: var(--muted); }
+  .quote { font-style: italic; }
+  .src { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .q { color: var(--query); margin-top: 4px; }
+  .filter button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .hidden { display: none !important; }
+  .spinner { display: inline-block; width: 14px; height: 14px; border: 2px solid var(--line); border-top-color: var(--accent); border-radius: 50%; animation: spin .8s linear infinite; vertical-align: -2px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Symptom coder</h1>
+  <p class="sub">ICD-10-CM FY2026 · links each symptom to the diagnosis that explains it and decides, by the Official Guidelines, whether it is coded.</p>
+
+  <section class="card">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="upload">Upload a file</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="paste">Paste one note</button>
+    </div>
+
+    <div id="tab-upload">
+      <div class="drop" id="drop" tabindex="0">
+        <strong>Drop a file here</strong> or click to choose<br>
+        <span class="muted">.jsonl, .json, .csv, or .txt (notes separated by a line with <code>---</code>)</span>
+        <input type="file" id="file" accept=".jsonl,.json,.csv,.txt" hidden>
+      </div>
+      <div class="row">
+        <span class="muted">Or try an example:</span>
+        <button class="ghost" data-example="cases.jsonl">JSONL with expected answers</button>
+        <button class="ghost" data-example="cases.csv">CSV</button>
+        <button class="ghost" data-example="cases.txt">Plain text</button>
+      </div>
+    </div>
+
+    <div id="tab-paste" class="hidden">
+      <textarea id="note" placeholder="Complaint: fever and cough for 3 days. No vomiting. Impression: Acute bronchitis."></textarea>
+      <div class="row"><button class="primary" id="runNote">Run</button></div>
+    </div>
+
+    <div class="row">
+      <label class="check"><input type="checkbox" id="offline"> Offline (use only saved reference pages)</label>
+      <span id="status" class="muted"></span>
+    </div>
+    <div id="error" class="error hidden"></div>
+  </section>
+
+  <section class="card">
+    <details>
+      <summary>What should the file look like?</summary>
+      <p>One file holds any number of notes. Expected answers are <b>optional</b>; when given, each case is marked <span class="badge b-pass">PASS</span> or <span class="badge b-fail">FAIL</span>.</p>
+
+      <h2>JSONL (recommended): one case per line</h2>
+<pre>{"id": "uti_fainting", "note": "Complaint: burning micturition and fever for 2 days, one episode of fainting. Impression: Urinary tract infection.", "expected": {"burning micturition": "not_coded N39.0", "fainting": "coded R55"}, "codes_to_report": ["N39.0", "R55"]}
+{"id": "denied_fever", "note": "Complaint: cough for 2 days. No fever. Impression: Acute bronchitis.", "expected": {"fever": "not_a_symptom_today"}}
+{"id": "no_answers", "note": "Complaint: headache and dizziness for 2 days."}</pre>
+
+      <h2>CSV: open and edit in Excel or Google Sheets</h2>
+<pre>id,note,expected,codes_to_report
+uti_fainting,"Complaint: burning micturition, fainting. Impression: UTI.","burning micturition=not_coded N39.0; fainting=coded R55","N39.0; R55"
+no_answers,"Complaint: headache and dizziness for 2 days.",,</pre>
+
+      <h2>Plain text: notes only, no expected answers</h2>
+<pre>Complaint: fever and cough with sputum for 3 days. Impression: Community acquired pneumonia.
+---
+Complaint: chest pain on exertion. Impression: ? Angina.</pre>
+
+      <table class="fmt">
+        <tr><th>Field</th><th>Meaning</th></tr>
+        <tr><td><code>id</code></td><td>Optional name for the case (defaults to case_1, case_2 …).</td></tr>
+        <tr><td><code>note</code></td><td>The note text. Label its parts <code>Complaint:</code>, <code>Examination:</code>, <code>Impression:</code> (also History, Diagnosis, Assessment, Plan). Without labels the whole text is treated as the complaint.</td></tr>
+        <tr><td><code>expected</code></td><td>Optional. Symptom → outcome. The symptom is matched as part of the wording (<code>"knee"</code> matches "pain in the left knee"). Outcome is one of <code>coded</code>, <code>not_coded</code>, <code>query</code>, <code>not_a_symptom_today</code>, optionally followed by a code: the symptom's code for <code>coded</code>, the explaining diagnosis for <code>not_coded</code>.</td></tr>
+        <tr><td><code>codes_to_report</code></td><td>Optional. The full list of codes that should be reported for the note (order does not matter).</td></tr>
+      </table>
+      <div class="row">
+        <span class="muted">Download a template:</span>
+        <a class="ghost" href="/examples/cases.jsonl">cases.jsonl</a>
+        <a class="ghost" href="/examples/cases.csv">cases.csv</a>
+        <a class="ghost" href="/examples/cases.txt">cases.txt</a>
+      </div>
+    </details>
+  </section>
+
+  <section id="results" class="hidden">
+    <div class="card totals" id="totals"></div>
+    <div id="cases"></div>
+  </section>
+</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+let last = null;
+
+document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
+  document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", x === t));
+  $("#tab-upload").classList.toggle("hidden", t.dataset.tab !== "upload");
+  $("#tab-paste").classList.toggle("hidden", t.dataset.tab !== "paste");
+}));
+
+const drop = $("#drop"), file = $("#file");
+drop.addEventListener("click", () => file.click());
+drop.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") file.click(); });
+drop.addEventListener("dragover", e => { e.preventDefault(); drop.classList.add("over"); });
+drop.addEventListener("dragleave", () => drop.classList.remove("over"));
+drop.addEventListener("drop", e => { e.preventDefault(); drop.classList.remove("over"); if (e.dataTransfer.files[0]) readFile(e.dataTransfer.files[0]); });
+file.addEventListener("change", () => { if (file.files[0]) readFile(file.files[0]); file.value = ""; });
+
+function readFile(f) {
+  const r = new FileReader();
+  r.onload = () => run({ filename: f.name, content: r.result }, f.name);
+  r.readAsText(f);
+}
+document.querySelectorAll("[data-example]").forEach(b => b.addEventListener("click", async () => {
+  const name = b.dataset.example;
+  const text = await (await fetch("/examples/" + name)).text();
+  run({ filename: name, content: text }, "example " + name);
+}));
+const auto = new URLSearchParams(location.search).get("example");     // /?example=cases.jsonl runs it at once
+if (auto) document.querySelector(`[data-example="${CSS.escape(auto)}"]`)?.click();
+$("#runNote").addEventListener("click", () => {
+  const note = $("#note").value.trim();
+  if (note) run({ note }, "pasted note");
+});
+
+async function run(body, label) {
+  body.offline = $("#offline").checked;
+  $("#error").classList.add("hidden");
+  $("#status").innerHTML = "";
+  $("#status").append(el("span", "spinner"), ` Running ${label}… (new diagnoses fetch reference pages the first time)`);
+  document.querySelectorAll("button").forEach(b => b.disabled = true);
+  try {
+    const resp = await fetch("/api/run", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const data = await resp.json();
+    if (!resp.ok) throw new Error(data.error || resp.statusText);
+    last = data;
+    $("#status").textContent = `Done: ${label}`;
+    render(data);
+  } catch (e) {
+    $("#status").textContent = "";
+    $("#error").textContent = e.message;
+    $("#error").classList.remove("hidden");
+  } finally {
+    document.querySelectorAll("button").forEach(b => b.disabled = false);
+  }
+}
+
+function download(name, text, type) {
+  const a = el("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+function render(data) {
+  const t = data.totals, tot = $("#totals");
+  tot.innerHTML = "";
+  const stat = (n, label) => { const s = el("span", "stat"); s.append(el("b", null, String(n)), " " + label); return s; };
+  tot.append(stat(t.cases, t.cases === 1 ? "note" : "notes"));
+  if (t.checked) {
+    const p = stat(t.passed, "passed"); p.classList.add("b-pass");
+    const f = stat(t.failed, "failed"); if (t.failed) f.classList.add("b-fail");
+    tot.append(p, f);
+  }
+  const filt = el("span", "filter row"); filt.style.margin = "0";
+  for (const [key, label] of [["all", "All"], ["fail", "Failed"], ["pass", "Passed"]]) {
+    if (key !== "all" && !t.checked) continue;
+    const b = el("button", "ghost", label); b.setAttribute("aria-pressed", key === "all");
+    b.onclick = () => { filt.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+      document.querySelectorAll(".case").forEach(c => c.classList.toggle("hidden", key !== "all" && c.dataset.status !== key)); };
+    filt.append(b);
+  }
+  tot.append(filt, el("span", "spacer"));
+  const dj = el("button", "ghost", "Download results.json");
+  dj.onclick = () => download("results.json", JSON.stringify(data.cases.map(c => c.result), null, 2), "application/json");
+  const dc = el("button", "ghost", "Download summary.csv");
+  dc.onclick = () => download("summary.csv", data.summary_csv, "text/csv");
+  tot.append(dj, dc);
+
+  const box = $("#cases"); box.innerHTML = "";
+  for (const c of data.cases) box.append(renderCase(c));
+  $("#results").classList.remove("hidden");
+  $("#results").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function renderCase(c) {
+  const r = c.result, card = el("section", "card case"); card.dataset.status = c.status;
+  const head = el("div", "case-head");
+  head.append(el("span", "id", c.id), el("span", "badge b-" + c.status, c.status === "unchecked" ? "no expected answers" : c.status.toUpperCase()),
+              el("span", "spacer"), el("span", "muted", "Codes to report: "));
+  const codes = el("span", "code", r.codes_to_report.join(", ") || "(none)"); codes.style.fontFamily = "var(--mono)"; codes.style.fontWeight = 600;
+  head.append(codes);
+  const body = el("div", "case-body");
+  body.append(el("div", "note", c.note));
+  if (c.problems.length) { const ul = el("ul", "problems"); c.problems.forEach(p => ul.append(el("li", null, p))); body.append(ul); }
+
+  const dx = el("div", "dx"); dx.append(el("b", null, "Diagnoses: "));
+  if (!r.diagnoses.length) dx.append(el("span", "muted", "none in the note"));
+  r.diagnoses.forEach((d, i) => {
+    if (i) dx.append(" · ");
+    dx.append(d.text + " → ", el("span", "code", d.code || "no code"), ` (${d.certainty}${d.reportable ? "" : ", not reported"})`);
+  });
+  body.append(dx);
+
+  if (!r.decisions.length) { body.append(el("p", "muted", "No symptoms found in this note.")); card.append(head, body); return card; }
+  const tbl = el("table", "dec"), hr = el("tr");
+  ["Symptom", "Outcome", "Code", "Guideline", "Why"].forEach(h => hr.append(el("th", null, h)));
+  tbl.append(hr);
+  for (const d of r.decisions) {
+    const tr = el("tr");
+    const sym = el("td"); sym.append(el("div", null, d.symptom), el("div", "src quote", "“" + d.evidence + "”"));
+    const out = el("td"); out.append(el("span", "badge b-" + d.outcome, d.outcome.replaceAll("_", " ")));
+    const code = d.code ? d.code + (d.additional_codes ? " + " + d.additional_codes.join(", ") : "") : (d.explained_by ? "→ " + d.explained_by : "");
+    const why = el("td", "why"); why.append(el("div", null, d.reason));
+    if (d.question) why.append(el("div", "q", "Query: " + d.question));
+    const ev = (d.association_evidence || [])[0];
+    if (ev) why.append(el("div", "src", "Source: " + ev.source + " — “" + ev.quote + "”"));
+    if (d.why_this_diagnosis) why.append(el("div", "src", d.why_this_diagnosis));
+    tr.append(sym, out, el("td", "code", code), el("td", null, d.guideline), why);
+    tbl.append(tr);
+  }
+  body.append(tbl);
+  card.append(head, body);
+  return card;
+}
+</script>
+</body>
+</html>

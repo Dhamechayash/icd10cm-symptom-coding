@@ -1,0 +1,5 @@
+id,note,expected,codes_to_report
+uti_fainting,"Complaint: c/o burning micturition and fever for 2 days, one episode of fainting this morning. Impression: Urinary tract infection.","burning micturition=not_coded N39.0; fainting=coded R55","N39.0; R55"
+rash_with_uti,"Complaint: rash on arms. Impression: Urinary tract infection.",rash=coded R21,"N39.0; R21"
+migraine,"Complaint: headache with nausea. Impression: Migraine.","headache=not_coded G43.909; nausea=not_coded G43.909",G43.909
+no_expected_answers,"Complaint: cough and wheezing. Impression: Bronchial asthma.",,

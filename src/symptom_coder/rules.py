@@ -242,5 +242,6 @@ class DecisionEngine:
                              "explained_by_text": keep["symptom"], "guideline": "I.A.12.a", "also_cites": ["I.B.5"],
                              "reason": f"Excludes1 forbids {code_dropped} with {keep['code']} ({notes_ab[0]}), so only "
                                        f"{keep['code']} is reported."})
-                for k in ("code", "additional_codes", "code_description", "instructional_notes", "coder_note"):
+                for k in ("code", "additional_codes", "code_description", "instructional_notes", "coder_note",
+                          "note", "association_evidence", "sources_searched"):
                     drop.pop(k, None)

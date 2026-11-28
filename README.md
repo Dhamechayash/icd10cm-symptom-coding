@@ -6,7 +6,10 @@
 python3 run.py        # six sample notes -> output/note_1.json … note_6.json (+ all_notes.json)
 python3 -m pytest     # tests (pip install pytest)
 python3 run.py -i     # interactive: paste a note, see the decisions at once
+python3 run.py --ui   # local web page (127.0.0.1:8765): upload a file or paste a note
+python3 run.py data/examples/cases.jsonl --out results/   # many notes in one file, answers checked
 ```
+**Batch files.** A batch file holds many notes: `.jsonl`, `.json`, `.csv`, or a `.txt` with `---` between notes. A case can add `"expected": {"fever": "not_a_symptom_today", "knee": "coded M25.562"}` and `"codes_to_report"`. Those cases are marked PASS or FAIL, mismatches are listed with the reason, and the exit code is 1 if any case fails. Every run also writes `summary.csv`, one row per decision. See `data/examples/` for one file of each format.
 The program uses only the Python ≥ 3.10 standard library. It needs no API key and runs offline. `python3 run.py note.txt` runs any note. Other flags: `--offline`, `--stdout`, `--llm`.
 
 **Releases.** Codes: **ICD-10-CM FY2026** (CDC/NCHS, 1 Oct 2025 – 30 Sep 2026), built from the code file, Tabular XML and Index XML (`scripts/build_icd_data.py`). Rules: **Official Guidelines FY2026**. Each cited paragraph is quoted word for word in `guidelines.py` and in every output's `meta.guidelines_cited`. A test checks that every reported code exists and is complete (billable).

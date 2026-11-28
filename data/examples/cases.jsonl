@@ -1,0 +1,16 @@
+{"id": "other_body_system", "note": "Complaint: heartburn after meals and pain in the left knee. Impression: GERD.", "expected": {"heartburn": "not_coded K21.9", "knee": "coded M25.562"}, "codes_to_report": ["K21.9", "M25.562"]}
+{"id": "uncertain_question_mark", "note": "Complaint: chest pain on exertion for 2 days. Impression: ? Angina.", "expected": {"chest pain": "coded R07.9"}, "codes_to_report": ["R07.9"]}
+{"id": "uncertain_probable", "note": "Complaint: fever with chills for 3 days. Impression: probable malaria.", "expected": {"fever": "coded R50.9", "chills": "not_coded"}, "codes_to_report": ["R50.9"]}
+{"id": "uncertain_rule_out", "note": "Complaint: fever and headache for 4 days. Impression: to rule out dengue.", "expected": {"fever": "coded R50.9", "headache": "coded R51.9"}}
+{"id": "denied", "note": "Complaint: palpitations, denies chest pain. No fever. Impression: suspected anxiety.", "expected": {"palpitations": "coded R00.2", "chest pain": "not_a_symptom_today", "fever": "not_a_symptom_today"}}
+{"id": "no_relief_is_not_denial", "note": "Complaint: no relief from abdominal pain after antacids, nausea. Impression: Acute gastritis.", "expected": {"abdominal pain": "not_coded K29.00", "nausea": "not_coded K29.00"}}
+{"id": "past_history", "note": "Complaint: sore throat for 2 days. No fever. H/o seizure 5 years back, not on medication. Impression: Acute pharyngitis.", "expected": {"sore throat": "not_coded J02.9", "fever": "not_a_symptom_today", "seizure": "not_a_symptom_today"}, "codes_to_report": ["J02.9"]}
+{"id": "family_member", "note": "Complaint: cough for 2 days. Mother has diabetes. Impression: Acute bronchitis.", "expected": {"cough": "not_coded J20.9", "diabetes": "not_a_symptom_today"}, "codes_to_report": ["J20.9"]}
+{"id": "no_diagnosis", "note": "Complaint: headache and dizziness for 2 days.", "expected": {"headache": "coded R51.9", "dizziness": "coded R42"}}
+{"id": "two_diagnoses", "note": "Complaint: abdominal pain for 1 week. Impression: Gastritis and constipation.", "expected": {"abdominal pain": "not_coded"}, "codes_to_report": ["K29.70", "K59.00"]}
+{"id": "partly_explained", "note": "Complaint: cough for 3 weeks, swelling of both feet. Impression: Acute bronchitis.", "expected": {"cough": "not_coded J20.9", "swelling": "coded R60.0"}}
+{"id": "not_enough_written", "note": "Complaint: pain for 2 days. Impression: Urinary tract infection.", "expected": {"pain": "query"}, "codes_to_report": ["N39.0"]}
+{"id": "excludes1_pair", "note": "Complaint: sore throat. Impression: Acute pharyngitis.", "expected": {"sore throat": "not_coded J02.9"}, "codes_to_report": ["J02.9"]}
+{"id": "gastroenteritis", "note": "Complaint: loose motions 5 episodes since yesterday, vomiting twice. Impression: Acute gastroenteritis.", "expected": {"loose motions": "not_coded K52.9", "vomiting": "not_coded K52.9"}, "codes_to_report": ["K52.9"]}
+{"id": "otitis_media", "note": "Complaint: right ear pain for 2 days with fever. Impression: Acute otitis media, right ear.", "expected": {"ear pain": "not_coded H66.91", "fever": "not_coded H66.91"}, "codes_to_report": ["H66.91"]}
+{"id": "known_failure_hfmd", "note": "Complaint: fever and rash. Impression: Hand, foot and mouth disease.", "codes_to_report": ["B08.4"]}
