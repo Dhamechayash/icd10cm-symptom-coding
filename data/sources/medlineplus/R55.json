@@ -1,0 +1,21 @@
+{
+ "code": "R55",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R55&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Fainting",
+   "url": "https://medlineplus.gov/fainting.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Fainting is a temporary loss of consciousness. If you're about to faint, you'll feel dizzy, lightheaded, or nauseous. Your field of vision may \"white out\" or \"black out.\" Your skin may be cold and clammy. You lose muscle control at the same time, and may fall down.\nFainting usually happens when your blood pressure drops suddenly, causing a decrease in blood flow to your brain. It is more common in older people. Some causes of fainting include:\nHeat or dehydration\nEmotional distress\nStanding up too quickly\nCertain medicines\nDrop in blood sugar\nHeart problems\nWhen someone faints, make sure that the airway is clear and check for breathing. The person should stay lying down for 10-15 minutes. Most people recover completely. Fainting is usually nothing to worry about, but it can sometimes be a sign of a serious problem. If you faint, it's important to see your health care provider and find out why it happened."
+  },
+  {
+   "title": "Fainting",
+   "url": "https://medlineplus.gov/ency/article/003092.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Fainting may occur while or after you:\nCough very hard\nHave a bowel movement, especially if you are straining\nHave been standing in one place for too long\nUrinate, especially at night or after lying down for a prolonged period\nFainting can also be related to:\nEmotional distress\nFear\nSevere pain\nOther causes of fainting, some of which may be more serious, include:\nCertain medicines, including those used for anxiety, depression , and high blood pressure. These medicines may cause a drop in blood pressure.\nDrug or alcohol use.\nHeart disease, such as abnormal heart rhythm, heart attack, or stroke.\nRapid and deep breathing ( hyperventilation ).\nLow blood sugar (hypoglycemia).\nSeizures .\nSudden drop in blood pressure, such as from bleeding or being severely dehydrated .\nStanding up suddenly from a lying position."
+  }
+ ]
+}

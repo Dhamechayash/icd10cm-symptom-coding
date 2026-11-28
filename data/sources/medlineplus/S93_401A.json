@@ -1,0 +1,35 @@
+{
+ "code": "S93.401A",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=S93.401A&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Ankle Injuries and Disorders",
+   "url": "https://medlineplus.gov/ankleinjuriesanddisorders.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your ankle bone and the ends of your two lower leg bones make up the ankle joint. Your ligaments, which connect bones to one another, stabilize and support it. Your muscles and tendons move it.\nThe most common ankle problems are sprains and fractures (broken bones). A sprain is an injury to the ligaments. It may take a few weeks to many months to heal completely. A fracture is a break in a bone. You can also injure other parts of the ankle such as tendons, which join muscles to bone, and cartilage, which cushions your joints. Ankle sprains and fractures are common sports injuries ."
+  },
+  {
+   "title": "Sprains and Strains",
+   "url": "https://medlineplus.gov/sprainsandstrains.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "A sprain is a stretched or torn ligament. Ligaments are tissues that connect bones at a joint. Falling, twisting, or getting hit can all cause a sprain. Ankle and wrist sprains are common. Symptoms include pain, swelling, bruising, and being unable to move your joint. You might feel a pop or tear when the injury happens.\nA strain is a stretched or torn muscle or tendon. Tendons are tissues that connect muscle to bone. Twisting or pulling these tissues can cause a strain. Strains can happen suddenly or develop over time. Back and hamstring muscle strains are common. Many people get strains playing sports. Symptoms include pain, muscle spasms, swelling, and trouble moving the muscle.\nAt first, treatment of both sprains and strains usually involves resting the injured area, icing it, wearing a bandage or device that compresses the area, and medicines. Later treatment might include exercise and physical therapy.\nNIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases"
+  },
+  {
+   "title": "Ankle pain",
+   "url": "https://medlineplus.gov/ency/article/003167.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Ankle pain is often due to an ankle sprain.\nAn ankle sprain is an injury to one or more ligaments, which connect bones to one another.\nIn most cases, the ankle is twisted inward, causing small tears in the ligaments. The tearing leads to swelling and bruising, making it difficult to bear weight on the joint.\nThe ligament injuries are more common on the outside of your ankle but the inside ligaments can tear also.\nIn addition to ankle sprains, ankle pain can be caused by:\nDamage or swelling of tendons (which join muscles to bone) or cartilage (which cushions joints)\nInfection in the ankle joint\nOsteoarthritis , gout , rheumatoid arthritis , Reiter syndrome , and other types of arthritis\nProblems in areas near the ankle that can cause you to feel pain in the ankle include:\nBlockage of blood vessels in the leg\nHeel pain or injuries\nTendinitis around the ankle joint\nNerve injuries (such as tarsal tunnel syndrome or sciatica )"
+  },
+  {
+   "title": "Foot, leg, and ankle swelling",
+   "url": "https://medlineplus.gov/ency/article/003104.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Foot, leg, and ankle swelling is common when the person also:\nIs overweight\nHas a blood clot in the leg\nIs older\nHas a leg infection\nHas veins in the legs that cannot properly circulate blood back to the heart (called venous insufficiency, most often due to varicose veins)\nInjury or surgery involving the leg, ankle, or foot can also cause swelling. Swelling may also occur after pelvic surgery, especially for cancer.\nLong airplane flights or car rides, as well as standing for long periods of time, often lead to some swelling in the feet and ankles.\nSwelling may occur in women who take estrogen, or during parts of the menstrual cycle. Most women have some swelling during pregnancy. More severe swelling during pregnancy may be a sign of preeclampsia , a serious condition that includes high blood pressure and significant swelling.\nSwollen legs may be a sign of heart failure , kidney failure , or liver failure . In these conditions, there is too much fluid in the body, and it collects in the legs.\nCertain medicines may also cause your legs to swell. Some of these are:\nAntidepressants, including MAO inhibitors and tricyclics\nBlood pressure medicines called calcium channel blockers\nHormones, such as estrogen (in birth control pills or hormone replacement therapy) and testosterone\nNonsteroidal anti-inflammatory drugs (NSAIDs)\nSteroids"
+  }
+ ]
+}

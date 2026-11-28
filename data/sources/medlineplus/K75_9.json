@@ -1,0 +1,77 @@
+{
+ "code": "K75.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=K75.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Hepatitis",
+   "url": "https://medlineplus.gov/hepatitis.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "What is hepatitis?\nHepatitis is inflammation of the liver . Inflammation is swelling that happens when tissues of the body are injured or infected. It can damage your liver. This swelling and damage can affect how well your liver functions.\nHepatitis can be an acute (short-term) infection or a chronic (long-term) infection. Some types of hepatitis cause only acute infections. Other types can cause both acute and chronic infections.\nWhat causes hepatitis?\nThere are different types of hepatitis, with different causes:\nViral hepatitis is the most common type. It is caused by one of several viruses -- hepatitis viruses A , B , C , D, and E. In the United States, A, B, and C are the most common.\nAlcoholic hepatitis is caused by heavy alcohol use\nToxic hepatitis can be caused by certain poisons, chemicals, medicines, or supplements\nAutoimmune hepatitis is a chronic type in which your body's immune system attacks your liver. The cause is not known, but genetics and your environment may play a role.\nHow is viral hepatitis spread?\nHepatitis A and hepatitis E usually spread through contact with food or water that was contaminated with an infected person's stool. You can also get hepatitis E by eating undercooked pork, deer, or shellfish.\nHepatitis B, hepatitis C, and hepatitis D spread through contact with the blood of someone who has the disease. Hepatitis B and D may also spread through contact with other body fluids. This can happen in many ways, such as sharing drug needles or having unprotected sex.\nWho is at risk for hepatitis?\nThe risks are different for the different types of hepatitis. For example, with most of the viral types, your risk is higher if you have unprotected sex. People who drink a lot over long periods of time are at risk for alcoholic hepatitis.\nWhat are the symptoms of hepatitis?\nSome people with hepatitis do not have symptoms and do not know they are infected. If you do have symptoms, they may include:\nFever\nFatigue\nLoss of appetite\nNausea and/or vomiting\nAbdominal pain\nDark urine\nClay-colored bowel movements\nJoint pain\nJaundice , yellowing of your skin and eyes\nIf you have an acute infection, your symptoms can start anywhere between 2 weeks to 6 months after you got infected. If you have a chronic infection, you may not have symptoms until many years later.\nWhat other problems can hepatitis cause?\nChronic hepatitis can lead to complications such as cirrhosis (scarring of the liver), liver failure, and liver cancer . Early diagnosis and treatment of chronic hepatitis may prevent these complications.\nHow is hepatitis diagnosed?\nTo diagnose hepatitis, your health care provider:\nWill ask about your symptoms and medical history\nWill do a physical exam\nWill likely do blood tests, including tests for viral hepatitis\nMight do imaging tests , such as an ultrasound , CT scan , or MRI\nMay need to do a liver biopsy to get a clear diagnosis and check for liver damage\nWhat are the treatments for hepatitis?\nTreatment for hepatitis depends on which type you have and whether it is acute or chronic. Acute viral hepatitis often goes away on its own. To feel better, you may just need to rest and get enough fluids. But in some cases, it may be more serious. You might even need treatment in a hospital.\nThere are different medicines to treat the different chronic types of hepatitis. Possible other treatments may include surgery and other medical procedures. People who have alcoholic hepatitis need to stop drinking. If your chronic hepatitis leads to liver failure or liver cancer, you may need a liver transplant .\nCan hepatitis be prevented?\nThere are different ways to prevent or lower your risk for hepatitis, depending on the type of hepatitis. For example, not drinking too much alcohol can prevent alcoholic hepatitis. There are vaccines to prevent hepatitis A and B. Autoimmune hepatitis cannot be prevented.\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Autoimmune hepatitis",
+   "url": "https://medlineplus.gov/ency/article/000245.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Symptoms may include:\nFatigue\nGeneral discomfort, uneasiness, or ill feeling ( malaise )\nItching\nLoss of appetite\nNausea or vomiting\nJoint pain\nPale or clay-colored stools\nDark urine\nAbdominal distention\nAbsence of menstruation (amenorrhea) may also be a symptom."
+  },
+  {
+   "title": "Autoimmune hepatitis",
+   "url": "https://medlineplus.gov/ency/article/000245.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Tests for autoimmune hepatitis include the following blood tests:\nLiver function tests.\nAnti-liver kidney microsome type 1 antibody (anti LKM-1).\nAnti-nuclear antibody ( ANA ).\nAnti-smooth muscle antibody (SMA).\nSerum IgG.\nLiver biopsy to look for long-term hepatitis.\nYou may also have an ultrasound of your liver."
+  },
+  {
+   "title": "Autoimmune hepatitis",
+   "url": "https://medlineplus.gov/ency/article/000245.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "This form of hepatitis is an autoimmune disease . The body's immune system cannot tell the difference between healthy body tissue and harmful, outside substances. The result is an immune response that destroys normal body tissues.\nLiver inflammation, or hepatitis, may occur along with other autoimmune diseases. These include:\nGraves disease\nInflammatory bowel disease\nRheumatoid arthritis\nScleroderma\nSjögren syndrome\nSystemic lupus erythematosus\nThyroiditis\nType 1 diabetes\nUlcerative colitis\nAutoimmune hepatitis may occur in family members of people with autoimmune diseases. There may be a genetic cause.\nThis disease is most common in girls and women."
+  },
+  {
+   "title": "Drug-induced liver injury",
+   "url": "https://medlineplus.gov/ency/article/000226.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Symptoms may include:\nAbdominal pain\nDark urine\nDiarrhea\nFatigue\nFever\nHeadache\nJaundice\nLoss of appetite\nNausea and vomiting\nRash\nWhite or clay-colored stools\nItching"
+  },
+  {
+   "title": "Drug-induced liver injury",
+   "url": "https://medlineplus.gov/ency/article/000226.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "You will have blood tests to check liver function. Liver enzyme levels will be high if you have the condition. Other blood tests may be helpful.\nYour provider will do a physical exam to check for an enlarged liver and abdominal tenderness in the right upper part of the belly area. A rash or fever may be part of some medicine reactions that affect the liver.\nYou will have imaging tests of the liver, such as an ultrasound, CT scan, or MRI."
+  },
+  {
+   "title": "Drug-induced liver injury",
+   "url": "https://medlineplus.gov/ency/article/000226.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "The liver helps the body break down certain medicines. These include some medicines that you buy over-the-counter or your health care provider prescribes for you. When increased numbers of toxic breakdown products occur, this can make you more likely to get liver damage. Some medicines are directly toxic to the liver, or may cause an allergic response.\nSome medicines can cause hepatitis with small doses, even if the liver breakdown system is normal. Large doses of many medicines can damage a normal liver.\nMany different medicines can cause drug-induced hepatitis.\nPainkillers and fever reducers that contain acetaminophen are a common cause of liver injury, particularly when taken in doses greater than those recommended. People who drink alcohol to excess are more likely to have this problem.\nNonsteroidal anti-inflammatory drugs (NSAIDs), such as ibuprofen, diclofenac, and naproxen, may also cause drug-induced hepatitis.\nOther medicines that can lead to liver injury include:\nAmiodarone\nAnabolic steroids\nBirth control pills\nChlorpromazine\nErythromycin\nHalothane (a type of anesthesia)\nMethyldopa\nIsoniazid\nMethotrexate\nStatins\nSulfa drugs\nTetracyclines\nAmoxicillin-clavulanate\nSome anti-seizure medicines\nDisulfiram\nNiacin\nAzathoaprine\nKetoconazole"
+  },
+  {
+   "title": "Hepatitis",
+   "url": "https://medlineplus.gov/ency/article/001154.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Hepatitis may start and get better quickly. It may also become a long-term condition. In some cases, hepatitis may lead to liver damage, liver failure, cirrhosis, liver cancer, or even death.\nThere are several factors that can affect how severe the condition is. These may include the cause of the liver damage and any illnesses you have. Hepatitis A, for example, is most often short-term and does not lead to chronic liver problems.\nThe symptoms of hepatitis include:\nPain or bloating in the belly area\nDark urine and pale or clay-colored stools\nFatigue\nLow grade fever\nItching\nJaundice (yellowing of the skin or eyes)\nLoss of appetite\nNausea and vomiting\nWeight loss\nYou may not have symptoms when first infected with hepatitis B or C. You can still develop liver failure later. If you have any risk factors for either type of hepatitis, ask your health care provider whether you should be tested for them."
+  },
+  {
+   "title": "Hepatitis",
+   "url": "https://medlineplus.gov/ency/article/001154.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "You will have a physical exam to look for:\nEnlarged and tender liver\nFluid in the abdomen (ascites)\nYellowing of the skin\nYou may have lab tests to diagnose and monitor your condition, including:\nUltrasound, MRI , or other imaging of the abdomen\nAutoimmune and other blood markers\nBlood tests to diagnose Hepatitis A, B, or C or other viruses that cause hepatitis\nLiver function tests and liver enzymes\nLiver biopsy to check for liver damage (may be needed in some cases)\nParacentesis (if fluid is in your abdomen)"
+  },
+  {
+   "title": "Hepatitis",
+   "url": "https://medlineplus.gov/ency/article/001154.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Hepatitis can be caused by:\nImmune cells in the body attacking the liver (autoimmune hepatitis)\nInfections from viruses (such as hepatitis A, hepatitis B, or hepatitis C), bacteria, fungi, or parasites\nLiver damage from alcohol or other toxin (such as Amanita mushrooms)\nMedicines, such as an overdose of acetaminophen; other medicines as well as OTC supplements and herbs may also cause acute hepatitis\nFatty liver\nLiver disease can also be caused by inherited diseases such as cystic fibrosis or hemochromatosis, a condition that involves having too much iron in your body.\nOther causes include Wilson disease, a disorder in which the body retains too much copper."
+  }
+ ]
+}

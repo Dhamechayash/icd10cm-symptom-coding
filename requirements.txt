@@ -1,0 +1,5 @@
+# Runtime: Python >= 3.10 standard library only.
+# Tests:
+pytest>=7
+# Optional (--llm): language-model fallback
+# anthropic>=1.0

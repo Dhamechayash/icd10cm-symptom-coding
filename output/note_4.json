@@ -1,0 +1,169 @@
+{
+  "note_id": "note_4",
+  "diagnoses": [
+    {
+      "text": "Gastro-oesophageal reflux disease",
+      "code": "K21.9",
+      "description": "Gastro-esophageal reflux disease without esophagitis",
+      "certainty": "established",
+      "reportable": true,
+      "evidence": "Gastro-oesophageal reflux disease",
+      "span": [
+        129,
+        162
+      ],
+      "code_source": [
+        "Index: Disease, diseased, gastroesophageal reflux -> K21.9"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "text": "burning in the upper abdomen",
+      "evidence": "burning in the upper abdomen and burping after meals",
+      "span": [
+        11,
+        39
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "symptom_code": "R12",
+      "code_source": [
+        "Index: Heartburn -> R12"
+      ]
+    },
+    {
+      "text": "burping",
+      "evidence": "burning in the upper abdomen and burping after meals",
+      "span": [
+        44,
+        51
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "symptom_code": "R14.2",
+      "code_source": [
+        "Index: Eructation -> R14.2"
+      ]
+    },
+    {
+      "text": "pain in the right knee",
+      "evidence": "Also pain in the right knee after a fall yesterday",
+      "span": [
+        70,
+        92
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "laterality": "right",
+      "symptom_code": "M25.561",
+      "code_source": [
+        "Index: Pain, joint, knee -> M25.56-",
+        "M25.56 -> M25.561 (Pain in right knee; matches note words)"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "symptom": "burning in the upper abdomen",
+      "evidence": "burning in the upper abdomen and burping after meals",
+      "outcome": "not_coded",
+      "explained_by": "K21.9",
+      "explained_by_text": "Gastro-oesophageal reflux disease",
+      "guideline": "I.B.5",
+      "also_cites": [
+        "I.C.18.b"
+      ],
+      "reason": "Burning in the upper abdomen is routinely part of Gastro-oesophageal reflux disease: 'Gastroesophageal reflux disease' (Symptoms) lists it among the symptoms.",
+      "association_evidence": [
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Gastroesophageal reflux disease' (Symptoms), retrieved 2026-11-28",
+          "quote": "Typical symptoms of GERD are: ... Heartburn or a burning pain in the chest",
+          "url": "https://medlineplus.gov/ency/article/000265.htm",
+          "matched_term": "heartburn"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Gastroesophageal reflux disease - children' (Symptoms), retrieved 2026-11-28",
+          "quote": "Reflux and heartburn .",
+          "url": "https://medlineplus.gov/ency/article/007688.htm",
+          "matched_term": "heartburn"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Connect (NLM) health topic summary: 'GERD' (Summary), retrieved 2026-11-28",
+          "quote": "The most common symptom of GERD is heartburn .",
+          "url": "https://medlineplus.gov/gerd.html",
+          "matched_term": "heartburn"
+        }
+      ]
+    },
+    {
+      "symptom": "burping",
+      "evidence": "burning in the upper abdomen and burping after meals",
+      "outcome": "not_coded",
+      "explained_by": "K21.9",
+      "explained_by_text": "Gastro-oesophageal reflux disease",
+      "guideline": "I.B.5",
+      "also_cites": [
+        "I.C.18.b"
+      ],
+      "reason": "Burping is routinely part of Gastro-oesophageal reflux disease: 'Gastroesophageal reflux disease - children' (Symptoms) lists it among the symptoms.",
+      "association_evidence": [
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Gastroesophageal reflux disease - children' (Symptoms), retrieved 2026-11-28",
+          "quote": "Hiccups or burps.",
+          "url": "https://medlineplus.gov/ency/article/007688.htm",
+          "matched_term": "burp"
+        },
+        {
+          "type": "reference_symptom",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Belching' (Causes), retrieved 2026-11-28",
+          "quote": "Abnormal belching may be due to: ... Acid reflux disease (also called gastroesophageal reflux disease or GERD)",
+          "url": "https://medlineplus.gov/ency/article/003080.htm",
+          "matched_term": "Gastro-oesophageal reflux disease"
+        }
+      ]
+    },
+    {
+      "symptom": "pain in the right knee",
+      "evidence": "Also pain in the right knee after a fall yesterday",
+      "outcome": "coded",
+      "code": "M25.561",
+      "code_description": "Pain in right knee",
+      "guideline": "I.B.6",
+      "also_cites": [
+        "I.C.18.a"
+      ],
+      "reason": "Pain in the right knee (musculoskeletal) is not routinely part of Gastro-oesophageal reflux disease (K21.9) (digestive); no consulted source links them, so it is coded separately.",
+      "coder_note": "The note links this symptom to an injury; if the provider documents a specific injury (Chapter 19), that injury code replaces the symptom code.",
+      "sources_searched": [
+        "ICD-10-CM FY2026 Tabular List (Excludes1 notes and inclusion terms)",
+        "MedlinePlus documents for K21.9 (cache)",
+        "MedlinePlus documents for M25.561 (cache)"
+      ]
+    }
+  ],
+  "codes_to_report": [
+    "K21.9",
+    "M25.561"
+  ],
+  "meta": {
+    "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+    "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+    "guidelines_cited": {
+      "I.B.5": "Conditions that are an integral part of a disease process. Signs and symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+      "I.B.6": "Conditions that are not an integral part of a disease process. Additional signs and symptoms that may not be associated routinely with a disease process should be coded when present.",
+      "I.C.18.a": "Use of symptom codes. Codes that describe symptoms and signs are acceptable for reporting purposes when a related definitive diagnosis has not been established (confirmed) by the provider.",
+      "I.C.18.b": "Use of a symptom code with a definitive diagnosis code. Codes for signs and symptoms may be reported in addition to a related definitive diagnosis when the sign or symptom is not routinely associated with that diagnosis ... Signs or symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification."
+    },
+    "pipeline_version": "1.0.0",
+    "input_sha256": "0c3d8a28118ed53a8ad8f5bab6e770a0d7212fc959744af9f2d8e24aeca1caea",
+    "llm": "not used"
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "code": "M54.30",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=M54.30&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Sciatica",
+   "url": "https://medlineplus.gov/sciatica.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Sciatica is a symptom of a problem with the sciatic nerve, the largest nerve in the body. It controls muscles in the back of your knee and lower leg and provides feeling to the back of your thigh, part of your lower leg, and the sole of your foot. When you have sciatica, you have pain, weakness, numbness, or tingling. It can start in the lower back and extend down your leg to your calf, foot, or even your toes. It's usually on only one side of your body.\nCauses of sciatica include:\nA ruptured intervertebral disk\nNarrowing of the spinal canal that puts pressure on the nerve, called spinal stenosis\nAn injury such as a pelvic fracture.\nIn many cases no cause can be found.\nSometimes sciatica goes away on its own. Treatment, if needed, depends on the cause of the problem. It may include exercises, medicines, and surgery."
+  },
+  {
+   "title": "Sciatica",
+   "url": "https://medlineplus.gov/ency/article/000686.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Sciatica pain can vary widely. It may feel like a mild tingling, dull ache, or burning sensation. In some cases, the pain is severe enough to make a person unable to move.\nThe pain most often occurs on one side of the body. Some people have sharp pain in one part of the leg or hip and numbness in other parts. The pain or numbness may also be felt on the back of the calf or on the sole of the foot. The affected leg may feel weak. Sometimes, your foot gets caught on the ground when walking.\nThe pain may start slowly. It may get worse:\nAfter standing or sitting\nDuring certain times of the day, such as at night\nWhen sneezing, coughing, or laughing, especially if caused by a herniated disk\nWhen bending backward or walking more than a few yards or meters, especially if caused by spinal stenosis\nWhen straining or holding your breath, such as during a bowel movement"
+  },
+  {
+   "title": "Sciatica",
+   "url": "https://medlineplus.gov/ency/article/000686.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider will perform a physical exam. This may show:\nWeakness when bending the knee\nDifficulty bending the foot inward or down\nDifficulty walking on your toes\nDifficulty bending forward or backward\nAbnormal or weak reflexes\nLoss of sensation or numbness\nPain when lifting the leg straight up when you're lying on the exam table\nTests are often not needed unless pain is severe or long-lasting. If tests are ordered, they may include:\nX-ray , MRI , or other imaging tests of the spine\nBlood tests"
+  },
+  {
+   "title": "Sciatica",
+   "url": "https://medlineplus.gov/ency/article/000686.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Sciatica occurs when there is pressure on or damage to the sciatic nerve. This nerve starts in the lower back and runs down the back of each leg. This nerve regulates the muscles of the back of the knee and lower leg. It also provides sensation to the back of the thigh, the outer and back part of the lower leg, and the sole of the foot.\nCommon causes of sciatica include:\nSlipped or herniated disk\nSpinal stenosis\nPiriformis syndrome (a pain disorder involving the narrow muscle in the buttocks)\nPelvic injury or fracture\nTumors\nSpondylolisthesis\nMen age 30 and 50 years are more likely to have sciatica."
+  }
+ ]
+}

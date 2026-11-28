@@ -1,0 +1,35 @@
+{
+ "code": "A90",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=A90&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Dengue",
+   "url": "https://medlineplus.gov/dengue.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "What is dengue?\nDengue is a viral infection . It can be caused by four related viruses. You can get it if an infected mosquito bites you. It is common in warm, wet areas of the world. Although rare, it can be found in some parts of the United States. Outbreaks are more common during rainy seasons.\nHow does dengue spread?\nDengue spreads to people through the bite of an infected mosquito. It does not spread directly from person to person. However, the infection can be passed to the baby during pregnancy. In rare cases, it can spread through a blood transfusion , organ transplant , or needle stick injury (an accidental injury from a used needle)..\nWhat are the symptoms of dengue and severe dengue?\nAbout one in four people infected with dengue will get sick. For those who do get sick, the infection can be mild or severe. The symptoms of dengue include:\nA high fever\nNausea and vomiting\nRash\nAches and pains (eye pain, usually behind the eyes, and pain in the muscles, joints, or bones)\nThe symptoms usually last two to seven days.\nSevere dengue is a serious form of the illness. About 1 in 20 people who get sick with dengue will develop severe dengue. It can cause shock , internal bleeding, and even death. People are more likely to develop severe dengue if they have had dengue before, are pregnant, or are infants.\nWatch for signs and symptoms of severe dengue. Warning signs usually begin about 24 - 48 hours after your fever has gone away. If you or your family member have these signs, get immediate medical care:\nSevere abdominal (belly) pain and tenderness\nVomiting at least 3 times in 24 hours\nBleeding from the nose or gums\nVomiting blood, or blood in the stool (poop)\nFeeling tired, restless, or irritable\nHow is dengue diagnosed?\nThere is a blood test which can show if you have been infected with dengue.\nWhat are the treatments for dengue?\nThere is no specific medicine to treat dengue. Most people will get better after about a week. But if you think you might have dengue:\nSee a health care provider and mention any recent travel.\nRest as much as possible.\nTake acetaminophen to control fever and relieve pain. But do not take aspirin or ibuprofen.\nDrink plenty of fluids to prevent dehydration .\nSevere dengue often requires care at a hospital.\nCan dengue be prevented?\nIn the United States, a dengue vaccine is approved for children who are ages 9 - 16. They must also have previously had dengue and live in areas where dengue is common.\nYou can also help prevent dengue by avoiding mosquito bites:\nWear insect repellent with DEET or another U.S. Environmental Protection Agency (EPA)-registered insect repellent. Make sure to follow the instructions for using the repellant.\nWear clothes that cover your arms, legs and feet.\nClose unscreened doors and windows.\nCenters for Disease Control and Prevention"
+  },
+  {
+   "title": "Dengue fever",
+   "url": "https://medlineplus.gov/ency/article/001374.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Dengue fever begins with a sudden high fever, often as high as 105°F (40.6°C), 4 to 7 days after the infection.\nA flat, red rash may appear over most of the body 2 to 5 days after the fever starts. A second rash, which looks like measles , appears later in the disease. Infected people may have increased skin sensitivity and are very uncomfortable.\nOther symptoms include:\nFatigue\nHeadache (especially behind the eyes)\nJoint aches (often severe)\nMuscle aches (often severe)\nNausea and vomiting\nSwollen lymph nodes\nCough\nSore throat\nNasal stuffiness\nSymptoms of severe dengue can occur 24 to 48 hours after the fever has gone away. Severe symptoms include:\nSevere stomach pain and tenderness\nVomiting often (at least 3 times in 24 hours)\nBleeding from the nose or gums\nVomiting blood or passing blood in the stools or urine\nBleeding under the skin (looks like bruises)\nDifficulty breathing, rapid breathing\nFeeling tired, restless, or irritable\nIf you or anyone you know has symptoms of severe dengue, call 911 or the local emergency number right away."
+  },
+  {
+   "title": "Dengue fever",
+   "url": "https://medlineplus.gov/ency/article/001374.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Tests that may be done to diagnose this condition include:\nAntibody titer for dengue virus types\nComplete blood count (CBC)\nPolymerase chain reaction (PCR) test for dengue virus types\nLiver function tests"
+  },
+  {
+   "title": "Dengue fever",
+   "url": "https://medlineplus.gov/ency/article/001374.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Dengue fever is caused by 1 of 4 different but related viruses. It is spread by the bite of mosquitoes, most commonly the mosquito Aedes aegypti , which is found in tropic and subtropic regions. This area includes parts of:\nThe Indonesian archipelago into northeastern Australia\nSouth and Central America\nSoutheast Asia\nSub-Saharan Africa\nThe Caribbean (including Puerto Rico and US Virgin Islands)\nDengue fever is rare in the US mainland, but has been found in Hawaii, Florida, and Texas. Since 2022, dengue has also been reported in California and Arizona.\nMany cases in the United States occur when someone travels to an area where dengue is present and returns home with the illness. Dengue cannot spread from human to human."
+  }
+ ]
+}

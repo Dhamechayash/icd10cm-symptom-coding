@@ -1,0 +1,42 @@
+{
+ "code": "K58.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=K58.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Irritable Bowel Syndrome",
+   "url": "https://medlineplus.gov/irritablebowelsyndrome.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Irritable bowel syndrome (IBS) is a problem that affects the large intestine. It can cause abdominal cramping, bloating, and a change in bowel habits. Some people with the disorder have constipation. Some have diarrhea. Others go back and forth between the two. Although IBS can cause a great deal of discomfort, it does not harm the intestines.\nIBS is common. It affects about twice as many women as men and is most often found in people younger than 45 years. No one knows the exact cause of IBS. There is no specific test for it. Your doctor may run tests to be sure you don't have other diseases. These tests may include stool sampling tests, blood tests, and x-rays. Your doctor may also do a test called a sigmoidoscopy or colonoscopy . Most people diagnosed with IBS can control their symptoms with diet, stress management, probiotics, and medicine.\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Irritable Bowel Syndrome (IBS)",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Discusses symptoms and treatment of IBS, a group of symptoms that occur together, including repeated pain in your abdomen and changes in your bowel movements."
+  },
+  {
+   "title": "Irritable bowel syndrome - adults",
+   "url": "https://medlineplus.gov/ency/article/000246.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "IBS symptoms vary from person to person, and range from mild to severe. Most people have mild symptoms. You are said to have IBS when symptoms are present for at least 3 days a month for a period of 3 months or more.\nThe main symptoms include:\nAbdominal pain and cramps\nGas\nFullness\nBloating\nChange in bowel habits. You can have either diarrhea (IBS-D), or constipation (IBS-C).\nPain and other symptoms will often be reduced or go away after a bowel movement. The pain should not occur when you are sleeping, and should not wake you up from sleep. Symptoms may flare up when there is a change in the frequency of your bowel movements.\nPeople with IBS may go back and forth between having constipation and diarrhea or have or mostly have one or the other. This is called mixed irritable bowel syndrome, or IBS-M.\nIf you have IBS with diarrhea, you will have frequent, loose, watery stools. You may have an urgent need to have a bowel movement, which may be hard to control.\nIf you have IBS with constipation, you will have a hard time passing stool, as well as fewer bowel movements. You may need to strain with a bowel movement and have cramps. Often, only a small amount or no stool at all will pass.\nThe symptoms may get worse for a few weeks or a month, and then decrease for a while. In other cases, symptoms are present most of the time.\nYou may also lose your appetite if you have IBS. However, blood in stools and unintentional weight loss are not a part of IBS. If you have these symptoms, you should work with your health care provider to find out why."
+  },
+  {
+   "title": "Irritable bowel syndrome - adults",
+   "url": "https://medlineplus.gov/ency/article/000246.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "There is no test to diagnose IBS. Most of the time, your provider can diagnose IBS based on your symptoms. Eating a lactose-free diet for 2 weeks may help your provider identify lactose intolerance that may be due to lactase deficiency .\nThe following tests may be done to check for other problems:\nBlood tests to see if you have celiac disease or a low blood count ( anemia )\nStool exam for occult blood (blood that is not visible)\nStool cultures to check for an infection\nStool test to find excess fat that may be due to a lack of enzyme production by the pancreas\nMicroscopic exam of a stool sample for parasites\nStool exam for a substance called fecal calprotectin\nBreath test to check for small intestinal bacterial overgrowth (SIBO), which has similar symptoms to IBS\nYour provider may recommend a colonoscopy . During this test, a flexible tube is inserted through the anus to examine the colon. You may need this test if:\nSymptoms began later in life (age 50 or over)\nYou have symptoms such as weight loss or bloody stools\nYou have abnormal blood tests (such as a low blood count)\nOther disorders that can cause similar symptoms include:\nCeliac disease\nColon cancer (cancer rarely causes typical IBS symptoms, unless symptoms such as weight loss, blood in the stools, or abnormal blood tests are also present)\nCrohn disease or ulcerative colitis\nSmall intestinal bacterial overgrowth (SIBO)\nExocrine pancreas insufficiency (EPI)"
+  },
+  {
+   "title": "Irritable bowel syndrome - adults",
+   "url": "https://medlineplus.gov/ency/article/000246.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "The reasons why IBS develops are not clear. It can occur after a bacterial infection or a parasitic infection (such as giardiasis) of the intestines. This is called postinfectious IBS. There may also be other triggers, including stress.\nThe intestines are connected to the brain by hormone and nerve signals that go back and forth between the bowel and the brain. These signals affect bowel function and symptoms. The nerves can become more active during stress. This can cause the intestines to be more sensitive and contract more.\nIBS can occur at any age. Often, it begins in the teen years or early adulthood and can occur in children. It is twice as common in women as in men.\nIt is less likely to begin in people above 50 years of age.\nAbout 10% to 15% of people in the United States have symptoms of IBS. It is the most common intestinal problem that causes people to be referred to a bowel specialist (gastroenterologist)."
+  }
+ ]
+}

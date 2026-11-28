@@ -1,0 +1,56 @@
+{
+ "code": "J20.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=J20.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Acute Bronchitis",
+   "url": "https://medlineplus.gov/acutebronchitis.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Bronchitis is an inflammation of the bronchial tubes, the airways that carry air to your lungs. It causes a cough that often brings up mucus. It can also cause shortness of breath, wheezing, a low fever, and chest tightness. There are two main types of bronchitis: acute and chronic .\nMost cases of acute bronchitis get better within several days. But your cough can last for several weeks after the infection is gone.\nThe same viruses that cause colds and the flu often cause acute bronchitis. These viruses spread through the air when people cough, or through physical contact (for example, on unwashed hands). Being exposed to tobacco smoke, air pollution, dust, vapors, and fumes can also cause acute bronchitis. Less often, bacteria can also cause acute bronchitis.\nTo diagnose acute bronchitis, your health care provider will ask about your symptoms and listen to your breathing. You may also have other tests.\nTreatments include rest, fluids, and aspirin (for adults) or acetaminophen to treat fever. A humidifier or steam can also help. You may need inhaled medicine to open your airways if you are wheezing. Antibiotics won't help if the cause is viral. You may get antibiotics if the cause is bacterial.\nNIH: National Heart, Lung, and Blood Institute"
+  },
+  {
+   "title": "Acute bronchitis",
+   "url": "https://medlineplus.gov/ency/article/001087.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Some symptoms of acute bronchitis are:\nChest discomfort\nCough that produces mucus -- the mucus may be clear or yellow-green\nFatigue\nFever -- usually low-grade\nShortness of breath that gets worse with activity\nWheezing , in people with asthma\nEven after acute bronchitis has cleared, you may have a dry or nagging cough that lasts for 1 to 4 weeks.\nSometimes it can be hard to know if you have pneumonia or bronchitis. If you have pneumonia, you are more likely to have a high fever and chills, feel sicker, or feel more short of breath."
+  },
+  {
+   "title": "Acute bronchitis",
+   "url": "https://medlineplus.gov/ency/article/001087.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider will listen to the breathing sounds in your lungs with a stethoscope. Your breathing may sound abnormal or rough.\nTests may include:\nChest x-ray , if your provider suspects pneumonia\nPulse oximetry, a painless test that helps determine the amount of oxygen in your blood by using a device placed on the end of your finger"
+  },
+  {
+   "title": "Acute bronchitis",
+   "url": "https://medlineplus.gov/ency/article/001087.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "When acute bronchitis occurs, it almost always comes after having a cold or flu-like illness. At first, it affects your nose, sinuses, and throat. Then it spreads to the airways that lead to your lungs. Bronchitis is usually caused by a virus.\nSometimes, bacteria also infect your airways. This is more common in people with chronic obstructive pulmonary disease (COPD).\nChronic bronchitis is a long-term condition. To be diagnosed with chronic bronchitis, you must have a cough with mucus on most days for at least 3 months."
+  },
+  {
+   "title": "Industrial bronchitis",
+   "url": "https://medlineplus.gov/ency/article/000072.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Symptoms may include any of the following:\nCough that brings up mucus (sputum)\nShortness of breath\nWheezing"
+  },
+  {
+   "title": "Industrial bronchitis",
+   "url": "https://medlineplus.gov/ency/article/000072.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider will listen to your lungs using a stethoscope. Wheezing sounds or crackles may be heard.\nTests that may be ordered include:\nChest CT scan\nChest x-ray\nPulmonary function tests (to measure breathing capacity and how well the lungs are functioning)\nPulse oximetry or arterial blood gases"
+  },
+  {
+   "title": "Industrial bronchitis",
+   "url": "https://medlineplus.gov/ency/article/000072.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Exposure to dusts, fumes, strong acids, and other chemicals in the air causes this type of bronchitis. Smoking may also contribute.\nYou may be at risk if you are exposed to dusts that contain:\nAsbestos\nCoal\nCotton\nFlax\nLatex\nMetals\nSilica\nTalc\nToluene diisocyanate\nWestern red cedar"
+  }
+ ]
+}

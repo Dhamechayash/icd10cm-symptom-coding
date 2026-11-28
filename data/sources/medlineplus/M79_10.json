@@ -1,0 +1,42 @@
+{
+ "code": "M79.10",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=M79.10&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Muscle Disorders",
+   "url": "https://medlineplus.gov/muscledisorders.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your muscles help you move and help your body work. Different types of muscles have different jobs. There are many problems that can affect muscles. Muscle disorders can cause weakness, pain or even paralysis.\nCauses of muscle disorders include:\nInjury or overuse, such as sprains or strains , cramps or tendinitis\nA genetic disorder, such as muscular dystrophy\nSome cancers\nInflammation, such as myositis\nDiseases of nerves that affect muscles\nInfections\nCertain medicines\nSometimes the cause of muscle disorders is unknown."
+  },
+  {
+   "title": "Muscle aches",
+   "url": "https://medlineplus.gov/ency/article/003178.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "The most common causes of muscle aches and pains are:\nInjury or trauma, including sprains and strains\nOveruse including using a muscle too much, too soon before warming up, or too often\nTension or stress\nMuscle pain may also be due to:\nCertain medicines, including ACE inhibitors for lowering blood pressure, cocaine, and statins for lowering cholesterol\nDermatomyositis\nElectrolyte imbalance, such as too little potassium or calcium\nFibromyalgia\nInfections, including the flu, Lyme disease , malaria , muscle abscess , polio , Rocky Mountain spotted fever, and trichinosis\nLupus\nPolymyalgia rheumatica\nPolymyositis\nRhabdomyolysis"
+  },
+  {
+   "title": "Muscle atrophy",
+   "url": "https://medlineplus.gov/ency/article/003188.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "There are three types of muscle atrophy: physiologic, pathologic, and neurogenic.\nPhysiologic atrophy is caused by not using the muscles enough. This type of atrophy can often be reversed with exercise and better nutrition. People who are most affected are those who:\nHave seated jobs, health problems that limit movement, or decreased activity levels\nAre bedridden\nCannot move their limbs normally because of stroke, other brain disease, or orthopedic problems\nAre in a place that lacks gravity, such as during space flights\nPathologic atrophy is seen with aging, starvation, and diseases such as Cushing disease (because of taking too much medicines called corticosteroids or having overactive adrenal glands).\nNeurogenic atrophy is the most severe type of muscle atrophy. It can be from an injury to, or disease of a nerve that connects to the muscle. This type of muscle atrophy tends to occur more suddenly than physiologic atrophy.\nExamples of diseases affecting the nerves that control muscles:\nAmyotrophic lateral sclerosis (ALS, or Lou Gehrig disease)\nDamage to a single nerve, such as carpal tunnel syndrome\nGuillain-Barré syndrome\nNerve damage (neuropathy) caused by injury, diabetes , toxins, or alcohol\nPolio ( poliomyelitis )\nSpinal cord injury\nAlthough people can adapt to muscle atrophy, even minor muscle atrophy causes some loss of movement or strength.\nOther causes of muscle atrophy may include:\nBurns\nLong-term corticosteroid therapy\nMalnutrition\nMuscular dystrophy and other diseases of the muscle\nOsteoarthritis\nRheumatoid arthritis"
+  },
+  {
+   "title": "Muscle disorder",
+   "url": "https://medlineplus.gov/ency/article/001220.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "The main symptom is weakness.\nOther symptoms include cramps and stiffness."
+  },
+  {
+   "title": "Muscle disorder",
+   "url": "https://medlineplus.gov/ency/article/001220.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider will take your medical history and perform a neurological exam. Tests that may be ordered include:\nBlood and urine tests\nElectromyography (EMG) and nerve conduction studies (NCS)\nMuscle biopsy\nGenetic tests to look for conditions that run in families. This can be tested with blood tests or sometimes saliva testing.\nA muscle biopsy examines a tissue sample under a microscope to confirm disease. Sometimes, a blood or saliva test to check for a genetic condition is all that is needed based on someone's symptoms and family history."
+  }
+ ]
+}

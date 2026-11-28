@@ -1,0 +1,42 @@
+{
+ "code": "M72.2",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=M72.2&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Foot Injuries and Disorders",
+   "url": "https://medlineplus.gov/footinjuriesanddisorders.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Each of your feet has 26 bones, 33 joints, and more than 100 tendons, muscles, and ligaments. No wonder a lot of things can go wrong. Here are a few common problems:\nBunions - hard, painful bumps on the big toe joint\nCorns and calluses - thickened skin from friction or pressure\nPlantar warts - warts on the soles of your feet\nFallen arches - also called flat feet\nIll-fitting shoes often cause these problems. Aging and being overweight also increase your chances of having foot problems."
+  },
+  {
+   "title": "Heel Injuries and Disorders",
+   "url": "https://medlineplus.gov/heelinjuriesanddisorders.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Heel problems are common and can be painful. Often, they result from too much stress on your heel bone and the tissues that surround it. That stress can come from:\nInjuries\nBruises that you get walking, running or jumping\nWearing shoes that don't fit or aren't made well\nBeing overweight\nThese can lead to tendinitis, bursitis, and fasciitis, which are all types of inflammation of the tissues that surround your heel. Over time the stress can cause bone spurs and deformities. Certain diseases, such as rheumatoid arthritis and gout, can also lead to heel problems. Treatments for heel problems might include rest, medicines, exercises, taping, and special shoes. Surgery is rarely needed."
+  },
+  {
+   "title": "Plantar fasciitis",
+   "url": "https://medlineplus.gov/ency/article/007021.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "The most common symptom is pain and stiffness in the bottom of the heel. The heel pain may be dull or sharp. The bottom of the foot may also ache or burn.\nThe pain is often worse:\nIn the morning when you take your first steps\nAfter standing or sitting for awhile\nWhen climbing stairs\nAfter intense activity\nDuring walking, running, and jumping sports\nThe pain may develop slowly over time or come on suddenly after intense activity."
+  },
+  {
+   "title": "Plantar fasciitis",
+   "url": "https://medlineplus.gov/ency/article/007021.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "The health care provider will perform a physical exam. This may show:\nPain and tenderness on the bottom of your foot\nPain and tenderness along the sole of the foot\nFlat feet or high arches\nMild foot swelling or redness\nStiffness or tightness of the arch in the bottom of your foot\nStiffness or tightness with your Achilles tendon or calf muscles\nX-rays may be taken to check for other problems."
+  },
+  {
+   "title": "Plantar fasciitis",
+   "url": "https://medlineplus.gov/ency/article/007021.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Swelling occurs when the thick band of tissue on the bottom of the foot (fascia) is overstretched or overused. This can be painful and make walking more difficult.\nYou are more likely to get plantar fasciitis if you:\nHave foot arch problems (both flat feet and high arches )\nRun long distances, downhill or on uneven surfaces\nAre obese or gain weight suddenly\nHave a tight Achilles tendon (the tendon connecting the calf muscles to the heel)\nWear shoes with poor arch support or soft soles\nChange your activity level\nPlantar fasciitis is seen in both men and women. It is one of the most common orthopedic foot complaints.\nPlantar fasciitis was commonly thought to be caused by a heel spur. However, research has found that this is not the case. On x-ray, heel spurs are seen in people with and without plantar fasciitis."
+  }
+ ]
+}

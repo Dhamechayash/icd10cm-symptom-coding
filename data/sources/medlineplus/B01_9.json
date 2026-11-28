@@ -1,0 +1,35 @@
+{
+ "code": "B01.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=B01.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Chickenpox",
+   "url": "https://medlineplus.gov/chickenpox.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Chickenpox is an infection caused by the varicella-zoster virus. Most cases are in children under age 15, but older children and adults can get it. It spreads very easily from one person to another.\nThe classic symptom of chickenpox is an uncomfortable, itchy rash. The rash turns into fluid-filled blisters and eventually into scabs. It usually shows up on the face, chest, and back and then spreads to the rest of the body. Other symptoms include:\nFever\nHeadache\nTiredness\nLoss of appetite\nChickenpox is usually mild and lasts 5 to 10 days. Calamine lotions and oatmeal baths can help with itching. Acetaminophen can treat the fever. Do not use aspirin for chickenpox; that combination can cause Reye syndrome .\nChickenpox can sometimes cause serious problems. Adults, babies, teenagers, pregnant women, and those with weak immune systems tend to get sicker from it. They may need to take antiviral medicines.\nOnce you catch chickenpox, the virus usually stays in your body. You probably will not get chickenpox again, but the virus can cause shingles in adults. A chickenpox vaccine can help prevent most cases of chickenpox, or make it less severe if you do get it.\nCenters for Disease Control and Prevention"
+  },
+  {
+   "title": "Chickenpox",
+   "url": "https://medlineplus.gov/ency/article/001592.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Most children with chickenpox have the following symptoms before the rash appears:\nFever\nHeadache\nStomach ache\nThe chickenpox rash occurs about 10 to 21 days after coming into contact with someone who had the disease. In most cases, a child will develop 250 to 500 small, itchy, fluid-filled blisters over red spots on the skin.\nThe blisters are most often first seen on the face, middle of the body, or scalp.\nAfter a day or two, the blisters become cloudy and then scab. Meanwhile, new blisters form in groups. They often appear in the mouth, in the vagina, and on the eyelids.\nChildren with skin problems, such as eczema, may get thousands of blisters.\nMost pox will not leave scars unless they become infected with bacteria that is made more likely by scratching.\nSome children who have had the vaccine will still develop a mild case of chickenpox. In most cases, they recover much more quickly and have only a few poxes (fewer than 30). These cases are often harder to diagnose. However, these children can still spread chickenpox to others."
+  },
+  {
+   "title": "Chickenpox",
+   "url": "https://medlineplus.gov/ency/article/001592.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider can most often diagnose chickenpox by looking at the rash and asking questions about the person's medical history. Small blisters on the scalp confirm the diagnosis in most cases.\nLab tests can help confirm the diagnosis, if needed."
+  },
+  {
+   "title": "Chickenpox",
+   "url": "https://medlineplus.gov/ency/article/001592.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Chickenpox is caused by the varicella-zoster virus. It is a member of the herpesvirus family. The same virus also causes shingles in adults.\nChickenpox can be spread very easily to others from 1 to 2 days before blisters appear until all the blisters have crusted over. You may get chickenpox:\nFrom touching the fluids from a chickenpox blister\nIf someone with the disease coughs or sneezes near you\nMost cases of chickenpox occur in children younger than age 10. The disease is most often mild, although serious complications may occur. Adults and older children get sicker than younger children in most cases.\nChildren whose mothers have had chickenpox or have received the chickenpox vaccine are not very likely to catch it before they are 1 year old. If they do catch chickenpox, they often have mild cases. This is because antibodies from their mothers' blood help protect them. Children under 1 year old whose mothers have not had chickenpox or the vaccine can get severe chickenpox.\nSevere chickenpox symptoms are more common in children whose immune system does not work well."
+  }
+ ]
+}

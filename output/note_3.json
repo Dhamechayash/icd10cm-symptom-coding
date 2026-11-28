@@ -1,0 +1,94 @@
+{
+  "note_id": "note_3",
+  "diagnoses": [
+    {
+      "text": "? Angina",
+      "code": "I20.9",
+      "description": "Angina pectoris, unspecified",
+      "certainty": "uncertain",
+      "reportable": false,
+      "evidence": "? Angina",
+      "span": [
+        83,
+        91
+      ],
+      "certainty_cue": "uncertainty cue \"?\" (pre)",
+      "not_reported_because": "IV.H: uncertain diagnoses are not coded for outpatient visits.",
+      "code_source": [
+        "Index: Angina -> I20.9"
+      ],
+      "instructional_notes": [
+        "I20 Use additional code: code to identify:",
+        "I20 Use additional code: exposure to environmental tobacco smoke (Z77.22)",
+        "I20 Use additional code: history of tobacco dependence (Z87.891)",
+        "I20 Use additional code: occupational exposure to environmental tobacco smoke (Z57.31)",
+        "I20 Use additional code: tobacco dependence (F17.-)",
+        "I20 Use additional code: tobacco use (Z72.0)"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "text": "chest pain",
+      "evidence": "chest pain on exertion for 2 days",
+      "span": [
+        11,
+        21
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "duration_days": 2,
+      "symptom_code": "R07.9",
+      "code_source": [
+        "Index: Pain, chest -> R07.9"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "symptom": "chest pain",
+      "evidence": "chest pain on exertion for 2 days",
+      "outcome": "coded",
+      "code": "R07.9",
+      "code_description": "Chest pain, unspecified",
+      "guideline": "IV.H",
+      "also_cites": [
+        "I.B.4",
+        "I.C.18.a"
+      ],
+      "reason": "The diagnosis is written as uncertain ('? Angina'), so for an outpatient visit it is not coded and the chest pain is coded instead.",
+      "note": "Had ? Angina been confirmed, this symptom would be part of it: I20.9 includes: Ischemic chest pain",
+      "association_evidence": [
+        {
+          "type": "codebook_inclusion",
+          "source": "ICD-10-CM FY2026 Tabular List",
+          "quote": "I20.9 includes: Ischemic chest pain",
+          "matched_term": "chest pain"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Stable angina' (Symptoms), retrieved 2026-11-28",
+          "quote": "The most common symptom is chest pain that occurs behind the breastbone or slightly to the left of it.",
+          "url": "https://medlineplus.gov/ency/article/000198.htm",
+          "matched_term": "chest pain"
+        }
+      ]
+    }
+  ],
+  "codes_to_report": [
+    "R07.9"
+  ],
+  "meta": {
+    "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+    "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+    "guidelines_cited": {
+      "I.B.4": "Signs and symptoms. Codes that describe symptoms and signs, as opposed to diagnoses, are acceptable for reporting purposes when a related definitive diagnosis has not been established (confirmed) by the provider.",
+      "I.C.18.a": "Use of symptom codes. Codes that describe symptoms and signs are acceptable for reporting purposes when a related definitive diagnosis has not been established (confirmed) by the provider.",
+      "IV.H": "Uncertain diagnosis. Do not code diagnoses documented as “probable”, “suspected,” “questionable,” “rule out,” “compatible with,” “consistent with,” or “working diagnosis” or other similar terms indicating uncertainty. Rather, code the condition(s) to the highest degree of certainty for that encounter/visit, such as symptoms, signs, abnormal test results, or other reason for the visit."
+    },
+    "pipeline_version": "1.0.0",
+    "input_sha256": "3affdeff25692971284905dda865eae3b75a1c820ce2433a5b7463137de34eaf",
+    "llm": "not used"
+  }
+}

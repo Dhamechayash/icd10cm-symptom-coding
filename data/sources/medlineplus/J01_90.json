@@ -1,0 +1,35 @@
+{
+ "code": "J01.90",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=J01.90&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Sinusitis",
+   "url": "https://medlineplus.gov/sinusitis.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Sinusitis means your sinuses are inflamed. The cause can be an infection or another problem. Your sinuses are hollow air spaces within the bones surrounding the nose. They produce mucus, which drains into the nose. If your nose is swollen, this can block the sinuses and cause pain.\nThere are several types of sinusitis, including:\nAcute, which lasts up to 4 weeks\nSubacute, which lasts 4 to 12 weeks\nChronic, which lasts more than 12 weeks and can continue for months or even years\nRecurrent, with several attacks within a year\nAcute sinusitis often starts as a cold, which then turns into a bacterial infection. Allergies, nasal problems, and certain diseases can also cause acute and chronic sinusitis.\nSymptoms of sinusitis can include fever, weakness, fatigue, cough, and congestion. There may also be mucus drainage in the back of the throat, called postnasal drip. Your health care professional diagnoses sinusitis based on your symptoms and an examination of your nose and face. You may also need imaging tests. Treatments include antibiotics, decongestants, and pain relievers. Using heat pads on the inflamed area, saline nasal sprays, and vaporizers can also help."
+  },
+  {
+   "title": "Sinusitis",
+   "url": "https://medlineplus.gov/ency/article/000647.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "The symptoms of acute sinusitis in adults very often follow a cold that does not get better or that gets worse after 7 to 10 days. Symptoms include:\nBad breath or loss of smell\nCough, often worse at night\nFatigue and general feeling of being ill\nFever\nHeadache\nPressure-like pain, pain behind the eyes, toothache , or tenderness of the face\nNasal stuffiness and discharge\nSore throat and postnasal drip\nSymptoms of chronic sinusitis are the same as those of acute sinusitis. However, the symptoms tend to be milder and last longer than 12 weeks.\nSymptoms of sinusitis in children include:\nCold or respiratory illness that has been getting better and then begins to get worse\nHigh fever, along with a darkened nasal discharge, that lasts for at least 3 days\nNasal discharge, with or without a cough, that has been present for more than 10 days and is not improving"
+  },
+  {
+   "title": "Sinusitis",
+   "url": "https://medlineplus.gov/ency/article/000647.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "The health care provider will examine you or your child for sinusitis by:\nLooking in the nose for signs of polyps\nShining a light against the sinus (transillumination) for signs of inflammation\nTapping over a sinus area to find tenderness that may be due to infection\nThe provider may view the sinuses through a fiberoptic scope (called nasal endoscopy or rhinoscopy) to diagnose sinusitis. This is usually done by doctors who specialize in ear, nose, and throat problems (ENTs).\nImaging tests that may be used to decide on treatment are:\nA CT scan of the sinuses to help diagnose sinusitis or view the bones and tissues of the sinuses more closely\nAn MRI of the sinuses if there might be a tumor or fungal infection\nMost of the time, regular x-rays of the sinuses do not diagnose sinusitis well.\nIf you or your child has sinusitis that does not go away or keeps returning, other tests may include:\nAllergy testing\nBlood tests for HIV or other tests for poor immune function\nCiliary function test\nNasal culture\nNasal cytology\nSweat chloride tests for cystic fibrosis"
+  },
+  {
+   "title": "Sinusitis",
+   "url": "https://medlineplus.gov/ency/article/000647.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "The sinuses are air-filled spaces in the skull. They are located behind the forehead, nasal bones, cheeks, and eyes. Most of the time, mucus is able to drain out and air is able to flow through the sinuses.\nWhen the sinus openings become blocked or too much mucus builds up, bacteria and other germs can grow more easily.\nSinusitis can occur from one of these conditions:\nSmall hairs (cilia) in the sinuses fail to properly move mucus out. This may be due to certain medical conditions.\nColds and allergies may cause too much mucus to be made or the associated inflammation may block the opening of the sinuses.\nA deviated nasal septum, nasal bone spur, or nasal polyps may block the opening of the sinuses.\nChronic infection can cause mucosal swelling and inflammation.\nThere are three types of sinusitis:\nAcute sinusitis is when symptoms are present for 4 weeks or less. It is caused by viruses or bacteria growing in the sinuses.\nChronic sinusitis is when the symptoms and swelling of the sinuses are present for longer than 3 months. It may be caused by bacteria or a fungus.\nSubacute sinusitis is when the symptoms and swelling are present from 1 to 3 months.\nThe following may increase the risk that an adult or child will develop sinusitis:\nAllergic rhinitis or hay fever\nCystic fibrosis\nGoing to day care\nDiseases that prevent the cilia from working properly\nChanges in altitude (flying or scuba diving)\nLarge adenoids\nSmoking\nWeakened immune system from HIV or chemotherapy\nAbnormal sinus structures"
+  }
+ ]
+}

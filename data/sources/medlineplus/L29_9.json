@@ -1,0 +1,21 @@
+{
+ "code": "L29.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=L29.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Itching",
+   "url": "https://medlineplus.gov/itching.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "What is itching?\nItching is an irritating sensation that makes you want to scratch your skin. Sometimes it can feel like pain, but it is different. Often, you feel itchy in one area in your body, but sometimes you may feel itching all over. Along with the itching, you may also have a rash or hives .\nWhat causes itching?\nItching is a symptom of many health conditions. Some common causes are:\nAllergic reactions to food , insect bites , pollen , and medicines\nSkin conditions such as eczema , psoriasis , and dry skin\nIrritating chemicals, cosmetics , and other substances\nParasites such as pinworms , scabies , head and body lice\nPregnancy\nLiver , kidney , or thyroid diseases\nCertain cancers or cancer treatments\nDiseases that can affect the nervous system, such as diabetes and shingles\nWhat are the treatments for itching?\nMost itching is not serious. To feel better, you could try:\nApplying cold compresses\nUsing moisturizing lotions\nTaking lukewarm or oatmeal baths\nUsing over-the-counter hydrocortisone cream or antihistamines\nAvoiding scratching, wearing irritating fabrics, and exposure to high heat and humidity\nContact your health care provider if your itching is severe, does not go away after a few weeks, or does not have an apparent cause. You may need other treatments, such as medicines or light therapy. If you have an underlying disease that is causing the itching, treating that disease may help."
+  },
+  {
+   "title": "Itching",
+   "url": "https://medlineplus.gov/ency/article/003217.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "There are many causes of itching, including:\nAging skin\nAtopic dermatitis (eczema)\nContact dermatitis (poison ivy or poison oak)\nContact irritants (such as soaps, chemicals, or wool)\nDry skin\nHives\nInsect bites and stings\nParasites such as pinworm , body lice , head lice , and pubic lice\nPityriasis rosea\nPsoriasis\nRashes (may or may not itch)\nSeborrheic dermatitis\nSunburn\nSuperficial skin infections such as folliculitis and impetigo\nGeneralized itching may be caused by:\nAllergic reactions\nChildhood infections (such as chickenpox or measles )\nHepatitis\nIron deficiency anemia\nKidney disease\nLiver disease with jaundice\nPregnancy\nReactions to medicines and substances such as antibiotics (penicillin, sulfonamides), gold, griseofulvin, isoniazid, opiates, phenothiazines, or vitamin A"
+  }
+ ]
+}

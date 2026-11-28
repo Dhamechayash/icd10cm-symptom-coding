@@ -1,0 +1,35 @@
+{
+ "code": "B54",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=B54&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Malaria",
+   "url": "https://medlineplus.gov/malaria.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Malaria is a serious disease caused by a parasite. You get it when an infected mosquito bites you. Malaria is a major cause of death worldwide, but it is almost wiped out in the United States. The disease is mostly a problem in developing countries with warm climates. If you travel to these countries, you are at risk. There are four different types of malaria caused by four related parasites. The most deadly type occurs in Africa south of the Sahara Desert.\nMalaria symptoms include chills, flu-like symptoms, fever, vomiting, diarrhea, and jaundice. A blood test can diagnose it. It can be life-threatening. However, you can treat malaria with drugs. The type of drug depends on which kind of malaria you have and where you were infected.\nMalaria can be prevented. When traveling to areas where malaria is found:\nSee your doctor for medicines that protect you\nWear insect repellent with DEET\nCover up\nSleep under mosquito netting\nCenters for Disease Control and Prevention"
+  },
+  {
+   "title": "Malaria",
+   "url": "https://medlineplus.gov/ency/article/000621.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Symptoms include:\nAnemia (condition in which the body doesn't have enough healthy red blood cells)\nBloody stools\nChills, fever, sweating\nComa\nConvulsions\nHeadache\nJaundice\nMuscle pain\nNausea and vomiting"
+  },
+  {
+   "title": "Malaria",
+   "url": "https://medlineplus.gov/ency/article/000621.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "During a physical exam, your health care provider may find an enlarged liver or enlarged spleen .\nTests that are done include:\nRapid diagnostic tests, which are becoming more common because they are easier to use and require less training by lab technicians\nMalaria blood smears taken at 6 to 12 hour intervals to confirm the diagnosis\nA complete blood count (CBC) will identify anemia if it is present"
+  },
+  {
+   "title": "Malaria",
+   "url": "https://medlineplus.gov/ency/article/000621.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Malaria is caused by a parasite. It is passed to humans by the bite of infected Anopheles mosquitoes. After infection, the parasites (called sporozoites) travel through the bloodstream to the liver. There, they mature and release another form of parasites, called merozoites. The parasites enter the bloodstream and infect red blood cells (RBCs).\nThe parasites multiply inside the red blood cells. The cells then break open within 48 to 72 hours and infect more red blood cells. The first symptoms usually occur 2 to 4 weeks after infection, though they can appear as early as 8 days or as long as a year after infection. The symptoms occur in cycles of 48 to 72 hours.\nMost symptoms are caused by:\nThe release of merozoites into the bloodstream.\nAnemia resulting from the destruction of the red blood cells.\nLarge amounts of free hemoglobin being released into circulation after red blood cells break open, which can damage other organs such as the kidneys.\nMalaria can also be transmitted from a mother to her unborn baby (congenitally) and by blood transfusions. Malaria can be carried by mosquitoes in temperate climates, but the parasite disappears over the winter.\nThe disease is a major health problem in much of the tropics and subtropics. The Centers for Disease Control and Prevention reported that in 2022 there were about 249 million cases of malaria worldwide. About 608,000 people died of it. Malaria is a major disease hazard for travelers to warm climates.\nIn some areas of the world, mosquitoes that carry malaria have developed resistance to insecticides. In addition, the parasites have developed resistance to some antibiotics. These conditions have made it hard to control both the rate of infection and spread of this disease."
+  }
+ ]
+}

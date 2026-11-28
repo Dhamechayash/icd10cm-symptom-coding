@@ -1,0 +1,196 @@
+{
+  "note_id": "note_1",
+  "diagnoses": [
+    {
+      "text": "Community acquired pneumonia",
+      "code": "J18.9",
+      "description": "Pneumonia, unspecified organism",
+      "certainty": "established",
+      "reportable": true,
+      "evidence": "Community acquired pneumonia",
+      "span": [
+        100,
+        128
+      ],
+      "code_source": [
+        "Index: Pneumonia -> J18.9"
+      ],
+      "instructional_notes": [
+        "J18 Code first: if applicable, associated influenza (J09.X1, J10.0-, J11.0-)",
+        "J18 Code also: if applicable, any associated condition such as:",
+        "J18 Code also: aspiration pneumonia (J69.-)"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "text": "fever",
+      "evidence": "fever and cough with sputum for 3 days",
+      "span": [
+        11,
+        16
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "duration_days": 3,
+      "symptom_code": "R50.9",
+      "code_source": [
+        "Index: Fever -> R50.9"
+      ]
+    },
+    {
+      "text": "cough with sputum",
+      "evidence": "fever and cough with sputum for 3 days",
+      "span": [
+        21,
+        38
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "duration_days": 3,
+      "symptom_code": "R05.1",
+      "code_source": [
+        "duration 3 days -> 'acute' (CHEST guideline: acute <3 wk, subacute 3-8 wk, chronic >8 wk)",
+        "Index: Cough, acute -> R05.1"
+      ]
+    },
+    {
+      "text": "crepitations",
+      "evidence": "bilateral crepitations",
+      "span": [
+        74,
+        86
+      ],
+      "section": "exam",
+      "type": "sign",
+      "status": "present",
+      "symptom_code": "R09.89",
+      "code_source": [
+        "Index: Rales -> R09.89"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "symptom": "fever",
+      "evidence": "fever and cough with sputum for 3 days",
+      "outcome": "not_coded",
+      "explained_by": "J18.9",
+      "explained_by_text": "Community acquired pneumonia",
+      "guideline": "I.B.5",
+      "also_cites": [
+        "I.C.18.b"
+      ],
+      "reason": "Fever is routinely part of Community acquired pneumonia: 'Community-acquired pneumonia in adults' (Symptoms) lists it among the symptoms.",
+      "association_evidence": [
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Community-acquired pneumonia in adults' (Symptoms), retrieved 2026-11-28",
+          "quote": "The most common symptoms of pneumonia are: ... Fever , which may be mild or high",
+          "url": "https://medlineplus.gov/ency/article/000145.htm",
+          "matched_term": "fever"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Pneumonia in children - community acquired' (Symptoms), retrieved 2026-11-28",
+          "quote": "Common symptoms of pneumonia in children include: ... Fever, which may be mild or high, with chills and sweating",
+          "url": "https://medlineplus.gov/ency/article/007690.htm",
+          "matched_term": "fever"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Hospital-acquired pneumonia' (Symptoms), retrieved 2026-11-28",
+          "quote": "Other symptoms may include: ... Fever and chills",
+          "url": "https://medlineplus.gov/ency/article/000146.htm",
+          "matched_term": "fever"
+        }
+      ]
+    },
+    {
+      "symptom": "cough with sputum",
+      "evidence": "fever and cough with sputum for 3 days",
+      "outcome": "not_coded",
+      "explained_by": "J18.9",
+      "explained_by_text": "Community acquired pneumonia",
+      "guideline": "I.B.5",
+      "also_cites": [
+        "I.C.18.b"
+      ],
+      "reason": "Cough with sputum is routinely part of Community acquired pneumonia: 'Community-acquired pneumonia in adults' (Symptoms) lists it among the symptoms.",
+      "association_evidence": [
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Community-acquired pneumonia in adults' (Symptoms), retrieved 2026-11-28",
+          "quote": "The most common symptoms of pneumonia are: ... Cough (with some pneumonias you may cough up greenish or yellow mucus, or even bloody mucus)",
+          "url": "https://medlineplus.gov/ency/article/000145.htm",
+          "matched_term": "cough"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Pneumonia in children - community acquired' (Symptoms), retrieved 2026-11-28",
+          "quote": "Common symptoms of pneumonia in children include: ... Loud cough",
+          "url": "https://medlineplus.gov/ency/article/007690.htm",
+          "matched_term": "cough"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Hospital-acquired pneumonia' (Symptoms), retrieved 2026-11-28",
+          "quote": "Other symptoms may include: ... A cough with greenish or pus-like phlegm (sputum)",
+          "url": "https://medlineplus.gov/ency/article/000146.htm",
+          "matched_term": "cough"
+        }
+      ]
+    },
+    {
+      "symptom": "crepitations",
+      "evidence": "bilateral crepitations",
+      "outcome": "not_coded",
+      "explained_by": "J18.9",
+      "explained_by_text": "Community acquired pneumonia",
+      "guideline": "I.B.5",
+      "also_cites": [
+        "I.C.18.b"
+      ],
+      "reason": "Crepitations is routinely part of Community acquired pneumonia: 'Community-acquired pneumonia in adults' (Exams and Tests) describes it as an examination finding.",
+      "association_evidence": [
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Community-acquired pneumonia in adults' (Exams and Tests), retrieved 2026-11-28",
+          "quote": "Your health care provider will listen for crackles or abnormal breath sounds when listening to your chest with a stethoscope.",
+          "url": "https://medlineplus.gov/ency/article/000145.htm",
+          "matched_term": "crackles"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Pneumonia in children - community acquired' (Exams and Tests), retrieved 2026-11-28",
+          "quote": "Your provider will listen for crackles or abnormal breath sounds.",
+          "url": "https://medlineplus.gov/ency/article/007690.htm",
+          "matched_term": "crackles"
+        },
+        {
+          "type": "reference_symptom",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Breath sounds' (Causes), retrieved 2026-11-28",
+          "quote": "Causes of abnormal breath sounds may include: ... Pneumonia",
+          "url": "https://medlineplus.gov/ency/article/007535.htm",
+          "matched_term": "Pneumonia"
+        }
+      ]
+    }
+  ],
+  "codes_to_report": [
+    "J18.9"
+  ],
+  "meta": {
+    "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+    "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+    "guidelines_cited": {
+      "I.B.5": "Conditions that are an integral part of a disease process. Signs and symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+      "I.C.18.b": "Use of a symptom code with a definitive diagnosis code. Codes for signs and symptoms may be reported in addition to a related definitive diagnosis when the sign or symptom is not routinely associated with that diagnosis ... Signs or symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification."
+    },
+    "pipeline_version": "1.0.0",
+    "input_sha256": "dddb50b29f683ef3542bda01af46f94f447a072295e552fb6cf39463abaf8aab",
+    "llm": "not used"
+  }
+}

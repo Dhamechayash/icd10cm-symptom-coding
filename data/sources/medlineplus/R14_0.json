@@ -1,0 +1,35 @@
+{
+ "code": "R14.0",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R14.0&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Gas",
+   "url": "https://medlineplus.gov/gas.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Everyone has gas. Most people pass gas 13 to 21 times a day. Passing gas through the mouth is called belching or burping. Passing gas through the anus is called flatulence. Most of the time gas does not have an odor. The odor comes from bacteria in the large intestine that release small amounts of gases that contain sulfur.\nGas in the digestive tract comes from two sources: air that you swallow and the breakdown of undigested food by bacteria in the large intestine. Certain foods may cause gas. Foods that produce gas in one person may not cause gas in another.\nYou can reduce the amount of gas you have by:\nDrinking lots of water and non-fizzy drinks\nEating more slowly so you swallow less air when you eat\nAvoiding milk products if you have lactose intolerance\nMedicines can help reduce gas or the pain and bloating caused by gas. If your symptoms still bother you, see your health care provider.\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Gas in the Digestive Tract",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Overview of gas in the digestive tract, symptoms such as belching, bloating, and passing gas, and treatments or diet changes that can reduce gas symptoms."
+  },
+  {
+   "title": "Abdominal bloating",
+   "url": "https://medlineplus.gov/ency/article/003123.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Common causes include:\nSwallowing air\nConstipation\nGastroesophageal reflux disease (GERD)\nIrritable bowel syndrome\nLactose intolerance and problems digesting other foods\nOvereating\nSmall bowel bacterial overgrowth\nWeight gain\nVisceral hypersensitivity (bloating due to oversensitive nerves in the gut)\nYou may have bloating if you take the oral diabetes medicine acarbose. Some other medicines or foods containing lactulose or sorbitol may cause bloating. Many foods high in fructose and related compounds cause gas.\nMore serious disorders that may cause bloating are:\nAscites and abdominal tumors\nCeliac disease\nDumping syndrome\nOvarian cancer\nProblems with the pancreas not producing enough digestive enzymes (pancreatic insufficiency)"
+  },
+  {
+   "title": "Gas - flatulence",
+   "url": "https://medlineplus.gov/ency/article/003124.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Gas can be caused by certain foods you eat. You may have gas if you:\nEat foods that are hard to digest, such as fiber. Sometimes, adding more fiber into your diet can cause temporary gas. Your body may adjust and stop producing gas over time. Insoluble fiber (such as bran) causes more gas than soluble fiber (such as psyllium).\nEat or drink something your body cannot tolerate. For example, some people have lactose intolerance and cannot eat or drink dairy products. Many people get gassy from fructose and related products.\nHave small intestinal bacterial overgrowth (SIBO).\nOther common causes of gas are:\nCertain medicines, such as antibiotics\nIrritable bowel syndrome\nInability to absorb nutrients properly ( malabsorption )\nInability to digest nutrients properly (maldigestion)\nSwallowing air while eating\nChewing gum\nSmoking cigarettes\nDrinking carbonated beverages\nEating a lot of candy or gum with sugar substitutes\nTalking while eating\nEating too rapidly"
+  }
+ ]
+}

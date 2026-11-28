@@ -1,0 +1,35 @@
+{
+ "code": "R10.10",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R10.10&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Abdominal Pain",
+   "url": "https://medlineplus.gov/abdominalpain.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your abdomen extends from below your chest to your groin. Some people call it the stomach, but your abdomen contains many other important organs. Pain in the abdomen can come from any one of them. The pain may start somewhere else, such as your chest. Severe pain doesn't always mean a serious problem. Nor does mild pain mean a problem is not serious.\nCall your health care provider if mild pain lasts a week or more or if you have pain with other symptoms. Get medical help immediately if:\nYou have abdominal pain that is sudden and sharp\nYou also have pain in your chest, neck or shoulder\nYou're vomiting blood or have blood in your stool\nYour abdomen is stiff, hard and tender to touch\nYou can't move your bowels, especially if you're also vomiting"
+  },
+  {
+   "title": "Abdominal pain",
+   "url": "https://medlineplus.gov/ency/article/003120.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Many different conditions can cause abdominal pain. The key is to know when you need to get medical care right away. Sometimes, you may only need to contact a health care provider if your symptoms continue.\nLess serious causes of abdominal pain include:\nConstipation\nIrritable bowel syndrome\nFood allergies or intolerance (such as lactose intolerance )\nFood poisoning\nStomach flu\nOther possible causes include:\nAppendicitis\nAbdominal aortic aneurysm (bulging and weakening of the major artery in the body)\nBowel blockage or obstruction\nCancer of the stomach, colon (large bowel), and other organs\nCholecystitis (inflammation of the gallbladder) with or without gallstones\nDecreased blood supply to the intestines ( ischemic bowel )\nDiverticulitis (inflammation and infection of the colon)\nEndometriosis\nHeartburn , indigestion , or gastroesophageal reflux (GERD)\nHernia in which the intestine is stuck or twisted\nInflammatory bowel disease ( Crohn disease or ulcerative colitis )\nKidney stones\nMuscle strain\nPancreatitis (swelling or infection of the pancreas)\nPelvic inflammatory disease (PID)\nRuptured ovarian cyst\nSevere menstrual cramps\nTubal ( ectopic ) pregnancy\nUlcers\nUrinary tract infections (UTI)"
+  },
+  {
+   "title": "Abdominal mass",
+   "url": "https://medlineplus.gov/ency/article/003274.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Several conditions can cause an abdominal mass:\nAbdominal aortic aneurysm can cause a pulsating mass around the navel.\nBladder distention (urinary bladder over-filled with fluid) can cause a firm mass in the center of the lower abdomen above the pelvic bones. In extreme cases, it can reach as far up as the navel.\nCholecystitis can cause a very tender mass that is felt below the liver in the right-upper quadrant (occasionally).\nColon cancer can cause a mass almost anywhere in the abdomen.\nCrohn disease or bowel obstruction can cause many tender, sausage-shaped masses anywhere in the abdomen.\nDiverticulitis can cause a mass that is usually located in the left-lower quadrant.\nGallbladder tumor can cause a tender, irregularly shaped mass in the right-upper quadrant.\nHydronephrosis (fluid-filled kidney) can cause a smooth, spongy-feeling mass in one or both sides or toward the back (flank area).\nKidney cancer can sometimes cause a smooth, firm, but not tender mass in the abdomen.\nLiver cancer can cause a firm, lumpy mass in the right upper quadrant.\nLiver enlargement (hepatomegaly) can cause a firm, irregular mass below the right rib cage, or on the left side in the stomach area.\nNeuroblastoma , a cancerous tumor often found in the lower abdomen can cause a mass (this cancer mainly occurs in children and infants).\nOvarian cyst can cause a smooth, rounded, rubbery mass above the pelvis in the lower abdomen.\nPancreatic abscess can cause a mass in the upper abdomen in the epigastric area.\nPancreatic pseudocyst can cause a lumpy mass in the upper abdomen in the epigastric area.\nPregnancy causes a mass above the pelvis in the lower abdomen that may be mistaken for an illness.\nSpleen enlargement (splenomegaly) can sometimes be felt in the left-upper quadrant.\nStomach cancer can cause a mass in the left-upper abdomen in the stomach area (epigastric) if the cancer is large.\nUterine leiomyoma (fibroids) can cause a round, lumpy mass above the pelvis in the lower abdomen (sometimes can be felt if the fibroids are large).\nVolvulus can cause a mass anywhere in the abdomen.\nUreteropelvic junction obstruction can cause a mass in the lower abdomen."
+  },
+  {
+   "title": "Abdominal rigidity",
+   "url": "https://medlineplus.gov/ency/article/003136.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Causes can include:\nAbscess inside the abdomen\nAppendicitis\nCholecystitis caused by gallstones\nHole that develops through the entire wall of the stomach, small intestine, large bowel, or gallbladder ( gastrointestinal perforation )\nInjury to the abdomen\nPeritonitis"
+  }
+ ]
+}

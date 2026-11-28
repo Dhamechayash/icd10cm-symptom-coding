@@ -1,0 +1,179 @@
+{
+  "note_id": "note_2",
+  "diagnoses": [
+    {
+      "text": "Urinary tract infection",
+      "code": "N39.0",
+      "description": "Urinary tract infection, site not specified",
+      "certainty": "established",
+      "reportable": true,
+      "evidence": "Urinary tract infection",
+      "span": [
+        107,
+        130
+      ],
+      "code_source": [
+        "Index: Infection, infected, infective, urinary -> N39.0"
+      ],
+      "instructional_notes": [
+        "N39.0 Use additional code: code (B95-B97), to identify infectious agent."
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "text": "burning micturition",
+      "evidence": "c/o burning micturition and fever for 2 days",
+      "span": [
+        15,
+        34
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "duration_days": 2,
+      "symptom_code": "R30.0",
+      "code_source": [
+        "Index: Dysuria -> R30.0"
+      ]
+    },
+    {
+      "text": "fever",
+      "evidence": "c/o burning micturition and fever for 2 days",
+      "span": [
+        39,
+        44
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "duration_days": 2,
+      "symptom_code": "R50.9",
+      "code_source": [
+        "Index: Fever -> R50.9"
+      ]
+    },
+    {
+      "text": "fainting",
+      "evidence": "one episode of fainting this morning",
+      "span": [
+        72,
+        80
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "duration_days": 1,
+      "symptom_code": "R55",
+      "code_source": [
+        "Index: Fainting -> R55"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "symptom": "burning micturition",
+      "evidence": "c/o burning micturition and fever for 2 days",
+      "outcome": "not_coded",
+      "explained_by": "N39.0",
+      "explained_by_text": "Urinary tract infection",
+      "guideline": "I.B.5",
+      "also_cites": [
+        "I.C.18.b"
+      ],
+      "reason": "Burning micturition is routinely part of Urinary tract infection: 'Urinary tract infection - adults' (Symptoms) lists it among the symptoms.",
+      "association_evidence": [
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Urinary tract infection - adults' (Symptoms), retrieved 2026-11-28",
+          "quote": "The symptoms of a bladder infection include: ... Pain or burning with urination",
+          "url": "https://medlineplus.gov/ency/article/000521.htm",
+          "matched_term": "burning with urination"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Urinary tract infection - children' (Symptoms), retrieved 2026-11-28",
+          "quote": "Symptoms of a bladder infection in children include: ... Pain or burning with urination",
+          "url": "https://medlineplus.gov/ency/article/000505.htm",
+          "matched_term": "burning with urination"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Connect (NLM) health topic summary: 'Urinary Tract Infections' (Summary), retrieved 2026-11-28",
+          "quote": "You may have a UTI if you notice: ... Pain or burning when you urinate",
+          "url": "https://medlineplus.gov/urinarytractinfections.html",
+          "matched_term": "burning when you urinate"
+        }
+      ]
+    },
+    {
+      "symptom": "fever",
+      "evidence": "c/o burning micturition and fever for 2 days",
+      "outcome": "not_coded",
+      "explained_by": "N39.0",
+      "explained_by_text": "Urinary tract infection",
+      "guideline": "I.B.5",
+      "also_cites": [
+        "I.C.18.b"
+      ],
+      "reason": "Fever is routinely part of Urinary tract infection: 'Urinary tract infection - adults' (Symptoms) lists it among the symptoms.",
+      "association_evidence": [
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Urinary tract infection - adults' (Symptoms), retrieved 2026-11-28",
+          "quote": "The symptoms of a bladder infection include: ... Low grade fever in some people",
+          "url": "https://medlineplus.gov/ency/article/000521.htm",
+          "matched_term": "fever"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Urinary tract infection - children' (Symptoms), retrieved 2026-11-28",
+          "quote": "Young children with UTIs may have a fever, poor appetite, vomiting, or no symptoms at all.",
+          "url": "https://medlineplus.gov/ency/article/000505.htm",
+          "matched_term": "fever"
+        },
+        {
+          "type": "reference_diagnosis",
+          "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Catheter-related UTI' (Symptoms), retrieved 2026-11-28",
+          "quote": "Other symptoms that may occur with a UTI: ... Fever",
+          "url": "https://medlineplus.gov/ency/article/000483.htm",
+          "matched_term": "fever"
+        }
+      ]
+    },
+    {
+      "symptom": "fainting",
+      "evidence": "one episode of fainting this morning",
+      "outcome": "coded",
+      "code": "R55",
+      "code_description": "Syncope and collapse",
+      "guideline": "I.B.6",
+      "also_cites": [
+        "I.C.18.a"
+      ],
+      "reason": "Fainting (circulatory/nervous system) is not routinely part of Urinary tract infection (N39.0) (genitourinary); no consulted source links them, so it is coded separately.",
+      "sources_searched": [
+        "ICD-10-CM FY2026 Tabular List (Excludes1 notes and inclusion terms)",
+        "MedlinePlus documents for N39.0 (cache)",
+        "MedlinePlus documents for R55 (cache)"
+      ]
+    }
+  ],
+  "codes_to_report": [
+    "N39.0",
+    "R55"
+  ],
+  "meta": {
+    "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+    "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+    "guidelines_cited": {
+      "I.B.5": "Conditions that are an integral part of a disease process. Signs and symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+      "I.B.6": "Conditions that are not an integral part of a disease process. Additional signs and symptoms that may not be associated routinely with a disease process should be coded when present.",
+      "I.C.18.a": "Use of symptom codes. Codes that describe symptoms and signs are acceptable for reporting purposes when a related definitive diagnosis has not been established (confirmed) by the provider.",
+      "I.C.18.b": "Use of a symptom code with a definitive diagnosis code. Codes for signs and symptoms may be reported in addition to a related definitive diagnosis when the sign or symptom is not routinely associated with that diagnosis ... Signs or symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification."
+    },
+    "pipeline_version": "1.0.0",
+    "input_sha256": "8a1979d448711a379b21a3e11954701c4911ff93589fc95bd629e116f41a76e2",
+    "llm": "not used"
+  }
+}

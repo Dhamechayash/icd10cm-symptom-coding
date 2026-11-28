@@ -1,0 +1,35 @@
+{
+ "code": "R31.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R31.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Urine and Urination",
+   "url": "https://medlineplus.gov/urineandurination.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your kidneys make urine by filtering wastes and extra water from your blood. The waste is called urea. Your blood carries it to the kidneys. From the kidneys, urine travels down two thin tubes called ureters to the bladder. The bladder stores urine until you are ready to urinate. It swells into a round shape when it is full and gets smaller when empty. If your urinary system is healthy, your bladder can hold up to 16 ounces (2 cups) of urine comfortably for 2 to 5 hours.\nYou may have problems with urination if you have:\nKidney failure\nUrinary tract infections\nAn enlarged prostate\nBladder control problems like incontinence , overactive bladder , or interstitial cystitis\nA blockage that prevents you from emptying your bladder\nSome conditions may also cause you to have blood or protein in your urine. If you have a urinary problem, see your health care provider. Urinalysis and other urine tests can help to diagnose the problem. Treatment depends on the cause.\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Hematuria (Blood in the Urine)",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/hematuria-blood-urine",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Overview of hematuria—a common condition in which there is blood in the urine—including risk factors, symptoms, causes, diagnosis, and treatment."
+  },
+  {
+   "title": "Urine - bloody",
+   "url": "https://medlineplus.gov/ency/article/003138.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "There are many possible causes of blood in the urine.\nBloody urine may be due to a problem in your kidneys or other parts of the urinary tract, such as:\nCancer of the bladder or kidney\nInfection of the bladder , kidney, prostate, or urethra\nInflammation of the bladder, urethra, prostate, or kidney ( glomerulonephritis )\nInjury to the bladder or kidney\nKidney or bladder stones\nKidney disease after strep throat ( post-streptococcal glomerulonephritis ), a common cause of blood in the urine in children\nKidney failure\nPolycystic kidney disease\nRecent urinary tract procedure such as catheterization, circumcision, surgery, or kidney biopsy\nIf there is no structural or anatomical problem with your kidneys, urinary tract, prostate, or genitals, your health care provider may check to see if you have a bleeding disorder. Causes may include:\nBleeding disorders (such as hemophilia )\nBlood clot in the kidneys\nBlood thinning medicines (such as aspirin or warfarin)\nSickle cell disease\nThrombocytopenia ( low numbers of platelets )\nBlood that looks like it is in the urine may actually be coming from other sources, such as:\nThe vagina (in women)\nEjaculation, often due to a prostate problem (in men)\nA bowel movement\nThe urine can also turn a red color from certain medicines, beets, or other foods."
+  },
+  {
+   "title": "Urine - abnormal color",
+   "url": "https://medlineplus.gov/ency/article/003139.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Abnormal urine color may be caused by infection, disease, medicines, or food you eat.\nCloudy or milky urine is a sign of a urinary tract infection, which may also cause a bad smell. Milky urine may also be caused by bacteria, crystals, fat, white or red blood cells, or mucus in the urine.\nDark brown but clear urine is may be a sign of a liver disorder such as acute viral hepatitis or cirrhosis , which causes excess bilirubin in the urine. It can also indicate severe dehydration or a condition involving the breakdown of muscle tissue known as rhabdomyolysis .\nPink, red, or lighter brown urine can be caused by:\nBeets, blackberries, or certain food colorings\nHemolytic anemia\nInjury to the kidneys or urinary tract\nMedicines\nPorphyria\nUrinary tract disorders that cause bleeding\nBlood from vaginal bleeding\nTumor in the bladder or kidneys\nDark yellow or orange urine can be caused by:\nB complex vitamins or carotene\nMedicines such as phenazopyridine (used to treat urinary tract infections), rifampin, and warfarin\nRecent laxative use\nGreen or blue urine is due to:\nArtificial colors in foods or medicines\nBilirubin\nMedicines, including methylene blue\nUrinary tract infections"
+  }
+ ]
+}

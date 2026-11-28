@@ -1,0 +1,21 @@
+{
+ "code": "R06.6",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R06.6&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Hiccups",
+   "url": "https://medlineplus.gov/hiccups.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "What are hiccups?\nHave you ever wondered what is happening when you hiccup? There are two parts to a hiccup. The first is an involuntary movement of your diaphragm. The diaphragm is a muscle at the base of your lungs. It is the main muscle used for breathing. The second part of a hiccup is a quick closing of your vocal cords. This is what causes the \"hic\" sound you make.\nWhat causes hiccups?\nHiccups can start and stop for no obvious reason. But they often happen when something irritates your diaphragm, such as:\nEating too quickly\nEating too much\nEating hot or spicy foods\nDrinking alcohol\nDrinking carbonated drinks\nDiseases that irritate the nerves that control the diaphragm\nFeeling nervous or excited\nA bloated stomach\nCertain medicines\nAbdominal surgery\nMetabolic disorders\nCentral nervous system disorders\nHow can I get rid of hiccups?\nHiccups usually go away on their own after a few minutes. You have probably heard different suggestions about how to cure hiccups. There is no proof that they work, but they are not harmful, so you could try them. They include:\nBreathing into a paper bag\nDrinking or sipping a glass of cold water\nHolding your breath\nGargling with ice water\nWhat are the treatments for chronic hiccups?\nSome people have chronic hiccups. This means that the hiccups last more than a few days or keep coming back. Chronic hiccups can interfere with your sleep, eating, drinking, and talking. If you have chronic hiccups, contact your health care provider. If you have a condition that is causing the hiccups, treating that condition may help. Otherwise, treatment options include medicines, surgery, and other procedures."
+  },
+  {
+   "title": "Hiccups",
+   "url": "https://medlineplus.gov/ency/article/003068.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Causes may include:\nAbdominal surgery\nDisease or disorder that irritates the nerves that control the diaphragm (including pleurisy , pneumonia , or upper abdominal diseases)\nHot and spicy foods or liquids\nHarmful fumes\nStroke or tumor affecting the brain\nThere is usually no specific cause for hiccups."
+  }
+ ]
+}

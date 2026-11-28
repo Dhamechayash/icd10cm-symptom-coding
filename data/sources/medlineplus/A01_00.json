@@ -1,0 +1,35 @@
+{
+ "code": "A01.00",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=A01.00&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Salmonella Infections",
+   "url": "https://medlineplus.gov/salmonellainfections.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Salmonella is the name of a group of bacteria. In the United States, it is a common cause of foodborne illness .\nSalmonella occurs in raw poultry, eggs, beef, and sometimes on unwashed fruit and vegetables. You also can get infected after handling pets, especially reptiles like snakes, turtles, and lizards.\nSymptoms include:\nFever\nDiarrhea\nAbdominal cramps\nHeadache\nPossible nausea, vomiting , and loss of appetite\nSymptoms usually last 4-7 days. Your health care provider diagnoses the infection with a stool test. Most people get better without treatment. Infection can be more serious in older adults, infants, and people with chronic health problems. If Salmonella gets into the bloodstream, it can be serious. The usual treatment is antibiotics.\nTyphoid fever, a more serious disease caused by Salmonella, is not common in the United States. It frequently occurs in developing countries.\nNIH: National Institute of Allergy and Infectious Diseases"
+  },
+  {
+   "title": "Typhoid fever",
+   "url": "https://medlineplus.gov/ency/article/001332.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Early symptoms include fever, general ill-feeling, and abdominal pain. High fever (103°F, or 39.5°C) or higher and severe diarrhea occur as the disease gets worse.\nSome people develop a rash called \"rose spots,\" which are small red spots on the abdomen and chest.\nOther symptoms that occur include:\nBloody stools\nChills\nAgitation, confusion , delirium, seeing or hearing things that are not there ( hallucinations )\nDifficulty paying attention (attention deficit)\nNosebleeds\nSevere fatigue\nSlow, sluggish, weak feeling"
+  },
+  {
+   "title": "Typhoid fever",
+   "url": "https://medlineplus.gov/ency/article/001332.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider will perform a physical exam and ask about your symptoms.\nA complete blood count (CBC) will show a high number of white blood cells.\nA blood culture during the first week of the fever can show S typhi bacteria.\nOther tests that can help diagnose this condition include:\nELISA blood test to look for antibodies to the S typhi bacteria\nFluorescent antibody study to look for substances that are specific to S typhi bacteria\nPlatelet count (platelet count may be low)\nStool culture"
+  },
+  {
+   "title": "Typhoid fever",
+   "url": "https://medlineplus.gov/ency/article/001332.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "S typhi is spread through contaminated food, drink, or water. If you eat or drink something that is contaminated with the bacteria, the bacteria enter your body. They travel into your intestines, and then into your blood. In the blood, they travel to your lymph nodes, gallbladder, liver, spleen, and other parts of the body.\nSome people become carriers of S typhi and continue to release the bacteria in their stools, sometimes for years, spreading the disease.\nTyphoid fever is common in developing countries. Most cases in the United States are brought in from other countries where typhoid fever is common."
+  }
+ ]
+}

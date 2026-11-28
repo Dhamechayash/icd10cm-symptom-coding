@@ -1,0 +1,21 @@
+{
+ "code": "R04.0",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R04.0&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Nose Injuries and Disorders",
+   "url": "https://medlineplus.gov/noseinjuriesanddisorders.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your nose is important to your health. It filters the air you breathe, removing dust, germs, and irritants. It warms and moistens the air to keep your lungs and tubes that lead to them from drying out. Your nose also contains the nerve cells that help your sense of smell. When there is a problem with your nose, your whole body can suffer. For example, the stuffy nose of the common cold can make it hard for you to breathe, sleep, or get comfortable.\nMany problems besides the common cold can affect the nose. They include:\nDeviated septum - a shifting of the wall that divides the nasal cavity into halves\nNasal polyps - soft growths that develop on the lining of your nose or sinuses\nNosebleeds\nRhinitis - inflammation of the nose and sinuses sometimes caused by allergies . The main symptom is a runny nose.\nNasal fractures, also known as a broken nose"
+  },
+  {
+   "title": "Nosebleed",
+   "url": "https://medlineplus.gov/ency/article/003106.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "A nosebleed can be caused by:\nIrritation due to allergies, colds, sneezing or sinus problems\nVery cold or dry air\nBlowing the nose very hard, or picking the nose\nInjury to the nose, including a broken nose , or an object stuck in the nose\nSinus or pituitary surgery (transsphenoidal surgery)\nA deviated septum (tissue that divides the nose into 2 nostrils)\nChemical irritants including medicines or drugs that are sprayed or snorted\nOveruse of decongestant nasal sprays\nOxygen treatment through nasal cannulas\nSnorting cocaine or amphetamine\nRepeated nosebleeds may be a symptom of another disease such as high blood pressure, a bleeding disorder, or a tumor of the nose or sinuses. Blood thinners, such as warfarin, clopidogrel (Plavix), or aspirin, may cause or worsen nosebleeds."
+  }
+ ]
+}

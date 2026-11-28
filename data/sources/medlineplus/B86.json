@@ -1,0 +1,35 @@
+{
+ "code": "B86",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=B86&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Scabies",
+   "url": "https://medlineplus.gov/scabies.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Scabies is an itchy skin condition caused by the microscopic mite Sarcoptes scabei. It is common all over the world, and can affect anyone. Scabies spreads quickly in crowded conditions where there is frequent skin-to-skin contact between people. Hospitals, child-care centers, and nursing homes are examples. Scabies can easily infect sex partners and other household members. Sharing clothes, towels, and bedding can sometimes spread scabies. This can happen much more easily when the infested person has crusted scabies. You cannot get scabies from a pet. Pets get a different mite infection called mange.\nSymptoms are:\nPimple-like irritations or a rash\nIntense itching, especially at night\nSores caused by scratching\nYour health care provider diagnoses scabies by looking at the skin rash and finding burrows in the skin.\nSeveral lotions are available to treat scabies. The infected person's clothes, bedding and towels should be washed in hot water and dried in a hot dryer. Treatment is also recommended for household members and sexual partners.\nCenters for Disease Control and Prevention"
+  },
+  {
+   "title": "Scabies",
+   "url": "https://medlineplus.gov/ency/article/000830.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Symptoms of scabies include:\nSevere itching , most often at night.\nRashes , often between the fingers and toes, undersides of the wrists, armpits, women's breasts, and buttocks.\nSores on the skin from scratching and digging.\nThin lines (burrow marks) on the skin.\nBabies will likely have a rash all over the body, especially on the head, face, and neck, with sores on the palms and soles.\nScabies doesn't affect the face except in babies and in people with crusted scabies."
+  },
+  {
+   "title": "Scabies",
+   "url": "https://medlineplus.gov/ency/article/000830.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider will examine your skin for signs of scabies.\nTests that may be done include:\nScraping the skin burrows to remove mites, eggs, or mite feces to examine under the microscope.\nIn some cases, a skin biopsy is done."
+  },
+  {
+   "title": "Scabies",
+   "url": "https://medlineplus.gov/ency/article/000830.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Scabies is found among people of all groups and ages around the world.\nScabies spread by skin-to-skin contact with another person who has scabies.\nScabies is easily spread among people who are in close contact. Whole families are often affected.\nOutbreaks of scabies are more common in nursing homes, nursing facilities, college dorms, and child care centers.\nThe mites that cause scabies burrow into the skin and lay their eggs. This forms a burrow that looks like a pencil mark. Eggs hatch in 21 days. The itchy rash is an allergic response to the mite.\nPets and animals usually do not spread human scabies. It is also very unlikely for scabies to be spread through swimming pools. It is difficult to spread scabies through clothing or bed linen.\nA type of scabies called crusted (Norwegian) scabies is a severe infestation with very large numbers of mites. People whose immune systems are weakened are most affected."
+  }
+ ]
+}

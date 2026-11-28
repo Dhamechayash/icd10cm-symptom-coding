@@ -1,0 +1,28 @@
+{
+ "code": "M54.2",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=M54.2&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Neck Injuries and Disorders",
+   "url": "https://medlineplus.gov/neckinjuriesanddisorders.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Any part of your neck - muscles, bones, joints, tendons, ligaments, or nerves - can cause neck problems. Neck pain is very common. Pain may also come from your shoulder, jaw, head, or upper arms.\nMuscle strain or tension often causes neck pain. The problem is usually overuse, such as from sitting at a computer for too long. Sometimes you can strain your neck muscles from sleeping in an awkward position or overdoing it during exercise. Falls or accidents, including car accidents, are another common cause of neck pain. Whiplash, a soft tissue injury to the neck, is also called neck sprain or strain.\nTreatment depends on the cause, but may include applying ice, taking pain relievers, getting physical therapy or wearing a cervical collar. You rarely need surgery."
+  },
+  {
+   "title": "Neck pain",
+   "url": "https://medlineplus.gov/ency/article/003025.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "A common cause of neck pain is muscle strain or tension. Most often, everyday activities are to blame. Such activities include:\nBending over a desk for a long time (often an hour or more)\nHaving poor posture while watching TV or reading\nHaving your computer monitor positioned too high or too low\nSleeping in an uncomfortable position\nTwisting and turning your neck in a jarring manner while exercising\nLifting things too quickly or with poor posture\nAccidents or falls can cause severe neck injuries, such as vertebral fractures, whiplash, blood vessel injury, and even paralysis.\nOther causes include:\nMedical conditions, such as fibromyalgia\nCervical arthritis or spondylosis\nRuptured disk\nSmall fractures to the spine from osteoporosis\nSpinal stenosis (narrowing of the spinal canal)\nSprains\nInfection of the spine ( osteomyelitis , diskitis , abscess )\nTorticollis\nCancer that involves the spine"
+  },
+  {
+   "title": "Neck lump",
+   "url": "https://medlineplus.gov/ency/article/003098.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Lumps in the neck from swollen lymph nodes may be caused by:\nBacterial or viral infection\nCancer\nThyroid disease\nAllergic reaction\nLumps in the neck due to enlarged salivary glands may be caused by:\nInfection\nMumps\nSalivary gland tumor\nStone in a salivary duct"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "code": "N12",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=N12&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Kidney Diseases",
+   "url": "https://medlineplus.gov/kidneydiseases.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "You have two kidneys, each about the size of your fist. They are near the middle of your back, just below the rib cage. Inside each kidney there are about a million tiny structures called nephrons. They filter your blood. They remove wastes and extra water, which become urine. The urine flows through tubes called ureters. It goes to your bladder, which stores the urine until you go to the bathroom.\nMost kidney diseases attack the nephrons. This damage may leave kidneys unable to remove wastes. Causes can include genetic problems, injuries, or medicines. You have a higher risk of kidney disease if you have diabetes , high blood pressure , or a close family member with kidney disease. Chronic kidney disease damages the nephrons slowly over several years. Other kidney problems include:\nCancer\nCysts\nStones\nInfections\nYour doctor can do blood and urine tests to check if you have kidney disease. If your kidneys fail , you will need dialysis or a kidney transplant .\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Interstitial nephritis",
+   "url": "https://medlineplus.gov/ency/article/000464.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Interstitial nephritis can cause mild to severe kidney problems, including acute kidney failure . In about half of cases, people will have decreased urine output and other signs of acute kidney failure.\nSymptoms of this condition may include:\nBlood in the urine\nFever\nIncreased or decreased urine output\nMental status changes (drowsiness, confusion, coma)\nNausea, vomiting\nRash\nSwelling of any area of body\nWeight gain (from retaining fluid)"
+  },
+  {
+   "title": "Interstitial nephritis",
+   "url": "https://medlineplus.gov/ency/article/000464.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider will perform a physical exam. This may reveal:\nAbnormal lung or heart sounds\nHigh blood pressure\nFluid in the lungs ( pulmonary edema )\nCommon tests include:\nBlood chemistry\nBUN and blood creatinine levels\nComplete blood count\nKidney biopsy\nKidney ultrasound\nUrinalysis"
+  },
+  {
+   "title": "Interstitial nephritis",
+   "url": "https://medlineplus.gov/ency/article/000464.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Interstitial nephritis may be temporary ( acute ), or it may be long-lasting ( chronic ) and get worse over time.\nThe acute form of interstitial nephritis is most often a side effect of certain medicines.\nThe following can cause interstitial nephritis:\nAllergic reaction to a medicine (acute interstitial allergic nephritis).\nAutoimmune disorders , such as anti-tubular basement membrane disease or Kawasaki disease .\nInfections.\nLong-term use of medicines such as acetaminophen (Tylenol), aspirin, and nonsteroidal anti-inflammatory drugs (NSAIDs). This is called analgesic nephropathy .\nSide effect of certain antibiotics such as penicillin, ampicillin, and sulfonamide medicines.\nSide effect of other medicines such as furosemide, thiazide diuretics, omeprazole, triamterene, and allopurinol.\nToo little potassium in your blood.\nToo much calcium or uric acid in your blood."
+  }
+ ]
+}

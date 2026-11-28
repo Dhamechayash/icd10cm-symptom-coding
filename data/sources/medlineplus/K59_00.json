@@ -1,0 +1,28 @@
+{
+ "code": "K59.00",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=K59.00&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Constipation",
+   "url": "https://medlineplus.gov/constipation.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Constipation means having fewer than three bowel movements a week. The stool (poop) can be hard and dry. Sometimes it is painful to pass. At one time or another, almost everyone gets constipated. In most cases, it lasts a short time and is not serious.\nThere are many things you can do to prevent constipation. They include:\nEating more fruits, vegetables and grains, which are high in fiber\nDrinking plenty of water and other liquids\nGetting enough exercise\nTaking time to have a bowel movement when you need to\nUsing laxatives only if your health care provider says you should\nAsking your provider if medicines you take may cause constipation\nIt's not important that you have a bowel movement every day. If your bowel habits change, however, check with your provider.\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Constipation",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Describes long-term and short-term constipation, its complications, symptoms, causes, diagnosis, and treatment."
+  },
+  {
+   "title": "Constipation in infants and children",
+   "url": "https://medlineplus.gov/ency/article/003125.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Constipation occurs when the stool remains in the colon for too long. Too much water gets absorbed by the colon, leaving hard, dry stools.\nConstipation may be caused by:\nIgnoring the urge to use the toilet\nNot eating enough fiber\nNot drinking enough fluids\nSwitching to solid foods or from breast milk to formula (infants)\nChanges in situation, such as travel, starting school, or stressful events\nMedical causes of constipation may include:\nDiseases of the bowel, such as those that affect the bowel muscles or nerves\nOther medical conditions that affect the bowel\nUse of certain medicines\nChildren may ignore the urge to have a bowel movement because:\nThey are not ready for toilet training\nThey are learning to control their bowel movements\nThey have had previous painful bowel movements and want to avoid them\nThey don't want to use a school or public toilet"
+  }
+ ]
+}

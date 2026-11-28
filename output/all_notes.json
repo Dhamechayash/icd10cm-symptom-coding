@@ -1,0 +1,953 @@
+[
+  {
+    "note_id": "note_1",
+    "diagnoses": [
+      {
+        "text": "Community acquired pneumonia",
+        "code": "J18.9",
+        "description": "Pneumonia, unspecified organism",
+        "certainty": "established",
+        "reportable": true,
+        "evidence": "Community acquired pneumonia",
+        "span": [
+          100,
+          128
+        ],
+        "code_source": [
+          "Index: Pneumonia -> J18.9"
+        ],
+        "instructional_notes": [
+          "J18 Code first: if applicable, associated influenza (J09.X1, J10.0-, J11.0-)",
+          "J18 Code also: if applicable, any associated condition such as:",
+          "J18 Code also: aspiration pneumonia (J69.-)"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "fever",
+        "evidence": "fever and cough with sputum for 3 days",
+        "span": [
+          11,
+          16
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "duration_days": 3,
+        "symptom_code": "R50.9",
+        "code_source": [
+          "Index: Fever -> R50.9"
+        ]
+      },
+      {
+        "text": "cough with sputum",
+        "evidence": "fever and cough with sputum for 3 days",
+        "span": [
+          21,
+          38
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "duration_days": 3,
+        "symptom_code": "R05.1",
+        "code_source": [
+          "duration 3 days -> 'acute' (CHEST guideline: acute <3 wk, subacute 3-8 wk, chronic >8 wk)",
+          "Index: Cough, acute -> R05.1"
+        ]
+      },
+      {
+        "text": "crepitations",
+        "evidence": "bilateral crepitations",
+        "span": [
+          74,
+          86
+        ],
+        "section": "exam",
+        "type": "sign",
+        "status": "present",
+        "symptom_code": "R09.89",
+        "code_source": [
+          "Index: Rales -> R09.89"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "symptom": "fever",
+        "evidence": "fever and cough with sputum for 3 days",
+        "outcome": "not_coded",
+        "explained_by": "J18.9",
+        "explained_by_text": "Community acquired pneumonia",
+        "guideline": "I.B.5",
+        "also_cites": [
+          "I.C.18.b"
+        ],
+        "reason": "Fever is routinely part of Community acquired pneumonia: 'Community-acquired pneumonia in adults' (Symptoms) lists it among the symptoms.",
+        "association_evidence": [
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Community-acquired pneumonia in adults' (Symptoms), retrieved 2026-11-28",
+            "quote": "The most common symptoms of pneumonia are: ... Fever , which may be mild or high",
+            "url": "https://medlineplus.gov/ency/article/000145.htm",
+            "matched_term": "fever"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Pneumonia in children - community acquired' (Symptoms), retrieved 2026-11-28",
+            "quote": "Common symptoms of pneumonia in children include: ... Fever, which may be mild or high, with chills and sweating",
+            "url": "https://medlineplus.gov/ency/article/007690.htm",
+            "matched_term": "fever"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Hospital-acquired pneumonia' (Symptoms), retrieved 2026-11-28",
+            "quote": "Other symptoms may include: ... Fever and chills",
+            "url": "https://medlineplus.gov/ency/article/000146.htm",
+            "matched_term": "fever"
+          }
+        ]
+      },
+      {
+        "symptom": "cough with sputum",
+        "evidence": "fever and cough with sputum for 3 days",
+        "outcome": "not_coded",
+        "explained_by": "J18.9",
+        "explained_by_text": "Community acquired pneumonia",
+        "guideline": "I.B.5",
+        "also_cites": [
+          "I.C.18.b"
+        ],
+        "reason": "Cough with sputum is routinely part of Community acquired pneumonia: 'Community-acquired pneumonia in adults' (Symptoms) lists it among the symptoms.",
+        "association_evidence": [
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Community-acquired pneumonia in adults' (Symptoms), retrieved 2026-11-28",
+            "quote": "The most common symptoms of pneumonia are: ... Cough (with some pneumonias you may cough up greenish or yellow mucus, or even bloody mucus)",
+            "url": "https://medlineplus.gov/ency/article/000145.htm",
+            "matched_term": "cough"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Pneumonia in children - community acquired' (Symptoms), retrieved 2026-11-28",
+            "quote": "Common symptoms of pneumonia in children include: ... Loud cough",
+            "url": "https://medlineplus.gov/ency/article/007690.htm",
+            "matched_term": "cough"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Hospital-acquired pneumonia' (Symptoms), retrieved 2026-11-28",
+            "quote": "Other symptoms may include: ... A cough with greenish or pus-like phlegm (sputum)",
+            "url": "https://medlineplus.gov/ency/article/000146.htm",
+            "matched_term": "cough"
+          }
+        ]
+      },
+      {
+        "symptom": "crepitations",
+        "evidence": "bilateral crepitations",
+        "outcome": "not_coded",
+        "explained_by": "J18.9",
+        "explained_by_text": "Community acquired pneumonia",
+        "guideline": "I.B.5",
+        "also_cites": [
+          "I.C.18.b"
+        ],
+        "reason": "Crepitations is routinely part of Community acquired pneumonia: 'Community-acquired pneumonia in adults' (Exams and Tests) describes it as an examination finding.",
+        "association_evidence": [
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Community-acquired pneumonia in adults' (Exams and Tests), retrieved 2026-11-28",
+            "quote": "Your health care provider will listen for crackles or abnormal breath sounds when listening to your chest with a stethoscope.",
+            "url": "https://medlineplus.gov/ency/article/000145.htm",
+            "matched_term": "crackles"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Pneumonia in children - community acquired' (Exams and Tests), retrieved 2026-11-28",
+            "quote": "Your provider will listen for crackles or abnormal breath sounds.",
+            "url": "https://medlineplus.gov/ency/article/007690.htm",
+            "matched_term": "crackles"
+          },
+          {
+            "type": "reference_symptom",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Breath sounds' (Causes), retrieved 2026-11-28",
+            "quote": "Causes of abnormal breath sounds may include: ... Pneumonia",
+            "url": "https://medlineplus.gov/ency/article/007535.htm",
+            "matched_term": "Pneumonia"
+          }
+        ]
+      }
+    ],
+    "codes_to_report": [
+      "J18.9"
+    ],
+    "meta": {
+      "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+      "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+      "guidelines_cited": {
+        "I.B.5": "Conditions that are an integral part of a disease process. Signs and symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+        "I.C.18.b": "Use of a symptom code with a definitive diagnosis code. Codes for signs and symptoms may be reported in addition to a related definitive diagnosis when the sign or symptom is not routinely associated with that diagnosis ... Signs or symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification."
+      },
+      "pipeline_version": "1.0.0",
+      "input_sha256": "dddb50b29f683ef3542bda01af46f94f447a072295e552fb6cf39463abaf8aab",
+      "llm": "not used"
+    }
+  },
+  {
+    "note_id": "note_2",
+    "diagnoses": [
+      {
+        "text": "Urinary tract infection",
+        "code": "N39.0",
+        "description": "Urinary tract infection, site not specified",
+        "certainty": "established",
+        "reportable": true,
+        "evidence": "Urinary tract infection",
+        "span": [
+          107,
+          130
+        ],
+        "code_source": [
+          "Index: Infection, infected, infective, urinary -> N39.0"
+        ],
+        "instructional_notes": [
+          "N39.0 Use additional code: code (B95-B97), to identify infectious agent."
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "burning micturition",
+        "evidence": "c/o burning micturition and fever for 2 days",
+        "span": [
+          15,
+          34
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "duration_days": 2,
+        "symptom_code": "R30.0",
+        "code_source": [
+          "Index: Dysuria -> R30.0"
+        ]
+      },
+      {
+        "text": "fever",
+        "evidence": "c/o burning micturition and fever for 2 days",
+        "span": [
+          39,
+          44
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "duration_days": 2,
+        "symptom_code": "R50.9",
+        "code_source": [
+          "Index: Fever -> R50.9"
+        ]
+      },
+      {
+        "text": "fainting",
+        "evidence": "one episode of fainting this morning",
+        "span": [
+          72,
+          80
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "duration_days": 1,
+        "symptom_code": "R55",
+        "code_source": [
+          "Index: Fainting -> R55"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "symptom": "burning micturition",
+        "evidence": "c/o burning micturition and fever for 2 days",
+        "outcome": "not_coded",
+        "explained_by": "N39.0",
+        "explained_by_text": "Urinary tract infection",
+        "guideline": "I.B.5",
+        "also_cites": [
+          "I.C.18.b"
+        ],
+        "reason": "Burning micturition is routinely part of Urinary tract infection: 'Urinary tract infection - adults' (Symptoms) lists it among the symptoms.",
+        "association_evidence": [
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Urinary tract infection - adults' (Symptoms), retrieved 2026-11-28",
+            "quote": "The symptoms of a bladder infection include: ... Pain or burning with urination",
+            "url": "https://medlineplus.gov/ency/article/000521.htm",
+            "matched_term": "burning with urination"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Urinary tract infection - children' (Symptoms), retrieved 2026-11-28",
+            "quote": "Symptoms of a bladder infection in children include: ... Pain or burning with urination",
+            "url": "https://medlineplus.gov/ency/article/000505.htm",
+            "matched_term": "burning with urination"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Connect (NLM) health topic summary: 'Urinary Tract Infections' (Summary), retrieved 2026-11-28",
+            "quote": "You may have a UTI if you notice: ... Pain or burning when you urinate",
+            "url": "https://medlineplus.gov/urinarytractinfections.html",
+            "matched_term": "burning when you urinate"
+          }
+        ]
+      },
+      {
+        "symptom": "fever",
+        "evidence": "c/o burning micturition and fever for 2 days",
+        "outcome": "not_coded",
+        "explained_by": "N39.0",
+        "explained_by_text": "Urinary tract infection",
+        "guideline": "I.B.5",
+        "also_cites": [
+          "I.C.18.b"
+        ],
+        "reason": "Fever is routinely part of Urinary tract infection: 'Urinary tract infection - adults' (Symptoms) lists it among the symptoms.",
+        "association_evidence": [
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Urinary tract infection - adults' (Symptoms), retrieved 2026-11-28",
+            "quote": "The symptoms of a bladder infection include: ... Low grade fever in some people",
+            "url": "https://medlineplus.gov/ency/article/000521.htm",
+            "matched_term": "fever"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Urinary tract infection - children' (Symptoms), retrieved 2026-11-28",
+            "quote": "Young children with UTIs may have a fever, poor appetite, vomiting, or no symptoms at all.",
+            "url": "https://medlineplus.gov/ency/article/000505.htm",
+            "matched_term": "fever"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Catheter-related UTI' (Symptoms), retrieved 2026-11-28",
+            "quote": "Other symptoms that may occur with a UTI: ... Fever",
+            "url": "https://medlineplus.gov/ency/article/000483.htm",
+            "matched_term": "fever"
+          }
+        ]
+      },
+      {
+        "symptom": "fainting",
+        "evidence": "one episode of fainting this morning",
+        "outcome": "coded",
+        "code": "R55",
+        "code_description": "Syncope and collapse",
+        "guideline": "I.B.6",
+        "also_cites": [
+          "I.C.18.a"
+        ],
+        "reason": "Fainting (circulatory/nervous system) is not routinely part of Urinary tract infection (N39.0) (genitourinary); no consulted source links them, so it is coded separately.",
+        "sources_searched": [
+          "ICD-10-CM FY2026 Tabular List (Excludes1 notes and inclusion terms)",
+          "MedlinePlus documents for N39.0 (cache)",
+          "MedlinePlus documents for R55 (cache)"
+        ]
+      }
+    ],
+    "codes_to_report": [
+      "N39.0",
+      "R55"
+    ],
+    "meta": {
+      "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+      "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+      "guidelines_cited": {
+        "I.B.5": "Conditions that are an integral part of a disease process. Signs and symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+        "I.B.6": "Conditions that are not an integral part of a disease process. Additional signs and symptoms that may not be associated routinely with a disease process should be coded when present.",
+        "I.C.18.a": "Use of symptom codes. Codes that describe symptoms and signs are acceptable for reporting purposes when a related definitive diagnosis has not been established (confirmed) by the provider.",
+        "I.C.18.b": "Use of a symptom code with a definitive diagnosis code. Codes for signs and symptoms may be reported in addition to a related definitive diagnosis when the sign or symptom is not routinely associated with that diagnosis ... Signs or symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification."
+      },
+      "pipeline_version": "1.0.0",
+      "input_sha256": "8a1979d448711a379b21a3e11954701c4911ff93589fc95bd629e116f41a76e2",
+      "llm": "not used"
+    }
+  },
+  {
+    "note_id": "note_3",
+    "diagnoses": [
+      {
+        "text": "? Angina",
+        "code": "I20.9",
+        "description": "Angina pectoris, unspecified",
+        "certainty": "uncertain",
+        "reportable": false,
+        "evidence": "? Angina",
+        "span": [
+          83,
+          91
+        ],
+        "certainty_cue": "uncertainty cue \"?\" (pre)",
+        "not_reported_because": "IV.H: uncertain diagnoses are not coded for outpatient visits.",
+        "code_source": [
+          "Index: Angina -> I20.9"
+        ],
+        "instructional_notes": [
+          "I20 Use additional code: code to identify:",
+          "I20 Use additional code: exposure to environmental tobacco smoke (Z77.22)",
+          "I20 Use additional code: history of tobacco dependence (Z87.891)",
+          "I20 Use additional code: occupational exposure to environmental tobacco smoke (Z57.31)",
+          "I20 Use additional code: tobacco dependence (F17.-)",
+          "I20 Use additional code: tobacco use (Z72.0)"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "chest pain",
+        "evidence": "chest pain on exertion for 2 days",
+        "span": [
+          11,
+          21
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "duration_days": 2,
+        "symptom_code": "R07.9",
+        "code_source": [
+          "Index: Pain, chest -> R07.9"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "symptom": "chest pain",
+        "evidence": "chest pain on exertion for 2 days",
+        "outcome": "coded",
+        "code": "R07.9",
+        "code_description": "Chest pain, unspecified",
+        "guideline": "IV.H",
+        "also_cites": [
+          "I.B.4",
+          "I.C.18.a"
+        ],
+        "reason": "The diagnosis is written as uncertain ('? Angina'), so for an outpatient visit it is not coded and the chest pain is coded instead.",
+        "note": "Had ? Angina been confirmed, this symptom would be part of it: I20.9 includes: Ischemic chest pain",
+        "association_evidence": [
+          {
+            "type": "codebook_inclusion",
+            "source": "ICD-10-CM FY2026 Tabular List",
+            "quote": "I20.9 includes: Ischemic chest pain",
+            "matched_term": "chest pain"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Stable angina' (Symptoms), retrieved 2026-11-28",
+            "quote": "The most common symptom is chest pain that occurs behind the breastbone or slightly to the left of it.",
+            "url": "https://medlineplus.gov/ency/article/000198.htm",
+            "matched_term": "chest pain"
+          }
+        ]
+      }
+    ],
+    "codes_to_report": [
+      "R07.9"
+    ],
+    "meta": {
+      "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+      "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+      "guidelines_cited": {
+        "I.B.4": "Signs and symptoms. Codes that describe symptoms and signs, as opposed to diagnoses, are acceptable for reporting purposes when a related definitive diagnosis has not been established (confirmed) by the provider.",
+        "I.C.18.a": "Use of symptom codes. Codes that describe symptoms and signs are acceptable for reporting purposes when a related definitive diagnosis has not been established (confirmed) by the provider.",
+        "IV.H": "Uncertain diagnosis. Do not code diagnoses documented as “probable”, “suspected,” “questionable,” “rule out,” “compatible with,” “consistent with,” or “working diagnosis” or other similar terms indicating uncertainty. Rather, code the condition(s) to the highest degree of certainty for that encounter/visit, such as symptoms, signs, abnormal test results, or other reason for the visit."
+      },
+      "pipeline_version": "1.0.0",
+      "input_sha256": "3affdeff25692971284905dda865eae3b75a1c820ce2433a5b7463137de34eaf",
+      "llm": "not used"
+    }
+  },
+  {
+    "note_id": "note_4",
+    "diagnoses": [
+      {
+        "text": "Gastro-oesophageal reflux disease",
+        "code": "K21.9",
+        "description": "Gastro-esophageal reflux disease without esophagitis",
+        "certainty": "established",
+        "reportable": true,
+        "evidence": "Gastro-oesophageal reflux disease",
+        "span": [
+          129,
+          162
+        ],
+        "code_source": [
+          "Index: Disease, diseased, gastroesophageal reflux -> K21.9"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "burning in the upper abdomen",
+        "evidence": "burning in the upper abdomen and burping after meals",
+        "span": [
+          11,
+          39
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "symptom_code": "R12",
+        "code_source": [
+          "Index: Heartburn -> R12"
+        ]
+      },
+      {
+        "text": "burping",
+        "evidence": "burning in the upper abdomen and burping after meals",
+        "span": [
+          44,
+          51
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "symptom_code": "R14.2",
+        "code_source": [
+          "Index: Eructation -> R14.2"
+        ]
+      },
+      {
+        "text": "pain in the right knee",
+        "evidence": "Also pain in the right knee after a fall yesterday",
+        "span": [
+          70,
+          92
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "laterality": "right",
+        "symptom_code": "M25.561",
+        "code_source": [
+          "Index: Pain, joint, knee -> M25.56-",
+          "M25.56 -> M25.561 (Pain in right knee; matches note words)"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "symptom": "burning in the upper abdomen",
+        "evidence": "burning in the upper abdomen and burping after meals",
+        "outcome": "not_coded",
+        "explained_by": "K21.9",
+        "explained_by_text": "Gastro-oesophageal reflux disease",
+        "guideline": "I.B.5",
+        "also_cites": [
+          "I.C.18.b"
+        ],
+        "reason": "Burning in the upper abdomen is routinely part of Gastro-oesophageal reflux disease: 'Gastroesophageal reflux disease' (Symptoms) lists it among the symptoms.",
+        "association_evidence": [
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Gastroesophageal reflux disease' (Symptoms), retrieved 2026-11-28",
+            "quote": "Typical symptoms of GERD are: ... Heartburn or a burning pain in the chest",
+            "url": "https://medlineplus.gov/ency/article/000265.htm",
+            "matched_term": "heartburn"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Gastroesophageal reflux disease - children' (Symptoms), retrieved 2026-11-28",
+            "quote": "Reflux and heartburn .",
+            "url": "https://medlineplus.gov/ency/article/007688.htm",
+            "matched_term": "heartburn"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Connect (NLM) health topic summary: 'GERD' (Summary), retrieved 2026-11-28",
+            "quote": "The most common symptom of GERD is heartburn .",
+            "url": "https://medlineplus.gov/gerd.html",
+            "matched_term": "heartburn"
+          }
+        ]
+      },
+      {
+        "symptom": "burping",
+        "evidence": "burning in the upper abdomen and burping after meals",
+        "outcome": "not_coded",
+        "explained_by": "K21.9",
+        "explained_by_text": "Gastro-oesophageal reflux disease",
+        "guideline": "I.B.5",
+        "also_cites": [
+          "I.C.18.b"
+        ],
+        "reason": "Burping is routinely part of Gastro-oesophageal reflux disease: 'Gastroesophageal reflux disease - children' (Symptoms) lists it among the symptoms.",
+        "association_evidence": [
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Gastroesophageal reflux disease - children' (Symptoms), retrieved 2026-11-28",
+            "quote": "Hiccups or burps.",
+            "url": "https://medlineplus.gov/ency/article/007688.htm",
+            "matched_term": "burp"
+          },
+          {
+            "type": "reference_symptom",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Belching' (Causes), retrieved 2026-11-28",
+            "quote": "Abnormal belching may be due to: ... Acid reflux disease (also called gastroesophageal reflux disease or GERD)",
+            "url": "https://medlineplus.gov/ency/article/003080.htm",
+            "matched_term": "Gastro-oesophageal reflux disease"
+          }
+        ]
+      },
+      {
+        "symptom": "pain in the right knee",
+        "evidence": "Also pain in the right knee after a fall yesterday",
+        "outcome": "coded",
+        "code": "M25.561",
+        "code_description": "Pain in right knee",
+        "guideline": "I.B.6",
+        "also_cites": [
+          "I.C.18.a"
+        ],
+        "reason": "Pain in the right knee (musculoskeletal) is not routinely part of Gastro-oesophageal reflux disease (K21.9) (digestive); no consulted source links them, so it is coded separately.",
+        "coder_note": "The note links this symptom to an injury; if the provider documents a specific injury (Chapter 19), that injury code replaces the symptom code.",
+        "sources_searched": [
+          "ICD-10-CM FY2026 Tabular List (Excludes1 notes and inclusion terms)",
+          "MedlinePlus documents for K21.9 (cache)",
+          "MedlinePlus documents for M25.561 (cache)"
+        ]
+      }
+    ],
+    "codes_to_report": [
+      "K21.9",
+      "M25.561"
+    ],
+    "meta": {
+      "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+      "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+      "guidelines_cited": {
+        "I.B.5": "Conditions that are an integral part of a disease process. Signs and symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+        "I.B.6": "Conditions that are not an integral part of a disease process. Additional signs and symptoms that may not be associated routinely with a disease process should be coded when present.",
+        "I.C.18.a": "Use of symptom codes. Codes that describe symptoms and signs are acceptable for reporting purposes when a related definitive diagnosis has not been established (confirmed) by the provider.",
+        "I.C.18.b": "Use of a symptom code with a definitive diagnosis code. Codes for signs and symptoms may be reported in addition to a related definitive diagnosis when the sign or symptom is not routinely associated with that diagnosis ... Signs or symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification."
+      },
+      "pipeline_version": "1.0.0",
+      "input_sha256": "0c3d8a28118ed53a8ad8f5bab6e770a0d7212fc959744af9f2d8e24aeca1caea",
+      "llm": "not used"
+    }
+  },
+  {
+    "note_id": "note_5",
+    "diagnoses": [
+      {
+        "text": "Acute bronchitis",
+        "code": "J20.9",
+        "description": "Acute bronchitis, unspecified",
+        "certainty": "established",
+        "reportable": true,
+        "evidence": "Acute bronchitis",
+        "span": [
+          100,
+          116
+        ],
+        "code_source": [
+          "Index: Bronchitis, acute or subacute -> J20.9"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "cough",
+        "evidence": "cough for 3 weeks",
+        "span": [
+          11,
+          16
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "duration_days": 21,
+        "symptom_code": "R05.2",
+        "code_source": [
+          "duration 21 days -> 'subacute' (CHEST guideline: acute <3 wk, subacute 3-8 wk, chronic >8 wk)",
+          "Index: Cough, subacute -> R05.2"
+        ]
+      },
+      {
+        "text": "breathlessness",
+        "evidence": "breathlessness on climbing stairs",
+        "span": [
+          30,
+          44
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "symptom_code": "R06.02",
+        "code_source": [
+          "Index: Short, shortening, shortness, breath -> R06.02"
+        ]
+      },
+      {
+        "text": "swelling of both feet",
+        "evidence": "swelling of both feet",
+        "span": [
+          65,
+          86
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "symptom_code": "R60.0",
+        "code_source": [
+          "Index: Edema, edematous, legs -> R60.0"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "symptom": "cough",
+        "evidence": "cough for 3 weeks",
+        "outcome": "not_coded",
+        "explained_by": "J20.9",
+        "explained_by_text": "Acute bronchitis",
+        "guideline": "I.B.5",
+        "also_cites": [
+          "I.C.18.b"
+        ],
+        "reason": "Cough is routinely part of Acute bronchitis: 'Acute bronchitis' (Symptoms) lists it among the symptoms.",
+        "association_evidence": [
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Acute bronchitis' (Symptoms), retrieved 2026-11-28",
+            "quote": "Some symptoms of acute bronchitis are: ... Cough that produces mucus -- the mucus may be clear or yellow-green",
+            "url": "https://medlineplus.gov/ency/article/001087.htm",
+            "matched_term": "cough"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Industrial bronchitis' (Symptoms), retrieved 2026-11-28",
+            "quote": "Symptoms may include any of the following: ... Cough that brings up mucus (sputum)",
+            "url": "https://medlineplus.gov/ency/article/000072.htm",
+            "matched_term": "cough"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Connect (NLM) health topic summary: 'Acute Bronchitis' (Summary), retrieved 2026-11-28",
+            "quote": "It causes a cough that often brings up mucus.",
+            "url": "https://medlineplus.gov/acutebronchitis.html",
+            "matched_term": "cough"
+          }
+        ]
+      },
+      {
+        "symptom": "breathlessness",
+        "evidence": "breathlessness on climbing stairs",
+        "outcome": "not_coded",
+        "explained_by": "J20.9",
+        "explained_by_text": "Acute bronchitis",
+        "guideline": "I.B.5",
+        "also_cites": [
+          "I.C.18.b"
+        ],
+        "reason": "Breathlessness is routinely part of Acute bronchitis: 'Acute bronchitis' (Symptoms) lists it among the symptoms.",
+        "association_evidence": [
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Acute bronchitis' (Symptoms), retrieved 2026-11-28",
+            "quote": "Some symptoms of acute bronchitis are: ... Shortness of breath that gets worse with activity",
+            "url": "https://medlineplus.gov/ency/article/001087.htm",
+            "matched_term": "shortness of breath"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM: 'Industrial bronchitis' (Symptoms), retrieved 2026-11-28",
+            "quote": "Symptoms may include any of the following: ... Shortness of breath",
+            "url": "https://medlineplus.gov/ency/article/000072.htm",
+            "matched_term": "shortness of breath"
+          },
+          {
+            "type": "reference_diagnosis",
+            "source": "MedlinePlus Connect (NLM) health topic summary: 'Acute Bronchitis' (Summary), retrieved 2026-11-28",
+            "quote": "It can also cause shortness of breath, wheezing, a low fever, and chest tightness.",
+            "url": "https://medlineplus.gov/acutebronchitis.html",
+            "matched_term": "shortness of breath"
+          }
+        ]
+      },
+      {
+        "symptom": "swelling of both feet",
+        "evidence": "swelling of both feet",
+        "outcome": "coded",
+        "code": "R60.0",
+        "code_description": "Localized edema",
+        "guideline": "I.B.6",
+        "also_cites": [
+          "I.C.18.a"
+        ],
+        "reason": "Swelling of both feet (circulatory/genitourinary) is not routinely part of Acute bronchitis (J20.9) (respiratory); no consulted source links them, so it is coded separately.",
+        "sources_searched": [
+          "ICD-10-CM FY2026 Tabular List (Excludes1 notes and inclusion terms)",
+          "MedlinePlus documents for J20.9 (cache)",
+          "MedlinePlus documents for R60.0 (cache)"
+        ]
+      }
+    ],
+    "codes_to_report": [
+      "J20.9",
+      "R60.0"
+    ],
+    "meta": {
+      "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+      "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+      "guidelines_cited": {
+        "I.B.5": "Conditions that are an integral part of a disease process. Signs and symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+        "I.B.6": "Conditions that are not an integral part of a disease process. Additional signs and symptoms that may not be associated routinely with a disease process should be coded when present.",
+        "I.C.18.a": "Use of symptom codes. Codes that describe symptoms and signs are acceptable for reporting purposes when a related definitive diagnosis has not been established (confirmed) by the provider.",
+        "I.C.18.b": "Use of a symptom code with a definitive diagnosis code. Codes for signs and symptoms may be reported in addition to a related definitive diagnosis when the sign or symptom is not routinely associated with that diagnosis ... Signs or symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification."
+      },
+      "pipeline_version": "1.0.0",
+      "input_sha256": "f5f14b535adb23069e1df11d3085c4256e0c7190741a15536a26c6208e32168a",
+      "llm": "not used"
+    }
+  },
+  {
+    "note_id": "note_6",
+    "diagnoses": [
+      {
+        "text": "Acute pharyngitis",
+        "code": "J02.9",
+        "description": "Acute pharyngitis, unspecified",
+        "certainty": "established",
+        "reportable": true,
+        "evidence": "Acute pharyngitis",
+        "span": [
+          102,
+          119
+        ],
+        "code_source": [
+          "Index: Pharyngitis -> J02.9"
+        ]
+      }
+    ],
+    "symptoms": [
+      {
+        "text": "sore throat",
+        "evidence": "sore throat for 2 days",
+        "span": [
+          11,
+          22
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "present",
+        "duration_days": 2,
+        "symptom_code": "R07.0",
+        "code_source": [
+          "Index: Pain, throat -> R07.0"
+        ]
+      },
+      {
+        "text": "fever",
+        "evidence": "No fever",
+        "span": [
+          38,
+          43
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "denied",
+        "status_cue": "negation \"No\" (pre, scope to mention)",
+        "symptom_code": "R50.9",
+        "code_source": [
+          "Index: Fever -> R50.9"
+        ]
+      },
+      {
+        "text": "seizure",
+        "evidence": "H/o seizure 5 years back",
+        "span": [
+          49,
+          56
+        ],
+        "section": "complaint",
+        "type": "symptom",
+        "status": "history",
+        "status_cue": "history cue \"H/o\" (pre)",
+        "symptom_code": "R56.9",
+        "code_source": [
+          "Index: Seizure -> R56.9"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "symptom": "sore throat",
+        "evidence": "sore throat for 2 days",
+        "outcome": "not_coded",
+        "explained_by": "J02.9",
+        "explained_by_text": "Acute pharyngitis",
+        "guideline": "I.A.12.a",
+        "also_cites": [
+          "I.B.5",
+          "I.C.18.b"
+        ],
+        "reason": "The code book forbids reporting R07.0 with J02.9 (R07.0 Excludes1: sore throat (acute) NOS (J02.9)): the sore throat is part of Acute pharyngitis.",
+        "association_evidence": [
+          {
+            "type": "codebook_excludes1",
+            "source": "ICD-10-CM FY2026 Tabular List",
+            "quote": "R07.0 Excludes1: sore throat (acute) NOS (J02.9)"
+          },
+          {
+            "type": "codebook_inclusion",
+            "source": "ICD-10-CM FY2026 Tabular List",
+            "quote": "J02 includes: acute sore throat",
+            "matched_term": "sore throat"
+          },
+          {
+            "type": "codebook_inclusion",
+            "source": "ICD-10-CM FY2026 Tabular List",
+            "quote": "J02.9 includes: Sore throat (acute) NOS",
+            "matched_term": "sore throat"
+          }
+        ]
+      },
+      {
+        "symptom": "fever",
+        "evidence": "No fever",
+        "outcome": "not_a_symptom_today",
+        "status": "denied",
+        "guideline": "IV.J",
+        "also_cites": [],
+        "reason": "The note denies it (\"No fever\"), so it is not a condition present at this visit."
+      },
+      {
+        "symptom": "seizure",
+        "evidence": "H/o seizure 5 years back",
+        "outcome": "not_a_symptom_today",
+        "status": "history",
+        "guideline": "IV.J",
+        "also_cites": [],
+        "reason": "It is past history (\"H/o seizure 5 years back\"), not a current problem, and conditions that no longer exist are not coded."
+      }
+    ],
+    "codes_to_report": [
+      "J02.9"
+    ],
+    "meta": {
+      "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+      "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+      "guidelines_cited": {
+        "I.A.12.a": "Excludes1. A type 1 Excludes note is a pure excludes note. It means “NOT CODED HERE!” An Excludes1 note indicates that the code excluded should never be used at the same time as the code above the Excludes1 note. ... An exception to the Excludes1 definition is the circumstance when the two conditions are unrelated to each other. If it is not clear whether the two conditions involving an Excludes1 note are related or not, query the provider.",
+        "I.B.5": "Conditions that are an integral part of a disease process. Signs and symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+        "I.C.18.b": "Use of a symptom code with a definitive diagnosis code. Codes for signs and symptoms may be reported in addition to a related definitive diagnosis when the sign or symptom is not routinely associated with that diagnosis ... Signs or symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+        "IV.J": "Code all documented conditions that coexist. Code all documented conditions that coexist at the time of the encounter/visit and that require or affect patient care, treatment or management. Do not code conditions that were previously treated and no longer exist. However, history codes (categories Z80-Z87) may be used as secondary codes if the historical condition or family history has an impact on current care or influences treatment."
+      },
+      "pipeline_version": "1.0.0",
+      "input_sha256": "1af082dc49de08e98631a48c12ca2056390be3bbc9bf30c1cdc42e82ab6faf46",
+      "llm": "not used"
+    }
+  }
+]

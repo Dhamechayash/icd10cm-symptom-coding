@@ -1,0 +1,28 @@
+{
+ "code": "R05.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R05.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Cough",
+   "url": "https://medlineplus.gov/cough.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Coughing is a reflex that keeps your throat and airways clear. Although it can be annoying, coughing helps your body heal or protect itself. Coughs can be either acute or chronic. Acute coughs begin suddenly and usually last no more than 2 to 3 weeks. Acute coughs are the kind you most often get with a cold , flu , or acute bronchitis . Chronic coughs last longer than 2 to 3 weeks. Causes of chronic cough include:\nChronic bronchitis\nAsthma\nAllergies\nCOPD (chronic obstructive pulmonary disease)\nGERD (gastroesophageal reflux disease)\nSmoking\nThroat disorders , such as croup in young children\nSome medicines\nWater can help ease your cough - whether you drink it or add it to the air with a steamy shower or vaporizer. If you have a cold or the flu, antihistamines may work better than non-prescription cough medicines . Children under four should not have cough medicine. For children over four, use caution and read labels carefully."
+  },
+  {
+   "title": "Cough",
+   "url": "https://medlineplus.gov/ency/article/003072.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Common causes of coughing are:\nAllergies that involve the nose or sinuses\nAsthma and COPD (emphysema or chronic bronchitis)\nThe common cold, flu, and other viral infections\nLung infections such as pneumonia or acute bronchitis\nSinusitis with postnasal drip\nGastroesophageal reflux disease (GERD)\nOther causes include:\nACE inhibitors or less often ARB medicines used to treat high blood pressure , heart failure, or kidney diseases\nCigarette smoking or exposure to secondhand smoke (or smoking other substances like marijuana)\nLung cancer\nLung disease such as bronchiectasis , cystic fibrosis , or interstitial lung disease\nSometimes no specific cause is found"
+  },
+  {
+   "title": "Coughing up blood",
+   "url": "https://medlineplus.gov/ency/article/003073.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "A number of conditions, diseases, and medical tests may make you cough up blood. These include:\nBlood clot in the lung\nBreathing food or other material into the lungs (pulmonary aspiration)\nBronchoscopy with biopsy\nBronchiectasis\nBronchitis\nLung cancer\nCystic fibrosis\nInflammation of the blood vessels in the lung (vasculitis)\nInjury to the arteries of the lungs\nIrritation of the throat from violent coughing (small amounts of blood)\nPneumonia or other lung infections\nPulmonary edema\nSystemic lupus erythematosus\nTuberculosis\nVery thin blood (from blood thinning medicines, most often at higher than recommended levels)"
+  }
+ ]
+}

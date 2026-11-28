@@ -1,0 +1,21 @@
+{
+ "code": "R06.2",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R06.2&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Breathing Problems",
+   "url": "https://medlineplus.gov/breathingproblems.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "When you're short of breath, it's hard or uncomfortable for you to take in the oxygen your body needs. You may feel as if you're not getting enough air. Sometimes you can have mild breathing problems because of a stuffy nose or intense exercise. But shortness of breath can also be a sign of a serious disease.\nMany conditions can make you feel short of breath:\nLung conditions such as asthma , emphysema , or pneumonia\nProblems with your trachea or bronchi , which are part of your airway system\nHeart disease , which can make you feel breathless if your heart cannot pump enough blood to supply oxygen to your body\nAnxiety and panic attacks\nAllergies\nIf you often have trouble breathing, it is important to find out the cause."
+  },
+  {
+   "title": "Wheezing",
+   "url": "https://medlineplus.gov/ency/article/003070.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Causes of wheezing may include any of the following:\nAsthma\nBreathing a foreign object into the airways to the lungs\nDamage and widening of the large airways in the lungs ( bronchiectasis )\nSwelling and mucus buildup in the smallest air passages in the lungs ( bronchiolitis )\nSwelling and mucus buildup in the main passages that carry air to the lungs ( bronchitis )\nChronic obstructive pulmonary disease (COPD), especially when a respiratory infection is present\nAcid reflux disease\nHeart failure (cardiac asthma)\nInsect sting that causes an allergic reaction\nCertain medicines (such as aspirin)\nInfection of the lungs ( pneumonia )\nSmoking\nViral infection, especially in infants younger than age 2"
+  }
+ ]
+}

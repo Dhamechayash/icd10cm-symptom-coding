@@ -1,0 +1,42 @@
+{
+ "code": "R06.02",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R06.02&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Breathing Problems",
+   "url": "https://medlineplus.gov/breathingproblems.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "When you're short of breath, it's hard or uncomfortable for you to take in the oxygen your body needs. You may feel as if you're not getting enough air. Sometimes you can have mild breathing problems because of a stuffy nose or intense exercise. But shortness of breath can also be a sign of a serious disease.\nMany conditions can make you feel short of breath:\nLung conditions such as asthma , emphysema , or pneumonia\nProblems with your trachea or bronchi , which are part of your airway system\nHeart disease , which can make you feel breathless if your heart cannot pump enough blood to supply oxygen to your body\nAnxiety and panic attacks\nAllergies\nIf you often have trouble breathing, it is important to find out the cause."
+  },
+  {
+   "title": "Breathing difficulties - first aid",
+   "url": "https://medlineplus.gov/ency/article/000007.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "People having breathing difficulty will often look uncomfortable. They may be:\nBreathing rapidly\nUnable to breathe lying down and need to sit up to breathe\nVery anxious and agitated\nSleepy or confused\nThey might have other symptoms, including:\nDizziness or lightheadedness\nPain\nFever\nCough\nNausea\nVomiting\nBluish lips, fingers, and fingernails\nChest moving in an unusual way\nGurgling, wheezing , or making whistling sounds\nMuffled voice or difficulty speaking\nCoughing up blood\nRapid or irregular heartbeat\nSweating\nIf an allergy is causing the breathing problem, they might have a rash or swelling of the face, tongue, or throat.\nIf an injury is causing breathing difficulty, they might be bleeding or have a visible wound."
+  },
+  {
+   "title": "Breathing difficulties - first aid",
+   "url": "https://medlineplus.gov/ency/article/000007.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "There are many different causes for breathing problems. Common causes include some health conditions and sudden medical emergencies.\nSome health conditions that may cause breathing problems are:\nAnemia (low red blood cell count)\nAsthma\nChronic obstructive pulmonary disease (COPD) , that includes the conditions emphysema and chronic bronchitis\nHeart disease or heart failure\nLung cancer , or cancer that has spread to the lungs\nRespiratory infections, including pneumonia , acute bronchitis, whooping cough , croup , and others\nConditions which restrict the movement of the chest wall or diaphragm\nCertain neurologic conditions\nSome medical emergencies that can cause breathing problems are:\nBlood clot in the lung\nCollapsed lung (pneumothorax)\nHeart attack\nHigh altitude pulmonary edema (HAPE)\nInjury to the neck, chest wall, or lungs\nLung inflammation from chemical exposure\nPericardial effusion (fluid surrounding the heart that can stop it from filling properly with blood)\nPleural effusion (fluid surrounding the lungs that can compress them)\nLife-threatening allergic reaction\nNear drowning, which causes fluid buildup in the lungs"
+  },
+  {
+   "title": "Breathing difficulty",
+   "url": "https://medlineplus.gov/ency/article/003075.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Shortness of breath has many different causes. For example, heart disease can cause breathlessness if your heart is unable to pump enough blood to supply oxygen to your body. If your brain, muscles, or other body organs do not get enough oxygen, a sense of breathlessness may occur.\nBreathing difficulty may also be due to problems with the lungs, airways, or other health problems.\nProblems with the lungs:\nBlood clot in the arteries of the lungs ( pulmonary embolism )\nSwelling and mucus buildup in the smallest air passages in the lungs ( bronchiolitis )\nChronic obstructive pulmonary disease (COPD), such as chronic bronchitis or emphysema\nPneumonia\nHigh blood pressure in the arteries of the lungs ( pulmonary hypertension )\nOther lung disease\nProblems with the airways leading to the lungs:\nBlockage of the air passages in your nose, mouth, or throat\nChoking on something stuck in the airways\nSwelling around the vocal cords ( croup )\nInflammation of the tissue (epiglottis) that covers the windpipe ( epiglottitis )\nProblems with the heart:\nChest pain due to poor blood flow through the blood vessels of the heart ( angina )\nHeart attack\nHeart defects from birth ( congenital heart disease )\nHeart failure\nHeart rhythm disturbances ( arrhythmias )\nOther causes:\nAllergies (such as to mold, dander, or pollen)\nHigh altitudes where there is less oxygen in the air\nCompression of the chest wall\nDust in the environment\nEmotional distress, such as anxiety\nHiatal hernia (condition in which part of the stomach extends through an opening of the diaphragm into the chest)\nObesity\nPanic attacks\nAnemia (low hemoglobin)\nBlood problems (when your blood cells cannot pick up oxygen normally; the disease methemoglobinemia is an example)\nNeuromuscular problems leading to weakness of the breathing muscles"
+  },
+  {
+   "title": "Breathing difficulty - lying down",
+   "url": "https://medlineplus.gov/ency/article/003076.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Causes may include:\nChronic obstructive pulmonary disease (COPD)\nCor pulmonale\nHeart failure\nObesity (does not directly cause difficulty breathing while lying down but often worsens other conditions that lead to it)\nPanic disorder\nSleep apnea\nSnoring"
+  }
+ ]
+}

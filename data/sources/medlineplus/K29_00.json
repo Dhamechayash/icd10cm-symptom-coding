@@ -1,0 +1,42 @@
+{
+ "code": "K29.00",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=K29.00&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Stomach Disorders",
+   "url": "https://medlineplus.gov/stomachdisorders.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your stomach is an organ between your esophagus and small intestine. It is where digestion of protein begins. The stomach has three tasks. It stores swallowed food. It mixes the food with stomach acids. Then it sends the mixture on to the small intestine.\nMost people have a problem with their stomach at one time or another. Indigestion and heartburn are common problems. You can relieve some stomach problems with over-the-counter medicines and lifestyle changes, such as avoiding fatty foods or eating more slowly. Other problems like peptic ulcers or GERD require medical attention.\nYou should see a doctor if you have any of the following:\nBlood when you have a bowel movement\nSevere abdominal pain\nHeartburn not relieved by antacids\nUnintended weight loss\nOngoing vomiting or diarrhea\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Gastritis & Gastropathy",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastritis-gastropathy",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Learn about causes, symptoms, and treatments for gastritis, in which the stomach lining is inflamed, and gastropathy, in which the stomach lining is damaged."
+  },
+  {
+   "title": "Gastritis",
+   "url": "https://medlineplus.gov/ency/article/001150.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Many people with gastritis do not have any symptoms.\nSymptoms you may notice are:\nLoss of appetite\nNausea and vomiting\nPain in the upper part of the belly or abdomen\nIf gastritis is causing bleeding from the lining of the stomach, symptoms may include:\nBlack stools\nVomiting blood or coffee-ground-like material"
+  },
+  {
+   "title": "Gastritis",
+   "url": "https://medlineplus.gov/ency/article/001150.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Tests that may be needed are:\nComplete blood count (CBC) to check for anemia or low blood count\nExamination of the stomach with an endoscope ( esophagogastroduodenoscopy or EGD) with biopsy of stomach lining\nH pylori tests (breath test or stool test)\nStool test to check for small amounts of blood in the stools, which may be a sign of bleeding in the stomach"
+  },
+  {
+   "title": "Gastritis",
+   "url": "https://medlineplus.gov/ency/article/001150.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "The most common causes of gastritis are:\nCertain medicines, such as aspirin, ibuprofen, or naproxen and other similar medicines\nHeavy alcohol drinking\nInfection of the stomach with a bacteria called Helicobacter pylori\nLess common causes are:\nAutoimmune disorders (such as pernicious anemia )\nBackflow of bile into the stomach (bile reflux)\nCocaine use\nEating or drinking caustic or corrosive substances (such as poisons)\nViral infection, such as cytomegalovirus and herpes simplex virus (more often occurs in people with a weak immune system)\nTrauma or a severe, sudden illness such as major surgery, kidney failure, or being placed on a breathing machine may cause gastritis."
+  }
+ ]
+}

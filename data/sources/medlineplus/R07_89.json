@@ -1,0 +1,21 @@
+{
+ "code": "R07.89",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R07.89&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Chest Pain",
+   "url": "https://medlineplus.gov/chestpain.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Having a pain in your chest can be scary. It does not always mean that you are having a heart attack . There can be many other causes, including:\nOther heart problems, such as angina\nPanic attacks\nDigestive problems, such as heartburn or esophagus disorders\nSore muscles\nLung diseases, such as pneumonia , pleurisy , or pulmonary embolism\nCostochondritis - an inflammation of joints in your chest\nSome of these problems can be serious. Get immediate medical care if you have chest pain that does not go away, crushing pain or pressure in the chest, or chest pain along with nausea, sweating, dizziness or shortness of breath. Treatment depends on the cause of the pain."
+  },
+  {
+   "title": "Chest pain",
+   "url": "https://medlineplus.gov/ency/article/003079.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Heart or blood vessel problems that can cause chest pain:\nAngina or a heart attack. The most common symptom is chest pain that may feel like tightness, heavy pressure, squeezing, or crushing pain. The pain may spread to the arm, shoulder, jaw, or back.\nA tear in the wall of the aorta, the large blood vessel that takes blood from the heart to the rest of the body ( aortic dissection ) causes sudden, severe pain in the chest and upper back.\nSwelling (inflammation) in the sac that surrounds the heart ( pericarditis ) causes pain in the center part of the chest.\nLung problems that can cause chest pain:\nA blood clot in the lung ( pulmonary embolism ).\nCollapse of the lung ( pneumothorax ).\nPneumonia may cause a sharp chest pain that often gets worse when you take a deep breath or cough.\nSwelling of the lining around the lung ( pleurisy ) can cause chest pain that usually feels sharp, and often gets worse when you take a deep breath or cough.\nOther causes of chest pain:\nPanic attack , which often occurs with fast breathing.\nInflammation where the ribs join the breast bone or sternum ( costochondritis ).\nShingles , which causes sharp, tingling pain on one side that stretches from the chest to the back, and may cause a rash.\nStrain of the muscles and tendons between the ribs.\nChest pain can also be due to the following digestive system problems:\nSpasms or narrowing of the esophagus (the tube that carries food from the mouth to the stomach)\nGallstones cause pain that gets worse after a meal (most often a fatty meal).\nHeartburn or gastroesophageal reflux (GERD)\nStomach ulcer or gastritis: Burning pain occurs if your stomach is empty and feels better when you eat food\nIn children, most chest pain is not caused by the heart."
+  }
+ ]
+}

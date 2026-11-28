@@ -1,0 +1,21 @@
+{
+ "code": "R59.1",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R59.1&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Lymphatic Diseases",
+   "url": "https://medlineplus.gov/lymphaticdiseases.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "The lymphatic system is a network of tissues and organs. It is made up of:\nLymph - a fluid that contains white blood cells that defend against germs\nLymph vessels - vessels that carry lymph throughout your body. They are different from blood vessels.\nLymph nodes - glands found throughout the lymph vessels. Along with your spleen , these nodes are where white blood cells fight infection.\nYour bone marrow and thymus produce the cells in lymph. They are part of the system, too.\nThe lymphatic system clears away infection and keeps your body fluids in balance. If it's not working properly, fluid builds in your tissues and causes swelling, called lymphedema . Other lymphatic system problems can include infections, blockage, and cancer ."
+  },
+  {
+   "title": "Swollen lymph nodes",
+   "url": "https://medlineplus.gov/ency/article/003097.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Infections are the most common cause of swollen lymph nodes. Infections that often cause them include:\nAbscessed or impacted tooth\nEar infection\nColds , flu , and other infections\nSwelling (inflammation) of gums ( gingivitis )\nMononucleosis\nMouth sores\nSexually transmitted illness (STI)\nTonsillitis\nTuberculosis\nSkin infections\nImmune or autoimmune disorders that can cause swollen lymph nodes are:\nHIV\nRheumatoid arthritis (RA)\nCancers that can cause swollen lymph nodes include:\nLeukemia\nHodgkin disease\nNon-Hodgkin lymphoma\nMany other cancers may also cause swollen lymph nodes. A nearby lymph node is often the first place a cancer spreads.\nCertain medicines can cause swollen lymph nodes, including:\nSeizure medicines, such as phenytoin\nTyphoid immunization\nWhich lymph nodes are swollen depends on the cause and the body parts involved. Swollen lymph nodes that appear suddenly and are painful are usually due to injury or infection. Slow, painless swelling may be due to cancer or a tumor."
+  }
+ ]
+}

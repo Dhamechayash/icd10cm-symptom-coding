@@ -1,0 +1,35 @@
+{
+ "code": "R30.0",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R30.0&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Urine and Urination",
+   "url": "https://medlineplus.gov/urineandurination.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your kidneys make urine by filtering wastes and extra water from your blood. The waste is called urea. Your blood carries it to the kidneys. From the kidneys, urine travels down two thin tubes called ureters to the bladder. The bladder stores urine until you are ready to urinate. It swells into a round shape when it is full and gets smaller when empty. If your urinary system is healthy, your bladder can hold up to 16 ounces (2 cups) of urine comfortably for 2 to 5 hours.\nYou may have problems with urination if you have:\nKidney failure\nUrinary tract infections\nAn enlarged prostate\nBladder control problems like incontinence , overactive bladder , or interstitial cystitis\nA blockage that prevents you from emptying your bladder\nSome conditions may also cause you to have blood or protein in your urine. If you have a urinary problem, see your health care provider. Urinalysis and other urine tests can help to diagnose the problem. Treatment depends on the cause.\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Urination - painful",
+   "url": "https://medlineplus.gov/ency/article/003145.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Painful urination is most often caused by an infection or inflammation somewhere in the urinary tract, such as:\nBladder infection (adult)\nBladder infection (child)\nSwelling and irritation of the tube that carries urine out of the body (urethra)\nPainful urination in women and girls may be due to:\nChanges in the vaginal tissue during menopause ( atrophic vaginitis )\nHerpes infection in the genital area\nIrritation of the vaginal tissue caused by bubble bath, perfumes, or lotions\nVulvovaginitis , such as yeast or other infections of the vulva and vagina\nOther causes of painful urination include:\nInterstitial cystitis\nProstate infection ( prostatitis )\nRadiation cystitis - damage to the bladder lining from radiation therapy to the pelvis area\nSexually transmitted infections (STIs), such as gonorrhea or chlamydia\nBladder spasms"
+  },
+  {
+   "title": "Frequent or urgent urination",
+   "url": "https://medlineplus.gov/ency/article/003140.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Common causes of these symptoms are:\nUrinary tract infection (UTI)\nEnlarged prostate in middle-aged and older men\nSwelling and infection of the urethra\nVaginitis (swelling of or discharge from the vulva and vagina)\nNerve related problems\nCaffeine intake\nLess common causes include:\nAlcohol use\nAnxiety\nBladder cancer (not common)\nSpine problems\nDiabetes that is not well controlled\nPregnancy\nInterstitial cystitis\nMedicines such as water pills (diuretics)\nOveractive bladder syndrome\nRadiation therapy to the pelvis, which is used to treat certain cancers\nStroke and other brain or nervous system diseases\nTumor or growth in the pelvis"
+  },
+  {
+   "title": "Urinating more at night",
+   "url": "https://medlineplus.gov/ency/article/003141.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Drinking too much fluid during the evening can cause you to urinate more often during the night. Caffeine and alcohol with or after dinner can also lead to this problem.\nOther common causes of urination at night include:\nInfection of the bladder or urinary tract\nDrinking a lot of alcohol, caffeine, or other fluids before bedtime\nEnlarged prostate gland ( benign prostatic hyperplasia, BPH )\nPregnancy\nOther conditions that can lead to the problem include:\nChronic kidney disease\nDiabetes\nDrinking excessive amount of water\nHeart failure\nHigh blood calcium level\nCertain medicines, including water pills (diuretics)\nDiabetes insipidus\nSwelling of the legs\nWaking often during the night to urinate can also be linked to obstructive sleep apnea and other sleeping disorders. Nocturia may go away when the sleeping problem is under control. Stress and restlessness can also cause you to wake up at night."
+  }
+ ]
+}

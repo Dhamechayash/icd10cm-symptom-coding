@@ -1,0 +1,42 @@
+{
+ "code": "U07.1",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=U07.1&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "COVID-19 (Coronavirus Disease 2019)",
+   "url": "https://medlineplus.gov/covid19coronavirusdisease2019.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "COVID-19 (coronavirus disease 2019) is an illness caused by a virus. This virus is a coronavirus called SARS-CoV-2. It spreads when a person who has the infection breathes out droplets and very small particles that contain the virus. On this page, you'll find links to resources on important issues such as symptoms, risks, and how you can protect yourself and your family.\nWe also have pages on:\nCOVID-19 testing\nCOVID-19 vaccines\nLong COVID"
+  },
+  {
+   "title": "COVID-19 symptoms",
+   "url": "https://medlineplus.gov/ency/article/007770.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "COVID-19 is caused by the SARS-CoV-2 virus (severe acute respiratory syndrome coronavirus 2). Coronaviruses are a family of viruses that can affect people and animals. They can cause mild to severe respiratory illnesses.\nCOVID-19 spreads to people within close contact (about 6 feet or 2 meters). When someone with the illness coughs or sneezes, infectious droplets spray into the air. You can catch the illness if you breathe in or touch these particles and then touch your face, nose, mouth, or eyes."
+  },
+  {
+   "title": "Coronavirus disease 2019 (COVID-19)",
+   "url": "https://medlineplus.gov/ency/article/007768.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "COVID-19 symptoms range from mild to severe. Older people and people with certain existing health conditions have a higher risk of developing severe illness and death. Health conditions that increase this risk include:\nAsthma (if it's moderate or severe)\nCancer\nCOPD (chronic obstructive pulmonary disease)\nCystic fibrosis\nDementia\nDiabetes (type 1 and type 2)\nDown syndrome or other disabilities\nHeart disease and stroke\nHIV\nKidney , lung , or liver disease\nMental health conditions\nOverweight and obesity (BMI of 25 kg per square meter or above)\nPhysical inactivity\nPregnancy\nOrgan or stem cell transplantation\nSickle cell disease or thalassemia\nSmoking (current or former)\nSubstance use disorders\nTuberculosis\nWeak immune system (immunocompromised)\nSymptoms of COVID-19 may include:\nFever\nChills\nCough\nCoughing up blood (hemoptysis)\nShortness of breath or difficulty breathing\nFatigue\nMuscle aches\nHeadache\nLoss of sense of taste or smell\nSore throat\nStuffy or runny nose\nNausea or vomiting\nDiarrhea\nThis is not a complete list of possible symptoms. Symptoms may change with new variants of the virus.\nSome people may have no symptoms at all. Many people have some, but not all of these symptoms. Symptoms can also vary, depending on whether you are vaccinated and boosted.\nSymptoms may appear within 2 to 14 days after being exposed. Most often, symptoms appear around 5 days after exposure. However, you can spread the virus even when you do not have symptoms.\nMore severe symptoms that require seeking medical help right away include:\nTrouble breathing\nChest pain or pressure that persists\nConfusion or inability to wake up\nBlue lips or face (cyanosis)\nAny other symptoms that are severe or that concern you"
+  },
+  {
+   "title": "Coronavirus disease 2019 (COVID-19)",
+   "url": "https://medlineplus.gov/ency/article/007768.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "If you have symptoms of COVID-19, you can perform a self-test . Your health care provider also may decide to test you for the disease.\nIf you get tested for COVID-19 , swabs from the back of the nose, the front of the nose, or the throat will be collected to test for SARS-CoV-2."
+  },
+  {
+   "title": "Coronavirus disease 2019 (COVID-19)",
+   "url": "https://medlineplus.gov/ency/article/007768.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "COVID-19 is caused by the SARS-CoV-2 virus (severe acute respiratory syndrome coronavirus 2). Coronaviruses are a family of viruses that can affect people and animals. They can cause mild to moderate respiratory illnesses, such as the common cold . Some coronaviruses can cause severe illness that can lead to pneumonia and even death.\nCOVID-19 most readily spreads to people within close contact (about 6 feet or 2 meters). When someone with the illness coughs, sneezes, sings, talks, or breathes, droplets and very small particles spray into the air. You can catch the illness if you breathe in these droplets or particles or they land on your eyes, nose, or mouth.\nIn some instances, COVID-19 may spread through the air and infect people who are more than 6 feet away. Small droplets and particles can remain in the air for minutes to hours. This is called airborne (or aerosol) transmission, and it occurs especially in enclosed spaces with poor ventilation. However, it is more common for COVID-19 to spread through close contact.\nLess often, the illness can spread if you touch a surface with the virus on it, and then touch your eyes, nose, mouth, or face. But this is thought to be a much less common way in which the virus spreads.\nCOVID-19 can spread from person to person quickly. As the virus spreads, it can change, and new variants of the virus will occur. Different variants may spread more quickly or be more resistant to treatments or vaccines. Taking steps to slow the spread of the virus, such as by getting a COVID-19 vaccine, can help slow the development of new variants.\nWhile the United States Federal COVID-19 Public Health Emergency has ended, COVID-19 is still a health concern, especially for people at high risk of serious illness."
+  }
+ ]
+}

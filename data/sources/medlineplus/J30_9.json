@@ -1,0 +1,49 @@
+{
+ "code": "J30.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=J30.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Allergy",
+   "url": "https://medlineplus.gov/allergy.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "An allergy is a reaction by your immune system to something that does not bother most other people. People who have allergies often are sensitive to more than one thing. Substances that often cause reactions are:\nPollen\nDust mites\nMold spores\nPet dander\nFood\nInsect stings\nMedicines\nNormally, your immune system fights germs. It is your body's defense system. In most allergic reactions, however, it is responding to a false alarm. Genes and the environment probably both play a role.\nAllergies can cause a variety of symptoms such as a runny nose, sneezing, itching, rashes , swelling, or asthma . Allergies can range from minor to severe. Anaphylaxis is a severe reaction that can be life-threatening. Doctors use skin and blood tests to diagnose allergies. Treatments include medicines, allergy shots, and avoiding the substances that cause the reactions."
+  },
+  {
+   "title": "Allergic conjunctivitis",
+   "url": "https://medlineplus.gov/ency/article/001031.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Symptoms may be seasonal and can include:\nIntense itching or burning eyes\nPuffy eyelids, most often in the morning\nRed eyes\nStringy eye discharge\nTearing (watery eyes)\nWidened blood vessels in the clear tissue covering the white of the eye"
+  },
+  {
+   "title": "Allergic conjunctivitis",
+   "url": "https://medlineplus.gov/ency/article/001031.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider may look for the following:\nSmall, raised bumps on the inside of the eyelids (papillary conjunctivitis)\nPositive skin test for suspected allergens on allergy tests\nAllergy testing may identify the pollen or other substances that trigger your symptoms.\nSkin testing is the most common method of allergy testing.\nSkin testing is more likely to be done if symptoms are severe or do not respond to treatment.\nEye tests for allergic reactions may include:\nEye examination using a slit-lamp microscope\nGently scraping inner lining of the eyelid and looking for specific types of white blood cells"
+  },
+  {
+   "title": "Allergic conjunctivitis",
+   "url": "https://medlineplus.gov/ency/article/001031.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "When your eyes are exposed to allergens (substances which cause allergies), various chemicals are released, including histamine. These substances cause the blood vessels in the conjunctiva to become swollen. The eyes can become red, itchy , and teary very quickly.\nThe pollens that cause symptoms vary from person to person and from area to area. Tiny pollens that may cause allergic symptoms include grasses, ragweed, and trees. These same pollens may also cause hay fever.\nYour symptoms may be worse when there is more pollen in the air. Higher levels of pollen are more likely on hot, dry, windy days. On cool, damp, rainy days most pollen is washed to the ground.\nMold, animal dander, or dust mites may cause this problem also.\nAllergies tend to run in families. It is hard to know exactly how many people have allergies. Many conditions are often lumped under the term \"allergy\" even when they might not truly be an allergy."
+  },
+  {
+   "title": "Allergic reactions",
+   "url": "https://medlineplus.gov/ency/article/000005.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Common symptoms of a mild allergic reaction include:\nA few hives (especially over the neck and face)\nItching\nNasal congestion\nRashes\nWatery, red eyes\nSymptoms of a moderate or severe reaction include:\nAbdominal pain\nAbnormal (high-pitched) breathing sounds\nAnxiety\nChest discomfort or tightness\nCough\nDiarrhea\nDifficulty breathing ( wheezing )\nDifficulty swallowing\nDizziness or lightheadedness\nFlushing or redness of the face\nHives all over\nNausea or vomiting\nPalpitations\nSwelling of the face, eyes, or tongue\nUnconsciousness"
+  },
+  {
+   "title": "Allergic reactions",
+   "url": "https://medlineplus.gov/ency/article/000005.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Common allergens include:\nAnimal dander\nBee stings or stings from other insects such as fire ants\nDust\nFoods, especially milk, eggs, peanuts, tree nuts, fish, and shellfish\nMedicines\nMold\nPollens"
+  }
+ ]
+}

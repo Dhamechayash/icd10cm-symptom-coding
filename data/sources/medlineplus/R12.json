@@ -1,0 +1,21 @@
+{
+ "code": "R12",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R12&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Heartburn",
+   "url": "https://medlineplus.gov/heartburn.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Heartburn is a painful burning feeling in your chest or throat. It happens when stomach acid backs up into your esophagus, the tube that carries food from your mouth to your stomach.\nIf you have heartburn more than twice a week, you may have GERD . But you can have GERD without having heartburn.\nPregnancy, certain foods, alcohol, and some medications can bring on heartburn. Treating heartburn is important because over time reflux can damage the esophagus.\nOver-the-counter medicines may help. If the heartburn continues, you may need prescription medicines or surgery.\nIf you have other symptoms such as crushing chest pain, it could be a heart attack . Get help immediately."
+  },
+  {
+   "title": "Heartburn",
+   "url": "https://medlineplus.gov/ency/article/003114.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Almost everyone has heartburn at some time. If you have heartburn very often, you may have gastroesophageal reflux disease (GERD).\nNormally when food or liquid enters your stomach, a band of muscle at the lower end of your esophagus closes off the esophagus. This band is called the lower esophageal sphincter (LES). If this band does not close tightly enough, food or stomach acid can back up (reflux) into the esophagus. The stomach contents can irritate the esophagus and cause heartburn and other symptoms.\nWatch this video about: Heartburn\nHeartburn is more likely if you have a hiatal hernia . A hiatal hernia is a condition which occurs when the top part of the stomach pokes into the chest cavity. This weakens the LES so that it is easier for acid to back up from the stomach into the esophagus.\nPregnancy and many medicines can bring on heartburn or make it worse.\nMedicines that can cause heartburn include:\nAnticholinergics (such as medicines used for sea sickness)\nBeta-blockers for high blood pressure or heart disease\nBronchodilators for asthma or other lung diseases\nCalcium channel blockers for high blood pressure\nDopamine-like medicines for Parkinson disease\nProgestin for abnormal menstrual bleeding or birth control\nSedatives for anxiety or sleep problems (insomnia)\nTheophylline (for asthma or other lung diseases)\nTricyclic antidepressants\nTalk to your health care provider if you think one of your medicines may be causing heartburn. Never change or stop taking medicine without talking to your provider first."
+  }
+ ]
+}

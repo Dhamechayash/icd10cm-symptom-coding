@@ -1,0 +1,35 @@
+{
+ "code": "R60.0",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R60.0&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Edema",
+   "url": "https://medlineplus.gov/edema.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body.\nCauses of edema include:\nEating too much salt\nSunburn\nHeart failure\nKidney disease\nLiver problems from cirrhosis\nPregnancy\nProblems with lymph nodes , especially after mastectomy\nSome medicines\nStanding or walking a lot when the weather is warm\nTo keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill."
+  },
+  {
+   "title": "Foot, leg, and ankle swelling",
+   "url": "https://medlineplus.gov/ency/article/003104.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Foot, leg, and ankle swelling is common when the person also:\nIs overweight\nHas a blood clot in the leg\nIs older\nHas a leg infection\nHas veins in the legs that cannot properly circulate blood back to the heart (called venous insufficiency, most often due to varicose veins)\nInjury or surgery involving the leg, ankle, or foot can also cause swelling. Swelling may also occur after pelvic surgery, especially for cancer.\nLong airplane flights or car rides, as well as standing for long periods of time, often lead to some swelling in the feet and ankles.\nSwelling may occur in women who take estrogen, or during parts of the menstrual cycle. Most women have some swelling during pregnancy. More severe swelling during pregnancy may be a sign of preeclampsia , a serious condition that includes high blood pressure and significant swelling.\nSwollen legs may be a sign of heart failure , kidney failure , or liver failure . In these conditions, there is too much fluid in the body, and it collects in the legs.\nCertain medicines may also cause your legs to swell. Some of these are:\nAntidepressants, including MAO inhibitors and tricyclics\nBlood pressure medicines called calcium channel blockers\nHormones, such as estrogen (in birth control pills or hormone replacement therapy) and testosterone\nNonsteroidal anti-inflammatory drugs (NSAIDs)\nSteroids"
+  },
+  {
+   "title": "Abdomen - swollen",
+   "url": "https://medlineplus.gov/ency/article/003122.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Abdominal swelling, or distention, is more often caused by overeating than by a serious illness. This problem also can be caused by:\nAir swallowing (a nervous habit)\nBuildup of fluid in the abdomen (this can be a sign of a serious medical problem)\nGas in the intestines from eating foods that are high in fiber (such as fruits and vegetables)\nIrritable bowel syndrome\nLactose intolerance\nOvarian cyst or cancer\nPartial bowel blockage\nPregnancy\nPremenstrual syndrome (PMS)\nUterine fibroids\nWeight gain"
+  },
+  {
+   "title": "Facial swelling",
+   "url": "https://medlineplus.gov/ency/article/003105.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Causes of facial swelling may include:\nAllergic reaction ( allergic rhinitis , hay fever, or a bee sting )\nAngioedema\nBlood transfusion reaction\nCellulitis\nConjunctivitis (inflammation of the eye)\nDrug reactions, including those due to aspirin, penicillin, sulfa, glucocorticoids, and others\nHead, nose, or jaw surgery\nInjury or trauma to the face (such as a burn)\nMalnutrition (when severe)\nObesity\nSalivary gland disorders\nSinusitis\nStye with swelling around the infected eye\nTooth abscess"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "code": "K52.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=K52.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Colonic Diseases",
+   "url": "https://medlineplus.gov/colonicdiseases.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your colon, also known as the large intestine, is part of your digestive system. It's a long, hollow tube at the end of your digestive tract where your body makes and stores stool. Many disorders affect the colon's ability to work properly. Some of these include:\nColorectal cancer\nColonic polyps - extra tissue growing in the colon that can become cancerous\nUlcerative colitis - ulcers of the colon and rectum\nDiverticulitis - inflammation or infection of pouches in the colon\nIrritable bowel syndrome - an uncomfortable condition causing abdominal cramping and other symptoms\nTreatment for colonic diseases varies greatly depending on the disease and its severity. Treatment may involve diet, medicines and in some cases, surgery.\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Digestive Diseases",
+   "url": "https://medlineplus.gov/digestivediseases.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "When you eat, your body breaks food down to a form it can use to build and nourish cells and provide energy. This process is called digestion.\nYour digestive system is a series of hollow organs joined in a long, twisting tube. It runs from your mouth to your anus and includes your esophagus, stomach, and small and large intestines. Your liver, gallbladder and pancreas are also involved. They produce juices to help digestion.\nThere are many types of digestive disorders. The symptoms vary widely depending on the problem. In general, you should see your doctor if you have:\nBlood in your stool\nChanges in bowel habits\nSevere abdominal pain\nUnintentional weight loss\nHeartburn not relieved by antacids\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Colitis",
+   "url": "https://medlineplus.gov/ency/article/001125.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Symptoms can include:\nAbdominal pain and bloating that may be constant or come and go\nBloody stools\nConstant urge to have a bowel movement (tenesmus)\nDehydration\nDiarrhea\nFever"
+  },
+  {
+   "title": "Colitis",
+   "url": "https://medlineplus.gov/ency/article/001125.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "The health care provider will perform a physical exam. You will also be asked questions about your symptoms, such as:\nHow long have you had the symptoms?\nHow severe is your pain?\nHow often do you have pain and how long does it last?\nHow often do you have diarrhea?\nHave you traveled recently?\nHave you taken antibiotics recently?\nIs there associated rash or sores in the mouth (aphthous ulcerations)?\nYour provider may recommend a flexible sigmoidoscopy or colonoscopy . During this test, a flexible tube is inserted through your rectum to examine your colon. You may have biopsies taken during this exam. Biopsies may show changes related to inflammation. This can help determine the cause of colitis.\nOther studies that can identify colitis include:\nCT scan of the abdomen\nMRI of the abdomen\nStool culture\nStool examination for ova and parasites"
+  },
+  {
+   "title": "Colitis",
+   "url": "https://medlineplus.gov/ency/article/001125.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Most of the time, the cause of colitis is not known.\nCauses of colitis include:\nInfections caused by a virus, bacteria or parasite\nCrohn disease\nUlcerative colitis\nLack of blood flow to the colon (ischemic colitis)\nPast radiation to the colon (radiation colitis and strictures)\nNecrotizing enterocolitis in newborns\nPseudomembranous colitis caused by Clostridium difficile infection (now called Clostridiodes difficile )"
+  }
+ ]
+}

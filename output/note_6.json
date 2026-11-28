@@ -1,0 +1,138 @@
+{
+  "note_id": "note_6",
+  "diagnoses": [
+    {
+      "text": "Acute pharyngitis",
+      "code": "J02.9",
+      "description": "Acute pharyngitis, unspecified",
+      "certainty": "established",
+      "reportable": true,
+      "evidence": "Acute pharyngitis",
+      "span": [
+        102,
+        119
+      ],
+      "code_source": [
+        "Index: Pharyngitis -> J02.9"
+      ]
+    }
+  ],
+  "symptoms": [
+    {
+      "text": "sore throat",
+      "evidence": "sore throat for 2 days",
+      "span": [
+        11,
+        22
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "present",
+      "duration_days": 2,
+      "symptom_code": "R07.0",
+      "code_source": [
+        "Index: Pain, throat -> R07.0"
+      ]
+    },
+    {
+      "text": "fever",
+      "evidence": "No fever",
+      "span": [
+        38,
+        43
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "denied",
+      "status_cue": "negation \"No\" (pre, scope to mention)",
+      "symptom_code": "R50.9",
+      "code_source": [
+        "Index: Fever -> R50.9"
+      ]
+    },
+    {
+      "text": "seizure",
+      "evidence": "H/o seizure 5 years back",
+      "span": [
+        49,
+        56
+      ],
+      "section": "complaint",
+      "type": "symptom",
+      "status": "history",
+      "status_cue": "history cue \"H/o\" (pre)",
+      "symptom_code": "R56.9",
+      "code_source": [
+        "Index: Seizure -> R56.9"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "symptom": "sore throat",
+      "evidence": "sore throat for 2 days",
+      "outcome": "not_coded",
+      "explained_by": "J02.9",
+      "explained_by_text": "Acute pharyngitis",
+      "guideline": "I.A.12.a",
+      "also_cites": [
+        "I.B.5",
+        "I.C.18.b"
+      ],
+      "reason": "The code book forbids reporting R07.0 with J02.9 (R07.0 Excludes1: sore throat (acute) NOS (J02.9)): the sore throat is part of Acute pharyngitis.",
+      "association_evidence": [
+        {
+          "type": "codebook_excludes1",
+          "source": "ICD-10-CM FY2026 Tabular List",
+          "quote": "R07.0 Excludes1: sore throat (acute) NOS (J02.9)"
+        },
+        {
+          "type": "codebook_inclusion",
+          "source": "ICD-10-CM FY2026 Tabular List",
+          "quote": "J02 includes: acute sore throat",
+          "matched_term": "sore throat"
+        },
+        {
+          "type": "codebook_inclusion",
+          "source": "ICD-10-CM FY2026 Tabular List",
+          "quote": "J02.9 includes: Sore throat (acute) NOS",
+          "matched_term": "sore throat"
+        }
+      ]
+    },
+    {
+      "symptom": "fever",
+      "evidence": "No fever",
+      "outcome": "not_a_symptom_today",
+      "status": "denied",
+      "guideline": "IV.J",
+      "also_cites": [],
+      "reason": "The note denies it (\"No fever\"), so it is not a condition present at this visit."
+    },
+    {
+      "symptom": "seizure",
+      "evidence": "H/o seizure 5 years back",
+      "outcome": "not_a_symptom_today",
+      "status": "history",
+      "guideline": "IV.J",
+      "also_cites": [],
+      "reason": "It is past history (\"H/o seizure 5 years back\"), not a current problem, and conditions that no longer exist are not coded."
+    }
+  ],
+  "codes_to_report": [
+    "J02.9"
+  ],
+  "meta": {
+    "icd10cm_release": "ICD-10-CM FY2026 (CDC/NCHS, effective 2025-10-01 to 2026-09-30)",
+    "guidelines_edition": "ICD-10-CM Official Guidelines for Coding and Reporting FY 2026 (effective October 1, 2025)",
+    "guidelines_cited": {
+      "I.A.12.a": "Excludes1. A type 1 Excludes note is a pure excludes note. It means “NOT CODED HERE!” An Excludes1 note indicates that the code excluded should never be used at the same time as the code above the Excludes1 note. ... An exception to the Excludes1 definition is the circumstance when the two conditions are unrelated to each other. If it is not clear whether the two conditions involving an Excludes1 note are related or not, query the provider.",
+      "I.B.5": "Conditions that are an integral part of a disease process. Signs and symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+      "I.C.18.b": "Use of a symptom code with a definitive diagnosis code. Codes for signs and symptoms may be reported in addition to a related definitive diagnosis when the sign or symptom is not routinely associated with that diagnosis ... Signs or symptoms that are associated routinely with a disease process should not be assigned as additional codes, unless otherwise instructed by the classification.",
+      "IV.J": "Code all documented conditions that coexist. Code all documented conditions that coexist at the time of the encounter/visit and that require or affect patient care, treatment or management. Do not code conditions that were previously treated and no longer exist. However, history codes (categories Z80-Z87) may be used as secondary codes if the historical condition or family history has an impact on current care or influences treatment."
+    },
+    "pipeline_version": "1.0.0",
+    "input_sha256": "1af082dc49de08e98631a48c12ca2056390be3bbc9bf30c1cdc42e82ab6faf46",
+    "llm": "not used"
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "code": "R09.81",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R09.81&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Nose Injuries and Disorders",
+   "url": "https://medlineplus.gov/noseinjuriesanddisorders.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your nose is important to your health. It filters the air you breathe, removing dust, germs, and irritants. It warms and moistens the air to keep your lungs and tubes that lead to them from drying out. Your nose also contains the nerve cells that help your sense of smell. When there is a problem with your nose, your whole body can suffer. For example, the stuffy nose of the common cold can make it hard for you to breathe, sleep, or get comfortable.\nMany problems besides the common cold can affect the nose. They include:\nDeviated septum - a shifting of the wall that divides the nasal cavity into halves\nNasal polyps - soft growths that develop on the lining of your nose or sinuses\nNosebleeds\nRhinitis - inflammation of the nose and sinuses sometimes caused by allergies . The main symptom is a runny nose.\nNasal fractures, also known as a broken nose"
+  },
+  {
+   "title": "Stuffy or runny nose - adult",
+   "url": "https://medlineplus.gov/ency/article/003049.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "A stuffy or runny nose may be caused by:\nCommon cold\nFlu\nSinus infection\nThe congestion typically goes away by itself within a week.\nCongestion also can be caused by:\nHay fever or other allergies\nUse of some nasal sprays or drops bought without a prescription for more than 3 days (may make nasal stuffiness worse)\nNasal polyps , sac-like growths of inflamed tissue lining the nose or sinuses\nPregnancy\nVasomotor rhinitis"
+  },
+  {
+   "title": "Stuffy or runny nose - children",
+   "url": "https://medlineplus.gov/ency/article/003051.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "A stuffy or runny nose may be caused by:\nCommon cold\nFlu\nSinus infection\nThe congestion typically goes away by itself within a week.\nCongestion also can be caused by:\nHay fever or other allergies\nUse of some nasal sprays or drops bought without a prescription for more than 3 days (may make nasal stuffiness worse)\nNasal polyps, sac-like growths of inflamed tissue lining the nose or sinuses\nPregnancy\nVasomotor rhinitis\nSmall objects in the nostril"
+  },
+  {
+   "title": "Broad nasal bridge",
+   "url": "https://medlineplus.gov/ency/article/003057.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Causes may include:\nBasal cell nevus syndrome\nFetal hydantoin effect (mother took the drug hydantoin during pregnancy)\nNormal facial feature\nOther congenital syndromes"
+  }
+ ]
+}

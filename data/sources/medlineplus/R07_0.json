@@ -1,0 +1,35 @@
+{
+ "code": "R07.0",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R07.0&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Sore Throat",
+   "url": "https://medlineplus.gov/sorethroat.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx (also called the voice box). The technical name for the throat is pharynx.\nYou can have a sore throat for many reasons. Often, colds and flu cause sore throats. Other causes can include:\nAllergies\nMononucleosis\nSmoking\nStrep throat\nTonsillitis\nTreatment depends on the cause. Sucking on lozenges, drinking lots of liquids, and gargling may ease the pain. Over-the-counter pain relievers can also help, but children should not take aspirin."
+  },
+  {
+   "title": "Pharyngitis - sore throat",
+   "url": "https://medlineplus.gov/ency/article/000655.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "The main symptom is a sore throat.\nOther symptoms may include:\nFever\nHeadache\nJoint pain and muscle aches\nSkin rashes\nSwollen lymph nodes (glands) in the neck"
+  },
+  {
+   "title": "Pharyngitis - sore throat",
+   "url": "https://medlineplus.gov/ency/article/000655.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "Your health care provider will perform a physical exam and look at your throat.\nA rapid test or throat culture to test for strep throat may be done. Other lab tests may be done, depending on the suspected cause. It is important to test for HIV (human immunodeficiency virus) if you have been exposed to HIV and have a sore throat."
+  },
+  {
+   "title": "Pharyngitis - sore throat",
+   "url": "https://medlineplus.gov/ency/article/000655.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Pharyngitis is caused by swelling in the back of the throat (pharynx) between the tonsils and the voice box (larynx).\nMost sore throats are caused by colds, the flu , coxsackie virus or mono (mononucleosis).\nBacteria that can cause pharyngitis in some cases:\nStrep throat is caused by group A streptococcus.\nLess commonly, bacterial diseases such as gonorrhea and chlamydia can cause a sore throat.\nMost cases of pharyngitis occur during the colder months. The illness often spreads among family members and close contacts."
+  }
+ ]
+}

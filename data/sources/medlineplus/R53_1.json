@@ -1,0 +1,14 @@
+{
+ "code": "R53.1",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=R53.1&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Muscle Disorders",
+   "url": "https://medlineplus.gov/muscledisorders.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Your muscles help you move and help your body work. Different types of muscles have different jobs. There are many problems that can affect muscles. Muscle disorders can cause weakness, pain or even paralysis.\nCauses of muscle disorders include:\nInjury or overuse, such as sprains or strains , cramps or tendinitis\nA genetic disorder, such as muscular dystrophy\nSome cancers\nInflammation, such as myositis\nDiseases of nerves that affect muscles\nInfections\nCertain medicines\nSometimes the cause of muscle disorders is unknown."
+  }
+ ]
+}

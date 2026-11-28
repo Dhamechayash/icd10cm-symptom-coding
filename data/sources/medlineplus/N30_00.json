@@ -1,0 +1,35 @@
+{
+ "code": "N30.00",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=N30.00&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Bladder Diseases",
+   "url": "https://medlineplus.gov/bladderdiseases.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "The bladder is a hollow organ in your lower abdomen that stores urine. Many conditions can affect your bladder. Some common ones are:\nCystitis - inflammation of the bladder, often from an infection\nUrinary incontinence - loss of bladder control\nOveractive bladder - a condition in which the bladder squeezes urine out at the wrong time\nInterstitial cystitis - a chronic problem that causes bladder pain and frequent, urgent urination\nBladder cancer\nDoctors diagnose bladder diseases using different tests. These include urine tests , x-rays, and an examination of the bladder wall with a scope called a cystoscope. Treatment depends on the cause of the problem. It may include medicines and, in severe cases, surgery.\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Cystitis - noninfectious",
+   "url": "https://medlineplus.gov/ency/article/000514.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Common symptoms include:\nPressure or pain in the lower pelvis\nPainful urination\nFrequent need to urinate\nUrgent need to urinate\nProblems holding urine\nNeed to urinate at night\nAbnormal urine color , cloudy urine\nBlood in the urine\nFoul or strong urine odor\nOther symptoms may include:\nPain during sexual intercourse\nScrotum, penile , or vaginal pain\nFatigue"
+  },
+  {
+   "title": "Cystitis - noninfectious",
+   "url": "https://medlineplus.gov/ency/article/000514.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "A urinalysis may reveal red blood cells (RBCs) and some white blood cells (WBCs). Urine may be examined under a microscope to look for cancerous cells.\nA urine culture (clean catch) is done to look for a bacterial infection.\nA cystoscopy (use of lighted instrument to look inside the bladder) may be done if you have:\nSymptoms related to radiation therapy or chemotherapy\nSymptoms that do not get better with treatment\nBlood in the urine"
+  },
+  {
+   "title": "Cystitis - noninfectious",
+   "url": "https://medlineplus.gov/ency/article/000514.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "The exact cause of noninfectious cystitis is often not known. It is more common in women than men.\nThe problem has been linked to:\nUse of baths and feminine hygiene sprays\nUse of spermicide jellies, gels, foams, and sponges\nRadiation therapy to the pelvis area\nCertain types of chemotherapy medicines\nHistory of severe or repeated bladder infections\nCertain foods, such as spicy or acidic foods, tomatoes, artificial sweeteners, caffeine, chocolate, and alcohol, can cause bladder symptoms.\nStress may make symptoms worse, but stress does not cause symptoms."
+  }
+ ]
+}

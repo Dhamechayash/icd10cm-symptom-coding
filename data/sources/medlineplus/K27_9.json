@@ -1,0 +1,42 @@
+{
+ "code": "K27.9",
+ "retrieved": "2026-11-28",
+ "connect_url": "https://connect.medlineplus.gov/service?mainSearchCriteria.v.cs=2.16.840.1.113883.6.90&mainSearchCriteria.v.c=K27.9&knowledgeResponseType=application/json&informationRecipient.languageCode.c=en",
+ "documents": [
+  {
+   "title": "Peptic Ulcer",
+   "url": "https://medlineplus.gov/pepticulcer.html",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "A peptic ulcer is a sore in the lining of your stomach or your duodenum, the first part of your small intestine. A burning stomach pain is the most common symptom. The pain:\nStarts between meals or during the night\nBriefly stops if you eat or take antacids\nLasts for minutes to hours\nComes and goes for several days or weeks\nPeptic ulcers happen when the acids that help you digest food damage the walls of the stomach or duodenum. The most common cause is infection with a bacterium called Helicobacter pylori . Another cause is the long-term use of nonsteroidal anti-inflammatory medicines (NSAIDs) such as aspirin and ibuprofen. Stress and spicy foods do not cause ulcers, but can make them worse.\nTo see if you have an H. pylori infection, your doctor will test your blood, breath, or stool. Your doctor also may look inside your stomach and duodenum by doing an endoscopy or x-ray.\nPeptic ulcers will get worse if not treated. Treatment may include medicines to reduce stomach acids or antibiotics to kill H. pylori. Antacids and milk can't heal peptic ulcers. Not smoking and avoiding alcohol can help. You may need surgery if your ulcers don't heal.\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "title": "Peptic Ulcers (Stomach or Duodenal Ulcers)",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers",
+   "publisher": "MedlinePlus Connect (NLM) health topic summary",
+   "section": "Summary",
+   "text": "Overview of peptic (stomach or duodenal) ulcers, including symptoms, diagnosis, and treatment. Covers causes, including H. pylori infection and taking NSAIDs."
+  },
+  {
+   "title": "Peptic ulcer",
+   "url": "https://medlineplus.gov/ency/article/000206.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Symptoms",
+   "text": "Small ulcers may not cause any symptoms and may heal without treatment. Some ulcers can cause serious bleeding.\nAbdominal pain (often in the upper mid-abdomen) is a common symptom. The pain can differ from person to person. Some people have no pain.\nPain occurs:\nIn the upper abdomen\nAt night and wakes you up\nWhen you feel an empty stomach, often 1 to 3 hours after a meal\nOther symptoms may include:\nFeeling of fullness and problems drinking as much fluid as usual\nNausea\nVomiting\nBloody or dark, tarry stools\nChest pain\nFatigue\nVomiting, possibly bloody\nWeight loss\nOngoing heartburn"
+  },
+  {
+   "title": "Peptic ulcer",
+   "url": "https://medlineplus.gov/ency/article/000206.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Exams and Tests",
+   "text": "To detect an ulcer, you may need a test called an upper endoscopy (esophagogastroduodenoscopy or EGD).\nThis is a test to check the lining of the esophagus (food pipe), stomach, and first part of the small intestine.\nIt is done with a small camera (flexible endoscope) that is inserted down the throat.\nThis test most often requires sedation given through a vein (IV).\nIn some cases, a smaller endoscope may be used that is passed into the stomach through the nose. This does not require sedation.\nEGD is done on most people when peptic ulcers are suspected or when you have:\nLow blood count (anemia)\nTrouble swallowing\nBloody vomit\nBloody or dark and tarry-looking stools\nLost weight without trying\nOther findings that raise a concern for cancer in the stomach\nTesting for H pylori is also needed. This may be done by biopsy of the stomach during endoscopy, with a stool test, or by a urea breath test.\nOther tests you may have include:\nHemoglobin blood test to check for anemia\nStool occult blood test to test for blood in your stool\nSometimes, you may need a test called an upper GI series . A series of x-rays are taken after you drink a thick substance that contains barium. This does not require sedation."
+  },
+  {
+   "title": "Peptic ulcer",
+   "url": "https://medlineplus.gov/ency/article/000206.htm",
+   "publisher": "MedlinePlus Medical Encyclopedia (A.D.A.M.), via NLM",
+   "section": "Causes",
+   "text": "Normally, the lining of the stomach and small intestines can protect itself against strong stomach acids. But if the lining breaks down, the result may be:\nSwollen and inflamed tissue ( gastritis )\nAn ulcer\nWatch this video about: Stomach ulcer\nMost ulcers occur in the first, inner surface, layer of the inner lining. A hole in the stomach or duodenum is called a perforation . This is a medical emergency.\nThe most common cause of ulcers is infection of the stomach by bacteria called Helicobacter pylori ( H pylori ). Most people with peptic ulcers have these bacteria living in their digestive tract. Yet, many people who have these bacteria in their stomach do not develop an ulcer.\nThe following factors raise your risk for peptic ulcers:\nDrinking too much alcohol\nRegular use of aspirin, ibuprofen, naproxen, or other nonsteroidal anti-inflammatory drugs (NSAIDs)\nSmoking cigarettes or chewing tobacco\nBeing very ill, such as being on a breathing machine\nRadiation treatments\nStress\nA rare condition, called Zollinger-Ellison syndrome , causes the stomach to produce too much acid, leading to stomach and duodenal ulcers."
+  }
+ ]
+}
