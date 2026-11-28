@@ -59,6 +59,6 @@ The model (`claude-opus-5-5`) is used only when the code book and MedlinePlus ar
 
 # Linking symptoms to diagnoses with the ICD-10-CM Guidelines
 
-**▶ Demo video (4 min):** https://drive.google.com/…your-link…
+**▶ Demo video (4 min):** [https://drive.google.com/…your-link…](https://drive.google.com/file/d/1ryk8ykBNTcz1b8iPWC3iHOUfTilSF-6B/view?usp=sharing)
 
 **Read [LIMITATIONS.md](LIMITATIONS.md) first.** …
