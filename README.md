@@ -56,3 +56,9 @@ Each note gets one JSON object. `diagnoses[]` holds text, code, certainty, `repo
 
 ## Language model (optional) — `llm.py`
 The model (`claude-opus-5-5`) is used only when the code book and MedlinePlus are both silent. The prompt holds only the symptom and diagnosis names, never note text. **Every prompt and answer** is saved to `data/llm_cache/<sha256>.json`, and later runs replay the saved answer, so runs repeat. `--llm-recheck` asks again. If the answer changed, both answers are kept, the pair is marked `disagreement`, and the decision becomes a **query**. A model answer can only explain a symptom. It can never add a code. The sample outputs were made **without** the model. Its code path is tested with a stub client.
+
+# Linking symptoms to diagnoses with the ICD-10-CM Guidelines
+
+**▶ Demo video (4 min):** https://drive.google.com/…your-link…
+
+**Read [LIMITATIONS.md](LIMITATIONS.md) first.** …
